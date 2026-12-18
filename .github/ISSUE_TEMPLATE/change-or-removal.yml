@@ -1,0 +1,28 @@
+name: Change or remove a video
+description: Correct a credit, add a source or request removal.
+title: "Video listing — "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue will be public. For a private request, email hello@amusehall.com."
+  - type: input
+    id: video
+    attributes:
+      label: Title or link to the listing
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What should change?
+      options:
+        - Correct the listing
+        - Add a prompt or making-of source
+        - Remove the listing
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details or public sources
+      description: Describe the change and link to the source if you have one. Keep personal details private.

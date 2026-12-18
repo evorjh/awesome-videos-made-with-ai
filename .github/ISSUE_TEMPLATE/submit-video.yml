@@ -1,0 +1,56 @@
+name: Suggest a video
+description: Recommend a video made with AI and share the creator’s process.
+title: "Video suggestion — "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Video title
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator or team
+      description: Use the name or handle on the original post.
+    validations:
+      required: true
+  - type: input
+    id: post
+    attributes:
+      label: Link to the original video post
+    validations:
+      required: true
+  - type: input
+    id: count
+    attributes:
+      label: Likes or Reddit score and date checked
+      description: The original post needs more than 300 likes or a Reddit score above 300.
+    validations:
+      required: true
+  - type: textarea
+    id: ai
+    attributes:
+      label: Where does the creator describe using AI?
+      description: Link to the creator’s statement, or say where it appears in the original post. Include any tools named.
+    validations:
+      required: true
+  - type: textarea
+    id: process
+    attributes:
+      label: How the video was made
+      description: Link to a breakdown, comment or specific timestamp. Which step or shot does it explain?
+  - type: textarea
+    id: prompts
+    attributes:
+      label: Creator’s prompts
+      description: Link to any prompts the creator shared. Tell us which shot each prompt was for and whether it was an excerpt.
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Did you make this video?
+      options:
+        - I made it or worked on it
+        - I found it
+    validations:
+      required: true
