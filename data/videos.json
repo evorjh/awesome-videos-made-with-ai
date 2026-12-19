@@ -72,6 +72,222 @@
       ]
     },
     {
+      "slug": "yt-low-tide",
+      "title": "Low Tide",
+      "creator": "CyberJungle",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=gw4V6jnWpvs",
+      "url": "https://amusehall.com/videos/yt-low-tide/",
+      "posted": "2026-12-18",
+      "checked": "2026-12-19",
+      "likes": 676,
+      "duration": "17:36",
+      "description": "A woman walks across wet sand. A second set of footprints is supposed to appear beside hers. CyberJungle tried the same six instructions in two versions of Seedance.",
+      "tools": [
+        "Seedance 2.6",
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=gw4V6jnWpvs",
+      "steps": [
+        {
+          "label": "Compare the first takes",
+          "text": "CyberJungle made both versions at 720p on Higgsfield using the same prompt. Six timed steps specify how the camera follows the walker, tilts down and circles her.",
+          "source": "https://docs.google.com/document/d/1ncB3HKH5Dc7bfMpPlUZ8rOW61_e4c_PhmoHIB9Rl1Z8/edit?usp=sharing"
+        },
+        {
+          "label": "Inspect the footprints",
+          "text": "The creator points out that Seedance 2.6 took the words about bare feet literally. The comparison starts at 2:42 and the second take starts around 3:10.",
+          "source": "https://www.youtube.com/watch?v=gw4V6jnWpvs&t=190s&lc=Ugx4XnTBTrtnChqqZBF4AaABAg"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Step 3 · movement",
+          "excerpt": true,
+          "text": "MEDIUM, operator tilts up and stops a beat late — <Walker> stops. The bare footprints stop too, beside <Walker>.",
+          "source": "https://docs.google.com/document/d/1ncB3HKH5Dc7bfMpPlUZ8rOW61_e4c_PhmoHIB9Rl1Z8/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "slug": "yt-kaamos",
+      "title": "KAAMOS",
+      "creator": "Thomas Lundström",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=UcSERLnkuGQ",
+      "url": "https://amusehall.com/videos/yt-kaamos/",
+      "cover": "https://amusehall.com/film-previews/yt-kaamos/4ba52a17ef997e0d.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-19",
+      "likes": 486,
+      "duration": "7:03",
+      "description": "A late-night radio host takes a call during the polar night in northern Finland. Thomas Lundström based the host on himself. The film opens the video, followed by a breakdown at 1:27.",
+      "tools": [
+        "Muse Video 2",
+        "Nano Banana Pro",
+        "Claude",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=UcSERLnkuGQ",
+      "steps": [
+        {
+          "label": "Build the studio",
+          "text": "Lundström described the story to Claude and made reference images of the people and places with Nano Banana Pro. He reduced oversized reference images to 2,560 pixels wide so Muse would accept them.",
+          "source": "https://higgsfield.ai/@thomas_lundstrom/blogs/muse-video-2-first-look-my-short-film-kaamos-every-prompt"
+        },
+        {
+          "label": "Direct each shot",
+          "text": "He gave Muse Video 2 a shot list with time codes. For the opening he specified an amber desk lamp, a red light and a slow move toward the presenter. A separate list puts the sounds in order.",
+          "source": "https://higgsfield.ai/@thomas_lundstrom/blogs/muse-video-2-first-look-my-short-film-kaamos-every-prompt"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Radio studio reference",
+          "excerpt": true,
+          "text": "use it for materials, colours, light and layout",
+          "source": "https://higgsfield.ai/@thomas_lundstrom/blogs/muse-video-2-first-look-my-short-film-kaamos-every-prompt"
+        },
+        {
+          "label": "Camera direction",
+          "excerpt": true,
+          "text": "Locked frames and very slow push-ins on 35 mm and 50 mm lenses",
+          "source": "https://higgsfield.ai/@thomas_lundstrom/blogs/muse-video-2-first-look-my-short-film-kaamos-every-prompt"
+        }
+      ]
+    },
+    {
+      "slug": "yt-ismail-anchor",
+      "title": "Ismail vs. Anchor Dude",
+      "creator": "Ismail Islam AI Automation",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=mOLUj8DuZ-E",
+      "url": "https://amusehall.com/videos/yt-ismail-anchor/",
+      "cover": "https://amusehall.com/film-previews/yt-ismail-anchor/0ad13e58976c2f0a.webp",
+      "posted": "2026-12-16",
+      "checked": "2026-12-19",
+      "likes": 3274,
+      "duration": "0:37",
+      "description": "A fighter with lightning in his fists meets a giant with an anchor on a dry seabed. Ismail used a selfie to put himself in the fight.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=mOLUj8DuZ-E",
+      "steps": [
+        {
+          "label": "Turn the idea into shots",
+          "text": "Ismail asked an AI assistant to turn an arena, two fighters and a rough sequence of events into a timed fight. He published both the planning instructions and the resulting prompt.",
+          "source": "https://higgsfield.ai/@screamingdiamond1215/blogs/ismail-vs-anchor-dude"
+        },
+        {
+          "label": "Keep the face",
+          "text": "He supplied one selfie as the reference for his face and hair. The prompt specifies the costume separately. He set Kling to 45 seconds at 1080p. The published Short runs about 36 seconds.",
+          "source": "https://higgsfield.ai/@screamingdiamond1215/blogs/ismail-vs-anchor-dude"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Kling · camera movement",
+          "excerpt": true,
+          "text": "CAMERA: never static, hard fast cuts, action runs sideways across frame, never toward camera.",
+          "source": "https://higgsfield.ai/@screamingdiamond1215/blogs/ismail-vs-anchor-dude"
+        }
+      ]
+    },
+    {
+      "slug": "alt-astra-introduction",
+      "title": "GPT-6.3 Astra · Beyond Imagination",
+      "creator": "寂静_领主",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1TaCfzBEAa/",
+      "url": "https://amusehall.com/videos/alt-astra-introduction/",
+      "cover": "https://amusehall.com/film-previews/alt-astra-introduction/861363d715b9598e.webp",
+      "posted": "2026-12-12",
+      "checked": "2026-12-19",
+      "likes": 1315,
+      "duration": "1:25",
+      "description": "What would an AI choose to show in a film about itself? 寂静_领主 left the shot list, style and programming choices to Astra.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "ChatGPT",
+        "Metal",
+        "Qwen3-TTS",
+        "Blender"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1TaCfzBEAa/",
+      "steps": [
+        {
+          "label": "Write the brief",
+          "text": "The creator asked ChatGPT to draft an instruction, then handed it to GPT-6.3 Astra in Codex. The quoted line is the request to ChatGPT.",
+          "source": "https://www.bilibili.com/video/BV1TaCfzBEAa/#reply323038204737"
+        },
+        {
+          "label": "Render with Metal",
+          "text": "Astra wrote a renderer using Objective-C++ and Metal. Blender provided editable models and a project for the creator to inspect. The finished frames came from the custom renderer.",
+          "source": "https://www.bilibili.com/video/BV1TaCfzBEAa/#reply323038204737"
+        },
+        {
+          "label": "Build the soundtrack",
+          "text": "Python handled music and effects, Qwen3-TTS generated the Mandarin narration and FFmpeg combined the picture and sound.",
+          "source": "https://www.bilibili.com/video/BV1TaCfzBEAa/#reply323038204737"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "给 ChatGPT 的初始要求",
+          "excerpt": true,
+          "text": "写个提示词，大意是做个视频自我介绍并炫技，展示GPT6.3 Astra的能力，展示各种绚丽的动画效果等等",
+          "source": "https://www.bilibili.com/video/BV1TaCfzBEAa/#reply323038204737"
+        }
+      ]
+    },
+    {
+      "slug": "yt-eye-for-a-hawk",
+      "title": "An Eye for a Hawk",
+      "creator": "Skye Freeman (Skyebrows)",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=XPCH0rxFoCk",
+      "url": "https://amusehall.com/videos/yt-eye-for-a-hawk/",
+      "cover": "https://amusehall.com/film-previews/yt-eye-for-a-hawk/1a6d6fa1ac18ba28.webp",
+      "posted": "2026-12-16",
+      "checked": "2026-12-19",
+      "likes": 3229,
+      "duration": "0:48",
+      "description": "One fighter wears black, the other white. Their midair clash gives way to a flurry of spray as they skim the surface of a pool.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=XPCH0rxFoCk",
+      "steps": [
+        {
+          "label": "Choose the model",
+          "text": "Freeman identifies Kling 4.5 in the original post and shares the full prompt in the first reply.",
+          "source": "https://x.com/Skyebrows/status/2133264283098362262"
+        },
+        {
+          "label": "Set up the first frame",
+          "text": "Skye Freeman used Kling 4.5. The opening image was a reference sheet. Full figures established the costumes and relative size of the fighters, two portraits guided facial expressions and linework, and a narrow strip set the colors of the city at sunset.",
+          "source": "https://x.com/Skyebrows/status/2133266486248800715"
+        },
+        {
+          "label": "Start the fight",
+          "text": "Freeman asked for an immediate cut to a close-up of the fighter in white. The audience hears the fighter in black before seeing him. After that opening, Kling was free to invent the exchanges.",
+          "source": "https://x.com/Skyebrows/status/2133266486248800715"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Kling 4.5 · action and sound",
+          "excerpt": true,
+          "text": "45 seconds of ferocious theatrical Japanese fight sakuga. ABSOLUTELY NO MUSIC. SFX ONLY.",
+          "source": "https://x.com/Skyebrows/status/2133266486248800715"
+        }
+      ]
+    },
+    {
       "slug": "yt-pastel-fast-break",
       "title": "A fast break in chalk",
       "creator": "Higgsfield Animation",
@@ -1480,27 +1696,249 @@
       ]
     },
     {
-      "slug": "yt-eye-for-a-hawk",
-      "title": "An Eye for a Hawk",
-      "creator": "Skye Freeman (Skyebrows)",
-      "platform": "YouTube",
-      "post": "https://www.youtube.com/watch?v=XPCH0rxFoCk",
-      "url": "https://amusehall.com/videos/yt-eye-for-a-hawk/",
-      "cover": "https://amusehall.com/film-previews/yt-eye-for-a-hawk/1a6d6fa1ac18ba28.webp",
-      "posted": "2026-12-16",
-      "checked": "2026-12-18",
-      "likes": 2791,
-      "duration": "0:48",
-      "description": "One fighter wears black, the other white. Their midair clash gives way to a flurry of spray as they skim the surface of a pool.",
+      "slug": "x-check-please",
+      "title": "Check Please!",
+      "creator": "jboogx.creative",
+      "platform": "X",
+      "post": "https://x.com/jboogx_creative/status/2134233070861770812",
+      "url": "https://amusehall.com/videos/x-check-please/",
+      "cover": "https://amusehall.com/film-previews/x-check-please/cac91bc554c4885b.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-19",
+      "likes": 1243,
+      "duration": "1:30",
+      "description": "A flurry of punches and blocks plays out in a bright, hand-drawn style. The fighters’ expressions change with every exchange.",
       "tools": [
-        "Kling 4.5"
+        "Kling 4.5",
+        "Venice AI"
       ],
-      "aiSource": "https://www.youtube.com/watch?v=XPCH0rxFoCk",
+      "aiSource": "https://x.com/jboogx_creative/status/2134233070861770812",
       "steps": [
         {
-          "label": "Animation",
-          "text": "Skye Freeman credits Kling 4.5 on both uploads. The creator points to the X thread for the prompt.",
-          "source": "https://x.com/Skyebrows/status/2133264283098362262"
+          "label": "Animate the performance",
+          "text": "The creator describes refining a Kling 4.5 workflow for more expressive acting.",
+          "source": "https://x.com/jboogx_creative/status/2134233070861770812"
+        },
+        {
+          "label": "Use Venice",
+          "text": "In a follow-up the creator names Venice AI as the platform used to make the clip.",
+          "source": "https://x.com/jboogx_creative/status/2134233073411907878"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-obsidian-colossus",
+      "title": "The obsidian colossus",
+      "creator": "Marshal",
+      "platform": "X",
+      "post": "https://x.com/Marshal_ai/status/2134266975975342337",
+      "url": "https://amusehall.com/videos/x-obsidian-colossus/",
+      "cover": "https://amusehall.com/film-previews/x-obsidian-colossus/d7df6ae69339dd85.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-19",
+      "likes": 629,
+      "duration": "0:30",
+      "description": "A giant made of volcanic glass rises from a salt flat. A fighter with a spear faces it through a cloud of blowing ash.",
+      "tools": [
+        "Seedance 2.6",
+        "CapCut"
+      ],
+      "aiSource": "https://x.com/Marshal_ai/status/2134266975975342337",
+      "steps": [
+        {
+          "label": "Show the scale",
+          "text": "Marshal made this original game teaser with Seedance 2.6 in CapCut. The camera travels up the nine-metre giant before the spear meets the attack.",
+          "source": "https://x.com/Marshal_ai/status/2134266975975342337"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-courtyard-takes",
+      "title": "Two takes of a sword fight",
+      "creator": "The SI Filmmaking Advantage",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=FpBm9F3yAYE",
+      "url": "https://amusehall.com/videos/yt-courtyard-takes/",
+      "cover": "https://amusehall.com/film-previews/yt-courtyard-takes/1bc3c62f5030dad0.webp",
+      "posted": "2026-12-15",
+      "checked": "2026-12-19",
+      "likes": 392,
+      "duration": "0:27",
+      "description": "Two takes of the same sword fight give the woman in rose different ways to turn the fight around.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "Midjourney",
+        "GPT-6.3 Astra",
+        "Final Cut Pro",
+        "Topaz Video"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=FpBm9F3yAYE",
+      "steps": [
+        {
+          "label": "Keep the inputs fixed",
+          "text": "The SI Filmmaking Advantage paired two Midjourney portraits and used the same prompt for two 15-second takes in Kling 4.5 Preview at 1080p. The creator also credits GPT-6.3 Astra without specifying its role.",
+          "source": "https://www.youtube.com/watch?v=FpBm9F3yAYE"
+        },
+        {
+          "label": "Compare the edits",
+          "text": "The first take was cut in Final Cut Pro. The second was trimmed to start in the courtyard. The creator used Topaz Video’s Starlight Precise 2.6 to scale the footage to 4K.",
+          "source": "https://www.youtube.com/watch?v=FpBm9F3yAYE"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-qingming-river",
+      "title": "汴水初晴 · Along the River",
+      "creator": "数字生命卡兹克",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1wmCQz5Etm/",
+      "url": "https://amusehall.com/videos/alt-qingming-river/",
+      "cover": "https://amusehall.com/film-previews/alt-qingming-river/874064d2deb9eafb.webp",
+      "posted": "2026-12-14",
+      "checked": "2026-12-19",
+      "likes": 979,
+      "duration": "1:01",
+      "description": "A trip through Zhang Zeduan’s painted city moves from boats on the river to the crowds on Rainbow Bridge and the stalls of Northern Song Bianjing.",
+      "tools": [
+        "GPT-6.3 Astra"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1wmCQz5Etm/",
+      "steps": [
+        {
+          "label": "Rebuild the scroll",
+          "text": "数字生命卡兹克 used GPT-6.3 Astra to reconstruct the city in three dimensions over 24 hours. The creator reports 375 characters and 1,440 frames for a minute of film.",
+          "source": "https://www.bilibili.com/video/BV1wmCQz5Etm/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-comfort-food",
+      "title": "Comfort Food",
+      "creator": "The Grotlings",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=LU3VE_34tJc",
+      "url": "https://amusehall.com/videos/yt-comfort-food/",
+      "cover": "https://amusehall.com/film-previews/yt-comfort-food/a9fed7da2140a955.webp",
+      "posted": "2026-12-14",
+      "checked": "2026-12-19",
+      "likes": 1391,
+      "duration": "2:44",
+      "description": "A lonely man opens a tin of sardines and finds a friend. SOLO wrote and directed this episode of The Grotlings and made two endings.",
+      "tools": [
+        "Midjourney",
+        "Seedance 2.5",
+        "Suno",
+        "DaVinci Resolve"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=LU3VE_34tJc",
+      "steps": [
+        {
+          "label": "Design and animate",
+          "text": "SOLO designed the characters in Midjourney and used Seedance 2.5 for the moving shots.",
+          "source": "https://www.youtube.com/watch?v=LU3VE_34tJc"
+        },
+        {
+          "label": "Score and finish",
+          "text": "The music came from Suno. SOLO edited the shots and adjusted their colors in DaVinci Resolve.",
+          "source": "https://www.youtube.com/watch?v=LU3VE_34tJc"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-strange-water",
+      "title": "Strange Water",
+      "creator": "ActuallyMovies",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=9Kg0cMV2PrI",
+      "url": "https://amusehall.com/videos/yt-strange-water/",
+      "cover": "https://amusehall.com/film-previews/yt-strange-water/3ce66a493d74f3d3.webp",
+      "posted": "2026-12-14",
+      "checked": "2026-12-19",
+      "likes": 334,
+      "duration": "19:22",
+      "description": "A marine biologist traces an underwater sound to a drilling rig in the North Sea. An expedition sets out to find what the instruments are picking up.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=9Kg0cMV2PrI",
+      "steps": [
+        {
+          "label": "Write the story",
+          "text": "ActuallyMovies says people wrote the story and script. The studio credits AI for generating video.",
+          "source": "https://www.youtube.com/watch?v=9Kg0cMV2PrI&lc=UgwBs4GfncLSNm2Ro5p4AaABAg.AeVgyMVUrP_AeVk6DcR81s"
+        },
+        {
+          "label": "Check the close-ups",
+          "text": "The filmmaker points to the faces as a problem. In close-ups the model sometimes smoothed the skin too much or exaggerated its texture.",
+          "source": "https://www.youtube.com/watch?v=9Kg0cMV2PrI&lc=Ugwc1MqMMeiAkiML_GJ4AaABAg.AeTh0uFL5sdAeUXoyvs_kI"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "reddit-dinner-for-two",
+      "title": "A table for two",
+      "creator": "u/Wise_Doughnut8828",
+      "platform": "Reddit",
+      "post": "https://www.reddit.com/r/StableDiffusion/comments/1yjp8qn/minimax_h3_on_3060_12gb/",
+      "url": "https://amusehall.com/videos/reddit-dinner-for-two/",
+      "posted": "2026-12-13",
+      "checked": "2026-12-19",
+      "score": 541,
+      "duration": "0:45",
+      "description": "A restaurant conversation runs for 45 seconds across three clips. The filmmaker made it on a home computer with an RTX 3060 graphics card.",
+      "tools": [
+        "Qwen 4 35B",
+        "MiniMax H3",
+        "ComfyUI"
+      ],
+      "aiSource": "https://www.reddit.com/r/StableDiffusion/comments/1yjp8qn/minimax_h3_on_3060_12gb/",
+      "steps": [
+        {
+          "label": "Write and cast",
+          "text": "The creator used Qwen 4 35B for the script and MiniMax H3 to make the character image. Generating the three 15-second clips took about an hour.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1yjp8qn/minimax_h3_on_3060_12gb/"
+        },
+        {
+          "label": "Keep the character consistent",
+          "text": "The creator’s ComfyUI guide uses one reference image and repeats the character and style description at the start of each prompt. Each clip can begin with the last frame of the previous one.",
+          "source": "https://anxaiai.com/posts/ae4a7f9d-1df4-4938-af29-869da375ce6c"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-rainshower",
+      "title": "驟雨の狭間 · Rainshower",
+      "creator": "取个名字怎么这般难",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV13UywzWEwd/",
+      "url": "https://amusehall.com/videos/alt-rainshower/",
+      "cover": "https://amusehall.com/film-previews/alt-rainshower/446b1a14d8ef7a4a.webp",
+      "posted": "2026-12-12",
+      "checked": "2026-12-19",
+      "likes": 740,
+      "duration": "3:47",
+      "description": "A traveler stands in a downpour. Text characters form the rain, the harbor and the bridge in this unofficial music video for Silentroom’s track. The film contains flashes and rapid changes in brightness.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "C++",
+        "FFmpeg"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV13UywzWEwd/",
+      "steps": [
+        {
+          "label": "Direct the look",
+          "text": "The creator describes asking Astra for a bold visual impact and letting it choose most of the details.",
+          "source": "https://www.bilibili.com/video/BV13UywzWEwd/#reply326873730512"
+        },
+        {
+          "label": "Draw with text",
+          "text": "The creator’s C++ program draws each frame on a grid of 480 by 144 characters. It can display the animation in a terminal or use FFmpeg to export a 4K video at 30 frames per second.",
+          "source": "https://github.com/xxxyyh321/rainshower-ascii"
         }
       ],
       "prompts": []
