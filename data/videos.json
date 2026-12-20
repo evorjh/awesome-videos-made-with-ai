@@ -72,15 +72,140 @@
       ]
     },
     {
+      "slug": "yt-last-delivery",
+      "title": "The last delivery",
+      "creator": "kaye.creatives",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+      "url": "https://amusehall.com/videos/yt-last-delivery/",
+      "cover": "https://amusehall.com/film-previews/yt-last-delivery/8db96d66433bb5ad.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 1991,
+      "duration": "14:02",
+      "description": "A courier on a hoverboard has one order left when a monster steps into her path. The filmmaker shows a 45-second fight, then tests how the same action reads in three drawing styles.",
+      "tools": [
+        "Claude",
+        "Higgsfield Anime Studio"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+      "steps": [
+        {
+          "label": "Block the fight",
+          "text": "Kaye used Claude to prepare one prompt. It keeps the courier on the left and the monster on the right, then gives the camera and action a time range for each beat.",
+          "source": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-i-m-a-courier-in-an-anime"
+        },
+        {
+          "label": "Generate the soundtrack with the action",
+          "text": "Anime Studio generated dialogue, music and effects with the images. The creator’s guide calls for a widescreen 1080p take without a character sheet.",
+          "source": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-i-m-a-courier-in-an-anime"
+        },
+        {
+          "label": "Compare the results",
+          "text": "The 10:17 chapter shows the final take. The style comparison follows at 11:31.",
+          "source": "https://www.youtube.com/watch?v=q8aNJMBPh_I&t=617s"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Anime Studio · screen direction",
+          "excerpt": true,
+          "text": "the COURIER is on the left facing right; the MONSTER comes from the right end of the street",
+          "source": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-i-m-a-courier-in-an-anime"
+        }
+      ]
+    },
+    {
+      "slug": "yt-santa-sea-monster",
+      "title": "Santa and the sea monster",
+      "creator": "Higgsfield Animation",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Bp54xQIiUFY",
+      "url": "https://amusehall.com/videos/yt-santa-sea-monster/",
+      "cover": "https://amusehall.com/film-previews/yt-santa-sea-monster/8e8991982ab64397.webp",
+      "posted": "2026-12-18",
+      "checked": "2026-12-20",
+      "likes": 356,
+      "duration": "21:16",
+      "description": "Teal fog pours through an apartment and spills into a city street. Santa and a team of fanged reindeer face the creature inside it. The finished sequence starts in the 19:12 chapter.",
+      "tools": [
+        "Claude",
+        "Soul 2.0",
+        "HappyWan",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=Bp54xQIiUFY",
+      "steps": [
+        {
+          "label": "Design the cast",
+          "text": "Higgsfield Animation wrote prompts with Claude and built references for Santa, the reindeer and the monster in Soul 2.0.",
+          "source": "https://www.youtube.com/watch?v=Bp54xQIiUFY&t=108s"
+        },
+        {
+          "label": "Cut together several takes",
+          "text": "The team generated separate HappyWan 4K takes for the opening, camera moves and ending. It kept five seconds of the twelve-second opening and two short inserts from the camera test.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "HappyWan · opening shot",
+          "excerpt": true,
+          "text": "The living teal fog and its tentacles break into an empty apartment high above the city",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown"
+        }
+      ]
+    },
+    {
+      "slug": "yt-harbour-interview",
+      "title": "The harbour interview",
+      "creator": "Jack Roberts",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Xfs96qoGkII",
+      "url": "https://amusehall.com/videos/yt-harbour-interview/",
+      "cover": "https://amusehall.com/film-previews/yt-harbour-interview/afc909c2ccca2dca.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-20",
+      "likes": 317,
+      "duration": "11:44",
+      "description": "A reporter asks a fisherman what he saw at sea. Jack Roberts wanted the hesitation before the answer to feel real. The interview test starts at 3:19 in this sponsored breakdown.",
+      "tools": [
+        "Muse Video 2",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=Xfs96qoGkII",
+      "steps": [
+        {
+          "label": "Start with words alone",
+          "text": "Roberts specifies one 12-second handheld shot. The prompt sets the weather, the interviewer’s question and a pause before the fisherman answers.",
+          "source": "https://gist.github.com/ItsssssJack/e700aaa6926de3130d3c3c2e21b9e4dd"
+        },
+        {
+          "label": "Listen to the harbour",
+          "text": "His Muse Video 2 directions leave wind on the microphone and omit music. The YouTube description gives a shorter version of the prompt.",
+          "source": "https://www.youtube.com/watch?v=Xfs96qoGkII&t=199s"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Muse Video 2 · interview",
+          "excerpt": true,
+          "text": "Film a local news interview at a windy fishing harbour. One handheld shot, 12 seconds.",
+          "source": "https://gist.github.com/ItsssssJack/e700aaa6926de3130d3c3c2e21b9e4dd"
+        }
+      ]
+    },
+    {
       "slug": "yt-low-tide",
       "title": "Low Tide",
       "creator": "CyberJungle",
       "platform": "YouTube",
       "post": "https://www.youtube.com/watch?v=gw4V6jnWpvs",
       "url": "https://amusehall.com/videos/yt-low-tide/",
+      "cover": "https://amusehall.com/film-previews/yt-low-tide/00063ebeb34900b2.webp",
       "posted": "2026-12-18",
-      "checked": "2026-12-19",
-      "likes": 676,
+      "checked": "2026-12-20",
+      "likes": 745,
       "duration": "17:36",
       "description": "A woman walks across wet sand. A second set of footprints is supposed to appear beside hers. CyberJungle tried the same six instructions in two versions of Seedance.",
       "tools": [
@@ -1694,6 +1819,360 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "x-beyond-the-ridge",
+      "title": "Beyond the ridge",
+      "creator": "AI StackLab (@AIStackLabX)",
+      "platform": "X",
+      "post": "https://x.com/AIStackLabX/status/2134583304687104181",
+      "url": "https://amusehall.com/videos/x-beyond-the-ridge/",
+      "cover": "https://amusehall.com/film-previews/x-beyond-the-ridge/5d2d7aea775c98fd.webp",
+      "posted": "2026-12-20",
+      "checked": "2026-12-20",
+      "likes": 419,
+      "duration": "0:45",
+      "description": "A stranded astronaut sets off across a desert. The filmmaker stacks the HappyWan and Veo versions of the journey in a sponsored comparison.",
+      "tools": [
+        "HappyWan",
+        "Veo"
+      ],
+      "aiSource": "https://x.com/AIStackLabX/status/2134583304687104181",
+      "steps": [
+        {
+          "label": "Build a convincing suit",
+          "text": "AI StackLab used HappyWan in 4K mode and focused on the weave of the suit, details in the helmet and the way the astronaut moves through the landscape.",
+          "source": "https://x.com/AIStackLabX/status/2134583304687104181"
+        },
+        {
+          "label": "Compare the journey",
+          "text": "The post labels the upper sequence HappyWan 4K and the lower sequence Veo. The two versions frame the crash and the walk differently.",
+          "source": "https://x.com/AIStackLabX/status/2134583304687104181"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-twelve-temples",
+      "title": "黄道十二宫 · The twelve temples",
+      "creator": "CryptoMaid (@maid_crypto)",
+      "platform": "X",
+      "post": "https://x.com/maid_crypto/status/2134556115316916243",
+      "url": "https://amusehall.com/videos/x-twelve-temples/",
+      "cover": "https://amusehall.com/film-previews/x-twelve-temples/9ae441ebf29f222c.webp",
+      "posted": "2026-12-20",
+      "checked": "2026-12-20",
+      "likes": 1261,
+      "duration": "2:12",
+      "description": "The filmmaker remembers hearing the story of Saint Seiya from a cousin. This version rebuilds the temple fight as they imagined it as a child.",
+      "tools": [
+        "Midjourney Niji 8",
+        "Kling 4.5",
+        "Grok Bot"
+      ],
+      "aiSource": "https://x.com/maid_crypto/status/2134556115316916243",
+      "steps": [
+        {
+          "label": "Build a reference sheet",
+          "text": "CryptoMaid used Niji 8 for keyframes and character designs. A sheet placed the characters, attacks and props above the opening frame. The editor cut away the reference strip after generation.",
+          "source": "https://x.com/maid_crypto/status/2134556115316916243"
+        },
+        {
+          "label": "Leave room for the camera",
+          "text": "Symmetrical layouts made the shots look like pages turning. The creator tried low angles, arcs around the fighters and shots that follow a projectile. Grok Bot helped revise the English camera directions.",
+          "source": "https://x.com/maid_crypto/status/2134556115316916243"
+        },
+        {
+          "label": "Choose a few seconds at a time",
+          "text": "The creator made 30 reference sheets and selected footage from nine 15-second Kling takes. Cutting out pauses and matching impacts to music helped keep the fight moving.",
+          "source": "https://x.com/maid_crypto/status/2134556115316916243"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-five-ways-to-move",
+      "title": "One drawing, five performances",
+      "creator": "ratboyz3d (@ratboyz3d)",
+      "platform": "X",
+      "post": "https://x.com/ratboyz3d/status/2134324143004823982",
+      "url": "https://amusehall.com/videos/x-five-ways-to-move/",
+      "cover": "https://amusehall.com/film-previews/x-five-ways-to-move/8f682d18ce32a991.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 7957,
+      "duration": "1:15",
+      "description": "An animated character moves through a timbered room in five different performances. Watch the ears, hands and expression change as each model takes a turn.",
+      "tools": [
+        "Kling 4.5",
+        "Seedance 2.5",
+        "Wan 3.0",
+        "MiniMax H3",
+        "Grok"
+      ],
+      "aiSource": "https://x.com/ratboyz3d/status/2134324143004823982",
+      "steps": [
+        {
+          "label": "Change one variable",
+          "text": "The filmmaker gave the same starting image and prompt to each model to compare expression, movement and character consistency. The wording was not shared.",
+          "source": "https://x.com/ratboyz3d/status/2134324143004823982"
+        },
+        {
+          "label": "Compare the takes",
+          "text": "The labels identify Kling, Seedance, Wan, MiniMax and Grok in that order. Each version lasts about 15 seconds.",
+          "source": "https://x.com/ratboyz3d/status/2134324143004823982"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-kaveh-and-zahhak",
+      "title": "Kaveh and the Serpent King",
+      "creator": "AntonioAI (@AI_with_Antonio)",
+      "platform": "X",
+      "post": "https://x.com/AI_with_Antonio/status/2134327424351670732",
+      "url": "https://amusehall.com/videos/x-kaveh-and-zahhak/",
+      "cover": "https://amusehall.com/film-previews/x-kaveh-and-zahhak/4514379befe690d9.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 1176,
+      "duration": "0:59",
+      "description": "A blacksmith faces a king with snakes rising from his shoulders. The painted city changes color as Kaveh takes up a red banner.",
+      "tools": [
+        "Seedance 2.6",
+        "CapCut"
+      ],
+      "aiSource": "https://x.com/AI_with_Antonio/status/2134327424351670732",
+      "steps": [
+        {
+          "label": "Direct a single take",
+          "text": "AntonioAI generated the entire minute in Seedance 2.6 inside CapCut. One prompt covered the painted look, the color change and the soundtrack.",
+          "source": "https://x.com/AI_with_Antonio/status/2134327424351670732"
+        },
+        {
+          "label": "Keep the sound in the shot",
+          "text": "The creator used the audio generated with the picture, without recording a separate voice track or adding effects in another tool.",
+          "source": "https://x.com/AI_with_Antonio/status/2134327424351670732"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-waiting-for-her-reply",
+      "title": "Waiting for her reply",
+      "creator": "Axultan (@axultan)",
+      "platform": "X",
+      "post": "https://x.com/axultan/status/2134400271463940402",
+      "url": "https://amusehall.com/videos/x-waiting-for-her-reply/",
+      "cover": "https://amusehall.com/film-previews/x-waiting-for-her-reply/27dc58740e933371.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 332,
+      "duration": "0:30",
+      "description": "A man sends a text and starts to regret it. Watch what happens to his mouth when the answer arrives.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Muse Video 2",
+        "Higgsfield"
+      ],
+      "aiSource": "https://x.com/axultan/status/2134400271463940402",
+      "steps": [
+        {
+          "label": "Write three beats",
+          "text": "Axultan asked GPT-6.3 Astra to write a Muse Video 2 prompt around three changes of expression. The post gives the acting directions and timings.",
+          "source": "https://x.com/axultan/status/2134400271463940402"
+        },
+        {
+          "label": "Time the reaction",
+          "text": "He second-guesses the message at 0:01. The wait starts to get to him at 0:11. At 0:25 he tries to hide a smile. Axultan made the clip with Muse Video 2 on Higgsfield.",
+          "source": "https://x.com/axultan/status/2134400271463940402"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-my-versions",
+      "title": "My Versions",
+      "creator": "Chris & Crystal AI Art",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=RRnQ725e0T8",
+      "url": "https://amusehall.com/videos/yt-my-versions/",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 387,
+      "duration": "5:04",
+      "description": "Chris and Crystal imagine different versions of a person living in parallel worlds. The music video pairs those encounters with an original electronic track.",
+      "tools": [
+        "Midjourney",
+        "Nano Banana Pro",
+        "Veo 3"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=RRnQ725e0T8",
+      "steps": [
+        {
+          "label": "Give stills motion",
+          "text": "Chris and Crystal developed the imagery with Midjourney and Nano Banana Pro, then animated the stills in 4K with Veo 3.",
+          "source": "https://www.youtube.com/watch?v=RRnQ725e0T8"
+        },
+        {
+          "label": "Set the pace",
+          "text": "Crystal Trimble wrote the lyrics and directed the music. The creators handled the lighting, editing and timing of the scenes.",
+          "source": "https://www.youtube.com/watch?v=RRnQ725e0T8"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-nexus-christmas",
+      "title": "A Nexus Christmas",
+      "creator": "ObaWave",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=w_NEVoAYHoo",
+      "url": "https://amusehall.com/videos/yt-nexus-christmas/",
+      "cover": "https://amusehall.com/film-previews/yt-nexus-christmas/8165b5526977be94.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 486,
+      "duration": "21:49",
+      "description": "A holiday gathering at Sunfall Hollow is interrupted when an alien drains the electricity from Velunex City. The superhero team has to leave the celebration to restore power.",
+      "tools": [
+        "Higgsfield",
+        "ChatGPT",
+        "Suno"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=w_NEVoAYHoo",
+      "steps": [
+        {
+          "label": "Make a holiday episode",
+          "text": "ObaWave wrote, directed and edited the special, including character design and original Christmas music. The filmmaker credits Higgsfield, ChatGPT and Suno without assigning each task to one tool.",
+          "source": "https://www.youtube.com/watch?v=w_NEVoAYHoo"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-still-in-the-air",
+      "title": "Still In The Air",
+      "creator": "Chris & Crystal AI Art",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=NG9g8xZdblk",
+      "url": "https://amusehall.com/videos/yt-still-in-the-air/",
+      "posted": "2026-12-17",
+      "checked": "2026-12-20",
+      "likes": 848,
+      "duration": "4:14",
+      "description": "Figures and landscapes seem suspended in time. Chris and Crystal designed each scene around the pace of their electronic music.",
+      "tools": [
+        "Midjourney",
+        "Nano Banana Pro",
+        "Veo 3"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=NG9g8xZdblk",
+      "steps": [
+        {
+          "label": "Give stills motion",
+          "text": "Chris and Crystal developed the imagery with Midjourney and Nano Banana Pro, then animated the stills in 4K with Veo 3.",
+          "source": "https://www.youtube.com/watch?v=NG9g8xZdblk"
+        },
+        {
+          "label": "Set the pace",
+          "text": "Crystal Trimble wrote the lyrics and directed the music. The creators handled the lighting, editing and timing of the scenes.",
+          "source": "https://www.youtube.com/watch?v=NG9g8xZdblk"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "rd-fifty-eight-clips",
+      "title": "One voice across 58 clips",
+      "creator": "u/roychodraws",
+      "platform": "Reddit",
+      "post": "https://www.reddit.com/r/StableDiffusion/comments/1ym4tjk/i_put_way_too_much_effort_into_this_video_just_to/",
+      "url": "https://amusehall.com/videos/rd-fifty-eight-clips/",
+      "posted": "2026-12-16",
+      "checked": "2026-12-20",
+      "score": 871,
+      "duration": "12:19",
+      "description": "A mock presentation demonstrates the very tool used to make it. One long recording ties together 58 short generations, screen recordings and earlier renders.",
+      "tools": [
+        "ComfyUI",
+        "MiniMax H3",
+        "Geiru Audio Splitter"
+      ],
+      "aiSource": "https://www.reddit.com/r/StableDiffusion/comments/1ym4tjk/i_put_way_too_much_effort_into_this_video_just_to/",
+      "steps": [
+        {
+          "label": "Split the performance",
+          "text": "The creator built a ComfyUI tool to divide a long recording into short sections for MiniMax H3. Each section supplies the audio for one shot.",
+          "source": "https://github.com/roycho87/geiru_audio_splitter"
+        },
+        {
+          "label": "Assemble the presentation",
+          "text": "The creator chained 58 clips, then added captions along the bottom, generated images, older renders and recordings of the screen.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ym4tjk/i_put_way_too_much_effort_into_this_video_just_to/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-one-more-time",
+      "title": "One More Time",
+      "creator": "Andrii Holovnenko",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=O1ZXxpjC3Ec",
+      "url": "https://amusehall.com/videos/yt-one-more-time/",
+      "cover": "https://amusehall.com/film-previews/yt-one-more-time/5178c11c9b0f5294.webp",
+      "posted": "2026-12-16",
+      "checked": "2026-12-20",
+      "likes": 614,
+      "duration": "1:15",
+      "description": "At two in the morning, a shopper buys one yellow lemon in a Tokyo convenience store. The bottles begin to shake.",
+      "tools": [
+        "Kling 4.5",
+        "Higgsfield",
+        "ElevenLabs"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=O1ZXxpjC3Ec",
+      "steps": [
+        {
+          "label": "Pass the last frame forward",
+          "text": "Andrii Holovnenko began with text alone. For each following generation, he reused the last frame of the previous shot as the opening frame.",
+          "source": "https://www.youtube.com/watch?v=O1ZXxpjC3Ec&lc=UgznhPY4NxRnjBwS01F4AaABAg.AeZUYGiA6ZwAeZZA_zJQ3P"
+        },
+        {
+          "label": "Edit by hand",
+          "text": "Holovnenko made the footage with Kling 4.5 on Higgsfield, used ElevenLabs for music and edited the animation by hand on twos, holding each drawing for two frames.",
+          "source": "https://www.youtube.com/watch?v=O1ZXxpjC3Ec"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-pinky-promise",
+      "title": "勾指起誓 · Pinky Promise",
+      "creator": "永夜温柔-音符直播",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1kVCyzWEAd/",
+      "url": "https://amusehall.com/videos/alt-pinky-promise/",
+      "cover": "https://amusehall.com/film-previews/alt-pinky-promise/66a0b423aab604ce.webp",
+      "posted": "2026-12-13",
+      "checked": "2026-12-20",
+      "likes": 93168,
+      "duration": "2:20",
+      "description": "Two versions of the same animated song play one above the other. Watch when each drawing starts to move with the music.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Claude Opus 5.5"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1kVCyzWEAd/",
+      "steps": [
+        {
+          "label": "Keep the instructions the same",
+          "text": "The creator gave GPT-6.3 Astra and Claude Opus 5.5 the same prompt to animate the song. The original wording was not shared.",
+          "source": "https://www.bilibili.com/video/BV1kVCyzWEAd/"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-check-please",
@@ -5419,6 +5898,125 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "x-jesus-vs-satan",
+      "title": "Jesus vs Satan",
+      "creator": "Animetion (@Animetionfilm)",
+      "platform": "X",
+      "post": "https://x.com/Animetionfilm/status/2134413212112368118",
+      "url": "https://amusehall.com/videos/x-jesus-vs-satan/",
+      "cover": "https://amusehall.com/film-previews/x-jesus-vs-satan/7354866b8e77212f.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-20",
+      "likes": 3030,
+      "duration": "2:57",
+      "description": "A quiet encounter on a sunlit street turns into an animated battle. Animetion used Kling AI and ChatGPT to picture a spiritual struggle as a physical fight.",
+      "tools": [
+        "Kling AI",
+        "ChatGPT"
+      ],
+      "aiSource": "https://x.com/Animetionfilm/status/2134413212112368118",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "alt-blue-slipper",
+      "title": "一只蓝拖鞋 · The blue slipper",
+      "creator": "我是日行一扇",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV17xUezPEUi/",
+      "url": "https://amusehall.com/videos/alt-blue-slipper/",
+      "posted": "2026-12-18",
+      "checked": "2026-12-20",
+      "likes": 15067,
+      "duration": "1:27",
+      "description": "A boy dodging his mother’s blue slipper flees through different eras of Chinese animation. The original post identifies the film as AI-generated.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV17xUezPEUi/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "alt-weasel-of-fortune",
+      "title": "你看我像啥 · What do I look like?",
+      "creator": "Flicker2045",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1SzUaz1EgB/",
+      "url": "https://amusehall.com/videos/alt-weasel-of-fortune/",
+      "cover": "https://amusehall.com/film-previews/alt-weasel-of-fortune/390982e85aeba131.webp",
+      "posted": "2026-12-18",
+      "checked": "2026-12-20",
+      "likes": 446698,
+      "duration": "5:00",
+      "description": "A passing remark turns a weasel into a god of wealth. When the thunder god visits three days later, he finds hundreds of new colleagues. Flicker2045 made episode four of 万妖城怪谈 with LibTV.",
+      "tools": [
+        "LibTV"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1SzUaz1EgB/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "alt-ghost-complaint",
+      "title": "我家闹人了 · A ghost files a complaint",
+      "creator": "Flicker2045",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1XAmRz1EQy/",
+      "url": "https://amusehall.com/videos/alt-ghost-complaint/",
+      "cover": "https://amusehall.com/film-previews/alt-ghost-complaint/beca7e15b9b49263.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-20",
+      "likes": 473437,
+      "duration": "4:53",
+      "description": "At six, Zhang Dabao tells his family there is a ghost under the bed. Twenty-six years later, the ghost reports a human haunting. Flicker2045 made episode three of 万妖城怪谈 with LibTV.",
+      "tools": [
+        "LibTV"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1XAmRz1EQy/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "alt-inspectors-arrive",
+      "title": "今天有神仙来视察 · A surprise inspection",
+      "creator": "Flicker2045",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV18umRzrEBX/",
+      "url": "https://amusehall.com/videos/alt-inspectors-arrive/",
+      "cover": "https://amusehall.com/film-previews/alt-inspectors-arrive/1d583bd9f9a214d4.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-20",
+      "likes": 189320,
+      "duration": "5:52",
+      "description": "Heaven receives a report that monsters are eating people. Ahead of an undercover inspection, the monsters get orders to pass for human. Flicker2045 made episode two of 万妖城怪谈 with LibTV.",
+      "tools": [
+        "LibTV"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV18umRzrEBX/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "alt-great-sage-mv",
+      "title": "齐天大圣 · The Great Sage",
+      "creator": "鹿幸lu",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1E5UTzoEoC/",
+      "url": "https://amusehall.com/videos/alt-great-sage-mv/",
+      "cover": "https://amusehall.com/film-previews/alt-great-sage-mv/f9742c934c2b1030.webp",
+      "posted": "2026-12-15",
+      "checked": "2026-12-20",
+      "likes": 152296,
+      "duration": "1:17",
+      "description": "A hand rises through dark water, followed by a staff in a shaft of light. 鹿幸lu credits GPT-6.3 Astra and Kling 4.5 for this Monkey King music video.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1E5UTzoEoC/",
+      "steps": [],
       "prompts": []
     },
     {

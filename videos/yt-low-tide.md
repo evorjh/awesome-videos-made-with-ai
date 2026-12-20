@@ -4,10 +4,12 @@
 
 A woman walks across wet sand. A second set of footprints is supposed to appear beside hers. CyberJungle tried the same six instructions in two versions of Seedance.
 
+<a href="https://amusehall.com/videos/yt-low-tide/"><img src="https://amusehall.com/film-previews/yt-low-tide/00063ebeb34900b2.webp" alt="Low Tide by CyberJungle" width="720"></a>
+
 - **Creator** · [CyberJungle](https://www.youtube.com/watch?v=gw4V6jnWpvs)
 - **Tools** · [Seedance 2.6](https://amusehall.com/videos/?tool=Seedance%202.6) · [Seedance 2.5](https://amusehall.com/videos/?tool=Seedance%202.5) · [Higgsfield](https://amusehall.com/videos/?tool=Higgsfield)
 - **Original post** · 2026-12-18 · 17:36
-- **Post activity** · 676 likes on 2026-12-19
+- **Post activity** · 745 likes on 2026-12-20
 
 ## Prompts
 
