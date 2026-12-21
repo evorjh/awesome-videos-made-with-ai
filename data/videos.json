@@ -72,6 +72,331 @@
       ]
     },
     {
+      "slug": "x-gift-from-the-heavens",
+      "title": "A Gift from the Heavens",
+      "creator": "Kōda (@aimikoda)",
+      "platform": "X",
+      "post": "https://x.com/aimikoda/status/2134814173767053678",
+      "url": "https://amusehall.com/videos/x-gift-from-the-heavens/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-21",
+      "likes": 513,
+      "duration": "0:45",
+      "description": "Haru peers around a wall and spots a girl in danger. Kōda shows how to open on a single eye when the reference image contains six panels.",
+      "tools": [
+        "Niji 8",
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://x.com/aimikoda/status/2134814173767053678",
+      "steps": [
+        {
+          "label": "Draw the panels",
+          "text": "Kōda made the panel images in Niji 8.",
+          "source": "https://x.com/aimikoda/status/2134937573273243762"
+        },
+        {
+          "label": "Separate the opening shot from the references",
+          "text": "The first panel supplies the opening frame. The other five describe the characters and props. Kōda gave each panel its own description.",
+          "source": "https://x.com/aimikoda/status/2134814346148487211"
+        },
+        {
+          "label": "Skip the zoom",
+          "text": "Kōda corrected the instruction for showing the first panel in a later reply.",
+          "source": "https://x.com/aimikoda/status/2134954245082292568"
+        },
+        {
+          "label": "Check the drafts",
+          "text": "Kōda reports that the opening worked in three out of four draft generations.",
+          "source": "https://x.com/aimikoda/status/2134814173767053678"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Kling · first frame",
+          "excerpt": true,
+          "text": "Fill the screen from the first instant with the top-left image alone.",
+          "source": "https://x.com/aimikoda/status/2134814346148487211"
+        },
+        {
+          "label": "Kling · corrected instruction",
+          "excerpt": true,
+          "text": "Show the panel 1 directly without zooming in.",
+          "source": "https://x.com/aimikoda/status/2134954245082292568"
+        }
+      ]
+    },
+    {
+      "slug": "x-ketchup-heart",
+      "title": "A heart in ketchup",
+      "creator": "Kiki (@Mayz1169)",
+      "platform": "X",
+      "post": "https://x.com/Mayz1169/status/2134981249605485007",
+      "url": "https://amusehall.com/videos/x-ketchup-heart/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-21",
+      "likes": 315,
+      "duration": "0:15",
+      "description": "A café server draws a heart on an omelette. Kiki made the animation with Muse Video 2 and linked the original Japanese prompt by @Eris_Create_Lab.",
+      "tools": [
+        "Muse Video 2",
+        "Renoise AI"
+      ],
+      "aiSource": "https://x.com/Mayz1169/status/2134981249605485007",
+      "steps": [
+        {
+          "label": "Trace the prompt",
+          "text": "Kiki points to the café music video prompt by @Eris_Create_Lab. The source below contains the template. Kiki did not list any changes to the wording.",
+          "source": "https://x.com/Mayz1169/status/2134982183412793680"
+        },
+        {
+          "label": "Frame the gesture",
+          "text": "The template calls for a single view of the server’s profile, the bottle and the heart taking shape.",
+          "source": "https://x.com/Eris_Create_Lab/status/2133349374252200070"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Café template by @Eris_Create_Lab · framing",
+          "excerpt": true,
+          "text": "真剣な横顔、スクイズボトル、描かれていくハートを同一画面内に収める。",
+          "source": "https://x.com/Eris_Create_Lab/status/2133349374252200070"
+        }
+      ]
+    },
+    {
+      "slug": "x-metro-carriage",
+      "title": "Inside a moving subway car",
+      "creator": "Semichenko (@semichenkko)",
+      "platform": "X",
+      "post": "https://x.com/semichenkko/status/2134801075806830611",
+      "url": "https://amusehall.com/videos/x-metro-carriage/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-21",
+      "likes": 681,
+      "duration": "0:18",
+      "description": "Two versions of a subway carriage run side by side. As the textures slide away, the differences in the seats, windows and lighting become easier to see.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Blender",
+        "Python"
+      ],
+      "aiSource": "https://x.com/semichenkko/status/2134801075806830611",
+      "steps": [
+        {
+          "label": "Build the carriage",
+          "text": "Semichenko’s instructions specify a late-1980s train, built with Blender Python. They divide the 18 seconds into four camera movements.",
+          "source": "https://x.com/semichenkko/status/2134801503160345040"
+        },
+        {
+          "label": "Light the space",
+          "text": "The prompt asks for light sources that line up with the ceiling fixtures and reflections of the seats in the glass.",
+          "source": "https://x.com/semichenkko/status/2134801503160345040"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Blender · lighting",
+          "excerpt": true,
+          "text": "Use large area lights aligned with the actual ceiling fixtures.",
+          "source": "https://x.com/semichenkko/status/2134801503160345040"
+        }
+      ]
+    },
+    {
+      "slug": "x-birthday-wish",
+      "title": "Birthday Wish",
+      "creator": "Sharon Riley (@Just_sharon7)",
+      "platform": "X",
+      "post": "https://x.com/Just_sharon7/status/2134658709913829608",
+      "url": "https://amusehall.com/videos/x-birthday-wish/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 366,
+      "duration": "0:56",
+      "description": "A woman celebrates her birthday from the window of a pink car. The person holding the camera has a very different reaction when she opens the bottle.",
+      "tools": [
+        "ElevenLabs Voice Design v4",
+        "Eleven LipSync"
+      ],
+      "aiSource": "https://x.com/Just_sharon7/status/2134658709913829608",
+      "steps": [
+        {
+          "label": "Cast the two voices",
+          "text": "At 0:14, Sharon Riley assigns May to the birthday girl and Noah to the camera operator. At 0:20, she adds a delivery cue to each line.",
+          "source": "https://x.com/Just_sharon7/status/2134658709913829608"
+        },
+        {
+          "label": "Match the performance",
+          "text": "Riley times the lines and uses Eleven LipSync to match the voices to the picture. The result follows the demonstration.",
+          "source": "https://x.com/Just_sharon7/status/2134658709913829608"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "ElevenLabs · delivery cue at 0:20",
+          "excerpt": true,
+          "text": "[shouting joyfully]",
+          "source": "https://x.com/Just_sharon7/status/2134658709913829608"
+        }
+      ]
+    },
+    {
+      "slug": "x-gym-refund",
+      "title": "I want a refund",
+      "creator": "Sharon Riley (@Just_sharon7)",
+      "platform": "X",
+      "post": "https://x.com/Just_sharon7/status/2134611358016512023",
+      "url": "https://amusehall.com/videos/x-gym-refund/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 413,
+      "duration": "0:31",
+      "description": "An upbeat gym instructor starts to regret her choice of weights. Sharon Riley gives a silent clip a voice that gets more annoyed with every repetition.",
+      "tools": [
+        "ElevenLabs Voice Design v4",
+        "Eleven LipSync"
+      ],
+      "aiSource": "https://x.com/Just_sharon7/status/2134611358016512023",
+      "steps": [
+        {
+          "label": "Choose a voice",
+          "text": "Riley selects Lottie in ElevenLabs, then writes a different delivery cue for each line. The voice directions appear at 0:07.",
+          "source": "https://x.com/Just_sharon7/status/2134611358016512023"
+        },
+        {
+          "label": "Match speech to movement",
+          "text": "Riley uses Eleven LipSync on the silent footage. The version with dialogue begins around 0:14.",
+          "source": "https://x.com/Just_sharon7/status/2134611358016512023"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "ElevenLabs · delivery cue at 0:07",
+          "excerpt": true,
+          "text": "[Breathless, dramatically frustrated, sarcastic]",
+          "source": "https://x.com/Just_sharon7/status/2134611358016512023"
+        }
+      ]
+    },
+    {
+      "slug": "x-lantern-koi",
+      "title": "Lantern Koi",
+      "creator": "AntonioAI (@AI_with_Antonio)",
+      "platform": "X",
+      "post": "https://x.com/AI_with_Antonio/status/2134650327840469254",
+      "url": "https://amusehall.com/videos/x-lantern-koi/",
+      "cover": "https://amusehall.com/film-previews/x-lantern-koi/a276d6af9157e56f.webp",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 1173,
+      "duration": "0:24",
+      "description": "A golden koi in a knitted hat swims through a snow-covered village with a lantern. The creator’s shared project shows how three shots fit a 24-second greeting.",
+      "tools": [
+        "Fish Creative Agent",
+        "Wan 3.0"
+      ],
+      "aiSource": "https://x.com/AI_with_Antonio/status/2134650327840469254",
+      "steps": [
+        {
+          "label": "Approve the design first",
+          "text": "AntonioAI asked Fish Creative Agent to show the character design and shot plan before making the video. Open “4 earlier turns” in the shared project to see the brief.",
+          "source": "https://fish.audio/app/image-video/agent/share/b070d3319405cbe74257667efdf08d68"
+        },
+        {
+          "label": "Keep the voice in time",
+          "text": "The project shows Wan 3.0 for shots two and three. The agent sped up the voice by a factor of 1.14 to fit the greeting, moving the cuts to 7.95 and 15.3 seconds.",
+          "source": "https://fish.audio/app/image-video/agent/share/b070d3319405cbe74257667efdf08d68"
+        },
+        {
+          "label": "Build the soundtrack",
+          "text": "The final mix layers piano and strings with wind, a crackling hearth and the sound of the lantern.",
+          "source": "https://fish.audio/app/image-video/agent/share/b070d3319405cbe74257667efdf08d68"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Fish Creative Agent · winter lighting",
+          "excerpt": true,
+          "text": "Every timber-and-stone cottage glows with warm amber window light, smoke curling gently from chimneys.",
+          "source": "https://fish.audio/app/image-video/agent/share/b070d3319405cbe74257667efdf08d68"
+        }
+      ]
+    },
+    {
+      "slug": "x-sunset-lookout",
+      "title": "A last look at sunset",
+      "creator": "MapleShaw (@msjiaozhu)",
+      "platform": "X",
+      "post": "https://x.com/msjiaozhu/status/2134502568089018453",
+      "url": "https://amusehall.com/videos/x-sunset-lookout/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 832,
+      "duration": "0:30",
+      "description": "A woman chats to the camera on an observation deck at dusk. The creator’s Chinese prompt gives the entire 30-second performance in one take.",
+      "tools": [
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/msjiaozhu/status/2134502568089018453",
+      "steps": [
+        {
+          "label": "Keep the same face",
+          "text": "MapleShaw assigned separate jobs to five images. Two establish identity and clothing, one sets the location and light, and two reinforce the face alone.",
+          "source": "https://x.com/msjiaozhu/status/2134502570999865361"
+        },
+        {
+          "label": "Time the goodbye",
+          "text": "The final four seconds call for two steps towards the sunset, an over-the-shoulder glance and a wave. The directions leave in wind and distant voices.",
+          "source": "https://x.com/msjiaozhu/status/2134502570999865361"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Muse Video 2 · camera direction",
+          "excerpt": true,
+          "text": "30 秒、16:9，一次直出，一镜到底，不要切镜，不要拆成多段。",
+          "source": "https://x.com/msjiaozhu/status/2134502570999865361"
+        }
+      ]
+    },
+    {
+      "slug": "x-wake-the-mountain",
+      "title": "Wake the mountain",
+      "creator": "Superior (@andreysuperior)",
+      "platform": "X",
+      "post": "https://x.com/andreysuperior/status/2134798034211160151",
+      "url": "https://amusehall.com/videos/x-wake-the-mountain/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 569,
+      "duration": "0:12",
+      "description": "A canoeist wakes a mountain giant. Four versions play together before the final one fills the screen. Superior shared four prompts for recreating the comparison.",
+      "tools": [
+        "GPT-6.3 Astra"
+      ],
+      "aiSource": "https://x.com/andreysuperior/status/2134798034211160151",
+      "steps": [
+        {
+          "label": "Build up the directions",
+          "text": "The creator added camera instructions, the movement of the water and timed actions over four attempts.",
+          "source": "https://x.com/andreysuperior/status/2134798034211160151"
+        },
+        {
+          "label": "Give the giant weight",
+          "text": "The fourth recreation prompt sets the opening of the eyes, a dip to water level and the giant’s reply at three, six and eight seconds.",
+          "source": "https://x.com/andreysuperior/status/2134798112971776405"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Recreation prompt 4 · camera",
+          "excerpt": true,
+          "text": "the camera dips toward the waterline before tilting upward, revealing the overwhelming scale of its face.",
+          "source": "https://x.com/andreysuperior/status/2134798112971776405"
+        }
+      ]
+    },
+    {
       "slug": "yt-last-delivery",
       "title": "The last delivery",
       "creator": "kaye.creatives",
@@ -1819,6 +2144,394 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "x-ring-from-above",
+      "title": "The ring from above",
+      "creator": "Avery Monroe (@AveryMonroe_1)",
+      "platform": "X",
+      "post": "https://x.com/AveryMonroe_1/status/2134919194286407986",
+      "url": "https://amusehall.com/videos/x-ring-from-above/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-21",
+      "likes": 328,
+      "duration": "0:45",
+      "description": "A martial arts bout in a crowded arena cuts from a high view of the ring to the fighters at arm’s length.",
+      "tools": [
+        "Seedance 2.6",
+        "Dreamina Canvas"
+      ],
+      "aiSource": "https://x.com/AveryMonroe_1/status/2134919194286407986",
+      "steps": [
+        {
+          "label": "Compare the movement",
+          "text": "Avery Monroe tested Seedance 2.6 in Dreamina Canvas and compared the choreography and camera movement with Seedance 2.5.",
+          "source": "https://x.com/AveryMonroe_1/status/2134919194286407986"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-three-streaks",
+      "title": "Three streaks of light",
+      "creator": "snipyyz (@Snipyyz)",
+      "platform": "X",
+      "post": "https://x.com/Snipyyz/status/2134837353059426788",
+      "url": "https://amusehall.com/videos/x-three-streaks/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-21",
+      "likes": 366,
+      "duration": "2:13",
+      "description": "Three fighters move so quickly that the clearest view of the battle is a knot of coloured trails in the night sky.",
+      "tools": [
+        "Kling 4.5",
+        "GPT-6.3 Astra"
+      ],
+      "aiSource": "https://x.com/Snipyyz/status/2134837353059426788",
+      "steps": [
+        {
+          "label": "Combine two tools",
+          "text": "The creator credits Kling 4.5 and Astra 6.3 for this fan animation without specifying which tool made each shot.",
+          "source": "https://x.com/Snipyyz/status/2134837353059426788"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "rd-three-step-minimax",
+      "title": "A three-step MiniMax test",
+      "creator": "u/Creative_aidumpster",
+      "platform": "Reddit",
+      "post": "https://www.reddit.com/r/StableDiffusion/comments/1ypdgi8/minimax_h3_8gb_vram_p3_3_step_model/",
+      "url": "https://amusehall.com/videos/rd-three-step-minimax/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "score": 873,
+      "duration": "0:46",
+      "description": "Can a graphics card with 8 GB of memory generate a long take? The creator reports that the 46-second example took 17½ minutes to make on an RTX 5050.",
+      "tools": [
+        "Krea 2",
+        "MiniMax H3",
+        "ComfyUI"
+      ],
+      "aiSource": "https://www.reddit.com/r/StableDiffusion/comments/1ypdgi8/minimax_h3_8gb_vram_p3_3_step_model/",
+      "steps": [
+        {
+          "label": "Design the character",
+          "text": "The artist created the character in Krea 2 and used a three-step version of MiniMax H3 to generate the video.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ypdgi8/minimax_h3_8gb_vram_p3_3_step_model/"
+        },
+        {
+          "label": "Run the long take",
+          "text": "The creator used a custom ComfyUI node to generate the clip in one pass and reports no manual work afterwards.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ypdgi8/comment/19ues2rz2svj7/"
+        },
+        {
+          "label": "Check the example length",
+          "text": "The linked test workflow stops at 15 seconds. The author explains that the version used for longer videos was still in development.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ypdgi8/comment/19ug6qcw1baua/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-sandstone-fight",
+      "title": "A fight in the dust",
+      "creator": "AI StackLab (@AIStackLabX)",
+      "platform": "X",
+      "post": "https://x.com/AIStackLabX/status/2134510321238950295",
+      "url": "https://amusehall.com/videos/x-sandstone-fight/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 329,
+      "duration": "0:43",
+      "description": "A fighter braces for a blow from a towering creature on a dusty plain. AI StackLab made the sequence as a first test of Seedance 2.6.",
+      "tools": [
+        "Seedance 2.6",
+        "Dreamina Canvas"
+      ],
+      "aiSource": "https://x.com/AIStackLabX/status/2134510321238950295",
+      "steps": [
+        {
+          "label": "Stage the action",
+          "text": "The creator generated this 3D anime fight with Seedance 2.6 while assembling the project in Dreamina Canvas.",
+          "source": "https://x.com/AIStackLabX/status/2134510321238950295"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-two-versions-of-a-fight",
+      "title": "Two versions of a fight",
+      "creator": "Adil Alimzhanov (@adilinthewild)",
+      "platform": "X",
+      "post": "https://x.com/adilinthewild/status/2134691743790751893",
+      "url": "https://amusehall.com/videos/x-two-versions-of-a-fight/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-21",
+      "likes": 348,
+      "duration": "0:21",
+      "description": "A fighter ducks as a long neck coils around the room. The two versions put the camera in different places during the same attack.",
+      "tools": [
+        "Higgsfield Anime Studio",
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/adilinthewild/status/2134691743790751893",
+      "steps": [
+        {
+          "label": "Hold the prompt steady",
+          "text": "Adil Alimzhanov ran the same prompt through both tools and compared the moving camera, faces, hands and linework. The post does not include the wording.",
+          "source": "https://x.com/adilinthewild/status/2134691743790751893"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-last-toy",
+      "title": "The Last Toy",
+      "creator": "AI Vision",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=rMXT79iNkjk",
+      "url": "https://amusehall.com/videos/yt-last-toy/",
+      "cover": "https://amusehall.com/film-previews/yt-last-toy/99bea7bab0496ce6.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-21",
+      "likes": 894,
+      "duration": "8:19",
+      "description": "An elderly toymaker finds a forgotten tin robot. AI Vision shows how the character drawings became a 45-second film and a matching poster.",
+      "tools": [
+        "HappyWan",
+        "Nano Banana 3",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=rMXT79iNkjk",
+      "steps": [
+        {
+          "label": "Set up the characters",
+          "text": "AI Vision used Nano Banana 3 for character and setting references, then generated the animation with HappyWan in CapCut Web.",
+          "source": "https://www.youtube.com/watch?v=rMXT79iNkjk&t=165s"
+        },
+        {
+          "label": "Compare the film with the shot list",
+          "text": "The creator wrote the prompt as a list of shots and checked their order, expressions and dialogue against the result.",
+          "source": "https://www.youtube.com/watch?v=rMXT79iNkjk&t=189s"
+        },
+        {
+          "label": "Finish the film",
+          "text": "The creator added a title and dialogue captions, then cut out the robot for the cover.",
+          "source": "https://www.youtube.com/watch?v=rMXT79iNkjk&t=381s"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-deskmates",
+      "title": "我和小克的同桌日常 · Deskmates",
+      "creator": "鲸仔不是大肥鱼",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1eJUNzyEjV/",
+      "url": "https://amusehall.com/videos/alt-deskmates/",
+      "cover": "https://amusehall.com/film-previews/alt-deskmates/3c66c5c410baa501.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-21",
+      "likes": 21544,
+      "duration": "1:07",
+      "description": "A teacher announces that the last child back to class must recite the lesson. Everyone takes off except one pupil, who strolls back with her hands behind her back.",
+      "tools": [
+        "updream"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1eJUNzyEjV/",
+      "steps": [
+        {
+          "label": "Draw the key moments",
+          "text": "The uploader credits updream for the visuals and used AI images as keyframes for three classroom jokes.",
+          "source": "https://www.bilibili.com/video/BV1eJUNzyEjV/"
+        },
+        {
+          "label": "Finish by hand",
+          "text": "The creator edited the shots, increased the resolution and added the subtitles.",
+          "source": "https://www.bilibili.com/video/BV1eJUNzyEjV/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-poets-duel",
+      "title": "苏轼与辛弃疾 · A duel in verse",
+      "creator": "时命AIGC",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1oxmZz4EPL/",
+      "url": "https://amusehall.com/videos/alt-poets-duel/",
+      "posted": "2026-12-17",
+      "checked": "2026-12-21",
+      "likes": 462276,
+      "duration": "2:03",
+      "description": "Two poets trade verses that take physical form. A sweep of black ink curls through a wall of fire.",
+      "tools": [
+        "Seko"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1oxmZz4EPL/",
+      "steps": [
+        {
+          "label": "Give the verses a shape",
+          "text": "时命AIGC credits Seko for generating the video and describes the encounter as two poets making friends through their writing.",
+          "source": "https://www.bilibili.com/video/BV1oxmZz4EPL/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-later-baba",
+      "title": "Later, Baba",
+      "creator": "Alper Dama",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Cg3ro4fHs2U",
+      "url": "https://amusehall.com/videos/yt-later-baba/",
+      "cover": "https://amusehall.com/film-previews/yt-later-baba/670b4eb61cf06053.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-21",
+      "likes": 1257,
+      "duration": "6:16",
+      "description": "Deniz keeps asking his father for a little time together. When the only answer is “later,” he draws a friend of his own, a pink paper robot named Robi.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=Cg3ro4fHs2U",
+      "steps": [
+        {
+          "label": "Start with a drawing",
+          "text": "Alper Dama wrote and directed this AI short in Dubai. His son drew Robi, and Dama used changes in the robot’s colours to tell part of the story.",
+          "source": "https://www.youtube.com/watch?v=Cg3ro4fHs2U"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-frozen-cafe",
+      "title": "Frozen Café",
+      "creator": "Smart AI Tools",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=N__DdIM0Wqc",
+      "url": "https://amusehall.com/videos/yt-frozen-cafe/",
+      "cover": "https://amusehall.com/film-previews/yt-frozen-cafe/1c8de50b678fed00.webp",
+      "posted": "2026-12-16",
+      "checked": "2026-12-21",
+      "likes": 603,
+      "duration": "7:43",
+      "description": "Time stops in a café. The filmmaker had to keep a waiter from blinking and make two customers look each other in the eye.",
+      "tools": [
+        "Claude",
+        "ElevenLabs",
+        "Seedream 5 Pro",
+        "Seedance 2.5",
+        "Eleven v4",
+        "ElevenLabs Dubbing v2"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=N__DdIM0Wqc",
+      "steps": [
+        {
+          "label": "Plan the room",
+          "text": "Smart AI Tools connected ElevenLabs to Claude and made four reference images in Seedream 5 Pro before generating the first cut with Seedance 2.5.",
+          "source": "https://www.youtube.com/watch?v=N__DdIM0Wqc&t=107s"
+        },
+        {
+          "label": "Keep the faces familiar",
+          "text": "The creator reused the same visual reference across cuts.",
+          "source": "https://www.youtube.com/watch?v=N__DdIM0Wqc&lc=UgzVd-H_vSrzZEiQgRN4AaABAg.Ae_Nsf2jBYNAe_eF2MiQ0e"
+        },
+        {
+          "label": "Fix the timing",
+          "text": "The filmmaker revised the 30-second edit for eye contact and a stray blink, then fitted the Eleven v4 narration around the dialogue.",
+          "source": "https://www.youtube.com/watch?v=N__DdIM0Wqc&t=196s"
+        },
+        {
+          "label": "Listen for the bell",
+          "text": "The music changes with the bell. The finished English cut starts at 5:23 and the Spanish version made with ElevenLabs Dubbing v2 at 6:07.",
+          "source": "https://www.youtube.com/watch?v=N__DdIM0Wqc&t=296s"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-one-prompt-duel",
+      "title": "Thirty-four shots, one duel",
+      "creator": "Julz Cea",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=xKSpiGeYzss",
+      "url": "https://amusehall.com/videos/yt-one-prompt-duel/",
+      "cover": "https://amusehall.com/film-previews/yt-one-prompt-duel/8c561ec1324b4617.webp",
+      "posted": "2026-12-16",
+      "checked": "2026-12-21",
+      "likes": 526,
+      "duration": "0:45",
+      "description": "A sword flashes through a dark corridor. Julz Cea packed 34 shots into one 45-second take, with a shaking camera and stretched drawings to suggest speed.",
+      "tools": [
+        "Kling 4.5",
+        "CapCut"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=xKSpiGeYzss",
+      "steps": [
+        {
+          "label": "Generate all 34 shots together",
+          "text": "Cea made the sequence with Kling 4.5 in CapCut using a single text prompt and no reference images. The creator describes the camera and impact frames but leaves out the prompt wording.",
+          "source": "https://www.youtube.com/watch?v=xKSpiGeYzss"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-on-a-thread",
+      "title": "On a thread",
+      "creator": "Sword Speed",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=yPjLQqHTm2Q",
+      "url": "https://amusehall.com/videos/yt-on-a-thread/",
+      "cover": "https://amusehall.com/film-previews/yt-on-a-thread/a476fa67202855b8.webp",
+      "posted": "2026-12-13",
+      "checked": "2026-12-21",
+      "likes": 354,
+      "duration": "1:17",
+      "description": "A fighter faces a red-clad opponent in a narrow vertical frame. Sword Speed stages this chapter of The Tower against a dark city skyline.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=yPjLQqHTm2Q",
+      "steps": [
+        {
+          "label": "Choose a visual reference",
+          "text": "Sword Speed credits Japanese animation from the late 1980s and early 1990s as the influence on this original series. The filmmaker identifies this chapter as AI animation without naming a model.",
+          "source": "https://www.youtube.com/watch?v=yPjLQqHTm2Q"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-mailboxes-know",
+      "title": "The Mailboxes Know",
+      "creator": "Steven Clark Kellogg",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=QhfnPqYEPA0",
+      "url": "https://amusehall.com/videos/yt-mailboxes-know/",
+      "cover": "https://amusehall.com/film-previews/yt-mailboxes-know/0fcd1e0dc1a2438d.webp",
+      "posted": "2026-12-10",
+      "checked": "2026-12-21",
+      "likes": 1311,
+      "duration": "4:10",
+      "description": "A child takes a gift out into the snow. As the parcel travels down the street, each neighbour adds something to it.",
+      "tools": [
+        "Seedance 2.5",
+        "ACE Studio"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=QhfnPqYEPA0",
+      "steps": [
+        {
+          "label": "Animate a neighbourhood",
+          "text": "Steven Clark Kellogg wrote the story and used Seedance 2.5 for the animation.",
+          "source": "https://www.youtube.com/watch?v=QhfnPqYEPA0"
+        },
+        {
+          "label": "Build the score",
+          "text": "Kellogg came up with the music and used ACE Studio to develop it further.",
+          "source": "https://www.youtube.com/watch?v=QhfnPqYEPA0"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-beyond-the-ridge",
@@ -5898,6 +6611,46 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "x-naughty-list",
+      "title": "The Naughty List · 11:59",
+      "creator": "jboogx.creative (@jboogx_creative)",
+      "platform": "X",
+      "post": "https://x.com/jboogx_creative/status/2134956898374107517",
+      "url": "https://amusehall.com/videos/x-naughty-list/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-21",
+      "likes": 486,
+      "duration": "1:41",
+      "description": "A close-up of Santa gives way to a whirl of red and blue shapes. The creator credits Midjourney, Kling and Suno for this holiday short.",
+      "tools": [
+        "Midjourney v9",
+        "Kling 4.5",
+        "Suno"
+      ],
+      "aiSource": "https://x.com/jboogx_creative/status/2134956898374107517",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "alt-ink-snow",
+      "title": "A fight in ink and snow",
+      "creator": "龙腾呀ya",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1EXUAz5EFQ/",
+      "url": "https://amusehall.com/videos/alt-ink-snow/",
+      "posted": "2026-12-15",
+      "checked": "2026-12-21",
+      "likes": 102442,
+      "duration": "1:07",
+      "description": "Two small figures race across a pale landscape that looks brushed onto paper. The artist credits Kling 4.5 Preview for this animation.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1EXUAz5EFQ/",
+      "steps": [],
       "prompts": []
     },
     {
