@@ -4,6 +4,8 @@
 
 A woman chats to the camera on an observation deck at dusk. The creator’s Chinese prompt gives the entire 30-second performance in one take.
 
+<a href="https://amusehall.com/videos/x-sunset-lookout/"><img src="https://amusehall.com/film-previews/x-sunset-lookout/0a63c6b252028e66.webp" alt="A last look at sunset by MapleShaw (&#64;msjiaozhu)" width="720"></a>
+
 - **Creator** · [MapleShaw (&#64;msjiaozhu)](https://x.com/msjiaozhu/status/2134502568089018453)
 - **Tools** · [Muse Video 2](https://amusehall.com/videos/?tool=Muse%20Video%202)
 - **Original post** · 2026-12-20 · 0:30

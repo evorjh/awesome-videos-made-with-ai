@@ -4,6 +4,8 @@
 
 A woman celebrates her birthday from the window of a pink car. The person holding the camera has a very different reaction when she opens the bottle.
 
+<a href="https://amusehall.com/videos/x-birthday-wish/"><img src="https://amusehall.com/film-previews/x-birthday-wish/86e55e30774887eb.webp" alt="Birthday Wish by Sharon Riley (&#64;Just_sharon7)" width="720"></a>
+
 - **Creator** · [Sharon Riley (&#64;Just\_sharon7)](https://x.com/Just_sharon7/status/2134658709913829608)
 - **Tools** · [ElevenLabs Voice Design v4](https://amusehall.com/videos/?tool=ElevenLabs%20Voice%20Design%20v4) · [Eleven LipSync](https://amusehall.com/videos/?tool=Eleven%20LipSync)
 - **Original post** · 2026-12-20 · 0:56

@@ -4,6 +4,8 @@
 
 A café server draws a heart on an omelette. Kiki made the animation with Muse Video 2 and linked the original Japanese prompt by &#64;Eris\_Create\_Lab.
 
+<a href="https://amusehall.com/videos/x-ketchup-heart/"><img src="https://amusehall.com/film-previews/x-ketchup-heart/980a11e78e343c30.webp" alt="A heart in ketchup by Kiki (&#64;Mayz1169)" width="720"></a>
+
 - **Creator** · [Kiki (&#64;Mayz1169)](https://x.com/Mayz1169/status/2134981249605485007)
 - **Tools** · [Muse Video 2](https://amusehall.com/videos/?tool=Muse%20Video%202) · [Renoise AI](https://amusehall.com/videos/?tool=Renoise%20AI)
 - **Original post** · 2026-12-21 · 0:15

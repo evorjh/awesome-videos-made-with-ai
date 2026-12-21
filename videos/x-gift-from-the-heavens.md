@@ -4,6 +4,8 @@
 
 Haru peers around a wall and spots a girl in danger. Kōda shows how to open on a single eye when the reference image contains six panels.
 
+<a href="https://amusehall.com/videos/x-gift-from-the-heavens/"><img src="https://amusehall.com/film-previews/x-gift-from-the-heavens/40711cc6583b2c01.webp" alt="A Gift from the Heavens by Kōda (&#64;aimikoda)" width="720"></a>
+
 - **Creator** · [Kōda (&#64;aimikoda)](https://x.com/aimikoda/status/2134814173767053678)
 - **Tools** · [Niji 8](https://amusehall.com/videos/?tool=Niji%208) · [Kling 4.5 Preview](https://amusehall.com/videos/?tool=Kling%204.5%20Preview)
 - **Original post** · 2026-12-21 · 0:45

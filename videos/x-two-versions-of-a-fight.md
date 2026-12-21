@@ -4,6 +4,8 @@
 
 A fighter ducks as a long neck coils around the room. The two versions put the camera in different places during the same attack.
 
+<a href="https://amusehall.com/videos/x-two-versions-of-a-fight/"><img src="https://amusehall.com/film-previews/x-two-versions-of-a-fight/62423200f5e37a3c.webp" alt="Two versions of a fight by Adil Alimzhanov (&#64;adilinthewild)" width="720"></a>
+
 - **Creator** · [Adil Alimzhanov (&#64;adilinthewild)](https://x.com/adilinthewild/status/2134691743790751893)
 - **Tools** · [Higgsfield Anime Studio](https://amusehall.com/videos/?tool=Higgsfield%20Anime%20Studio) · [Kling 4.5](https://amusehall.com/videos/?tool=Kling%204.5)
 - **Original post** · 2026-12-20 · 0:21

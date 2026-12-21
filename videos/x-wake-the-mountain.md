@@ -4,6 +4,8 @@
 
 A canoeist wakes a mountain giant. Four versions play together before the final one fills the screen. Superior shared four prompts for recreating the comparison.
 
+<a href="https://amusehall.com/videos/x-wake-the-mountain/"><img src="https://amusehall.com/film-previews/x-wake-the-mountain/92614f0f759f9db9.webp" alt="Wake the mountain by Superior (&#64;andreysuperior)" width="720"></a>
+
 - **Creator** · [Superior (&#64;andreysuperior)](https://x.com/andreysuperior/status/2134798034211160151)
 - **Tools** · [GPT-6.3 Astra](https://amusehall.com/videos/?tool=GPT-6.3%20Astra)
 - **Original post** · 2026-12-20 · 0:12
