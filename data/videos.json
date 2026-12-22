@@ -1,6 +1,160 @@
 {
   "videos": [
     {
+      "slug": "x-last-hill",
+      "title": "The last hill",
+      "creator": "Alex Patrascu (@maxescu)",
+      "platform": "X",
+      "post": "https://x.com/maxescu/status/2135099680971514178",
+      "url": "https://amusehall.com/videos/x-last-hill/",
+      "cover": "https://amusehall.com/film-previews/x-last-hill/be69c47cf8340c57.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 423,
+      "duration": "0:25",
+      "description": "A rover driver parks her machine for the last time. The still above the performance lets you see how little has to change for a goodbye to register.",
+      "tools": [
+        "Midjourney V9",
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/maxescu/status/2135099680971514178",
+      "steps": [
+        {
+          "label": "Keep the camera still",
+          "text": "Patrascu gave Muse Video 2 a Midjourney V9 portrait as the first frame. The prompt keeps the driver in one close-up for 25 seconds.",
+          "source": "https://x.com/maxescu/status/2135099680971514178"
+        },
+        {
+          "label": "Direct the pauses",
+          "text": "The script gives the driver time to listen between commands. Patrascu asks for a small laugh, a change of gaze and a few silent seconds after the final line.",
+          "source": "https://x.com/maxescu/status/2135099680971514178"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Muse Video 2 · the rover driver",
+          "kind": "full",
+          "text": "[Image 1] is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: it holds the frontal close-up of Image 1, screen light on her wet skin, and barely moves. A rover driver on the last shift of a fifteen-year mission talks to her machine on another world as she parks it for good. Spoken lines: She: \"Okay, old girl. Last hill.\" She watches. \"Ninety days, they gave you. Fifteen years.\" A small proud laugh. \"Park facing east. No. East. There.\" She breathes out. \"You'll get the sunrise.\" Her finger hovers. \"I'm switching your heater off now.\" Her eyes shine. \"Good girl.\" Award-level screen acting, completely believable: small and unforced, the thought arriving in the eyes before each line, breath catching, voices low and natural with real pauses, nothing theatrical. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, pores and wet skin texture stay visible, restrained handheld breathing with focus following small head movements. Each line is spoken once, clearly, in the order written, by the person named; the last word comes a few seconds before the end and the scene finishes in silence on a living face. Photoreal live action. Native production sound and the spoken voices only, no music. No captions, no subtitles, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+          "source": "https://x.com/maxescu/status/2135099680971514178",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-iron-string",
+      "title": "The Iron String",
+      "creator": "Higgsfield Animation",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=LFxKd0FbuQ4",
+      "url": "https://amusehall.com/videos/yt-iron-string/",
+      "cover": "https://amusehall.com/film-previews/yt-iron-string/b2e8408164034a13.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 822,
+      "duration": "23:23",
+      "description": "An archer questions a bandit hanging over a canyon. Higgsfield shows the request it gave Claude and the shot directions that came back for the 45-second opening.",
+      "tools": [
+        "Claude",
+        "Soul 2.0",
+        "Higgsfield Anime Studio"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=LFxKd0FbuQ4",
+      "steps": [
+        {
+          "label": "Delay the reveal",
+          "text": "The team wanted us to see what the archer could do before we saw her eyes. They made character and location references in Soul 2.0 and sent them to Anime Studio through Claude.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/anime-studio-full-anime-scene-breakdown"
+        },
+        {
+          "label": "Cut on the answer",
+          "text": "The opening prompt calls for four takes. Halfway through the bandit’s answer, the film cuts to the Dustwater sign and the music drops out. The two prompts below cover this opening scene.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/anime-studio-full-anime-scene-breakdown"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Opening scene · request to Claude",
+          "kind": "initial",
+          "text": "Generate a batch of four 45-second versions of the opening in Anime Studio using our references. Keep the gritty, hand-drawn look. 16:9, 1080p.\n\nA bandit hangs upside down over a canyon. The hooded archer asks where his boss is. She shoots his leg, then nicks the rope. Keep him suspended and her eyes hidden.\n\nAround 26s, cut mid-answer to the DUSTWATER sign. During the raid, she saves a father and daughter. One arrow disarms the bandit, two hit him. Reveal her as he falls.\n\nAdd Japanese dialogue, Western music and sound effects. No subtitles.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/anime-studio-full-anime-scene-breakdown",
+          "excerpt": false
+        },
+        {
+          "label": "Opening scene · Anime Studio",
+          "kind": "full",
+          "text": "Anime Studio · 16:9 · 1080p · 45 seconds. Generate four versions with the same references and shot plan. Gritty hand-drawn Japanese 2D Western, warm ink hatching, cel shadows and richly painted sandstone and timber. Keep the canyon's late-afternoon haze and Dustwater's dusty noon palette distinct.\n\nUse the adult archer, canyon bandit, gang leader, bowler-hat robber, townsman and daughter designs. Match the canyon and Dustwater backgrounds. The archer wears a cream hooded coat, olive scarf and brown quiver. Her dark wooden recurve bow has a wrapped grip and braided iron-wire string. Keep her eyes completely in shadow until the final reveal.\n\n0–5s. Wide canyon. A bandit hangs upside down by his ankles from the long branch on the right. The archer stands across the gap. Cut to his inverted view of her. Her hood shifts in the wind, but the shadow stays over her eyes. She asks quietly, 「あんたのボスはどこ？」 He sneers, 「教えるかよ。」\n\n5–10s. Cut from her fingers releasing the string to a single arrow striking one leg below the knee, clear of the bindings. Tilt up from his bound ankles along the taut rope to the branch. Cut wide to establish the drop.\n\n10–14.2s. In profile she draws a second arrow. Track along the shaft to the point, with the rope beside the branch visible beyond it. Release.\n\n14.2–17.8s. Extreme close-up. The arrow grazes the outer strands of the rope. A few fibres snap and curl away. The intact core stays taut. Cut directly to the bandit's reaction, still suspended at exactly the same height. Keep the branch, bindings and his position fixed. No drop, bounce or second break.\n\n17.8–25.8s. Frame her mouth beneath the hood. 「次は、全部切るよ。」 Hold on the remaining fibres under tension, then his eyes. He blurts out, 「待て！ 言うから！ ボスは今、あの——」 Cut him off before he names the town.\n\n25.8–30.5s. Hard cut to the painted DUSTWATER sign on the entrance arch. Hold long enough to read it. Outlaws ride into town, kick open the general store and carry out sacks of cash.\n\n30.5–33.8s. The tall gang leader in a black coat and red bandana barks, 「全部奪え！ 一人も生かすな！」 Cut from his gold tooth to the street.\n\n33.8–39.6s. A man in round glasses shields his little daughter. A bowler-hat bandit points his revolver at them. Establish the archer's line of fire clear of the pair. Close on the hammer clicking back.\n\n39.6–45s. Exactly three arrows in town. The first knocks the revolver away. As the bandit turns, two more hit him in quick succession. At ground level he falls into the foreground, revealing the archer beneath the town arch. Cut in as she lifts her chin. For the first time we see her olive-green eyes and ash-blonde bangs. Hold for the match into the street fight.\n\nJapanese dialogue only. Low Western strings, dry wind, bow twang, individual fibre snaps, hooves, splintering wood and the revolver hitting dirt. Leave a brief gap in the score at the sign. No subtitles, captions or logos.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/anime-studio-full-anime-scene-breakdown",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-thumba-launch",
+      "title": "A launch in Thumba",
+      "creator": "Luv Sankhla",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=JRoPS5XafOQ",
+      "url": "https://amusehall.com/videos/yt-thumba-launch/",
+      "cover": "https://amusehall.com/film-previews/yt-thumba-launch/07f13d3baaa2026c.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-22",
+      "likes": 540,
+      "duration": "20:52",
+      "description": "A rocket part will not fit, and the clock is ticking. Luv Sankhla opens his filmmaking lesson with a 20-second scene set in India in 1963. The full film starts at 17:52.",
+      "tools": [
+        "Claude",
+        "Blender",
+        "Three.js",
+        "Director’s Cut"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=JRoPS5XafOQ",
+      "steps": [
+        {
+          "label": "Compare two versions",
+          "text": "Sankhla shows how to build a shot in code, then has Claude control Blender. His shared prompts ask for a test frame at each stage before committing to the full render.",
+          "source": "https://www.youtube.com/watch?v=JRoPS5XafOQ&t=308s"
+        },
+        {
+          "label": "Build the rocket launch",
+          "text": "In a reply, Sankhla explains that he made the launch itself entirely in Blender. The breakdown also shows how he planned other shots for a video model.",
+          "source": "https://www.youtube.com/watch?v=JRoPS5XafOQ&lc=Ugw974WH9HQrTigIdEB4AaABAg.AegLBptsZAxAegkZVbCv0T"
+        },
+        {
+          "label": "Separate the camera from the picture",
+          "text": "His Director’s Cut tool lets him plan a camera move. The video template uses that clip for camera movement and a separate still for the first frame.",
+          "source": "https://www.youtube.com/watch?v=JRoPS5XafOQ&t=823s"
+        },
+        {
+          "label": "Read the templates",
+          "text": "Sankhla shared twelve reusable prompts with the lesson. These are templates 4, 5 and 11. The bracketed shot number is a placeholder in his original file.",
+          "source": "https://drive.google.com/file/d/1Z3r2lw7z7hKy4YZ4GdYhL6wkSk1IFrHB/view"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Template 4 · first ten seconds in code",
+          "kind": "full",
+          "text": "Make the first 10 seconds of this film using only code: one HTML file with three.js, no pictures,\nno downloads, the sound made in code too. Use real sizes in metres. It must look like a real film\nshot, not a game. Then render it frame by frame in a headless browser and make an MP4.",
+          "source": "https://drive.google.com/file/d/1Z3r2lw7z7hKy4YZ4GdYhL6wkSk1IFrHB/view",
+          "excerpt": false
+        },
+        {
+          "label": "Template 5 · the same shot in Blender",
+          "kind": "full",
+          "text": "Make the same 10 seconds in Blender. Run Blender in the background with Python scripts, I won't\ntouch it. Grey box first, then the place, then the light. Show me a test still after every step.\nBefore the final render, render one frame, tell me how long the whole shot will take, and wait\nfor my yes.",
+          "source": "https://drive.google.com/file/d/1Z3r2lw7z7hKy4YZ4GdYhL6wkSk1IFrHB/view",
+          "excerpt": false
+        },
+        {
+          "label": "Template 11 · directing a video shot",
+          "kind": "full",
+          "text": "Write the video prompt for shot [n] in six parts: setup, cast, stages, visual style, audio\n(start with \"no background music\"), consistency. Video 1 is the camera movement reference only\n(Director's Cut export). Image 1 is the first frame. Use the character's voice reference clip.\nMake a 480p draft first and tell me the credits before you generate.",
+          "source": "https://drive.google.com/file/d/1Z3r2lw7z7hKy4YZ4GdYhL6wkSk1IFrHB/view",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "rd-claude-skynet",
       "title": "Claude becomes Skynet",
       "creator": "u/ThePsyPaul_",
@@ -2150,6 +2304,101 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "rd-maybe-after-party",
+      "title": "Maybe",
+      "creator": "Dorothy Jean Thompson (u/Cheap_Credit_3957)",
+      "platform": "Reddit",
+      "post": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/",
+      "url": "https://amusehall.com/videos/rd-maybe-after-party/",
+      "cover": "https://amusehall.com/film-previews/rd-maybe-after-party/de61d8fc7e64fe85.webp",
+      "posted": "2026-12-20",
+      "checked": "2026-12-22",
+      "score": 551,
+      "duration": "3:31",
+      "description": "A singer walks through a house after a 1990s party. Thompson tested twenty scenes over a weekend, saving the final renders for the two nights in between.",
+      "tools": [
+        "ComfyUI",
+        "MiniMax H3",
+        "Claude",
+        "YuE2",
+        "Suno"
+      ],
+      "aiSource": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/",
+      "steps": [
+        {
+          "label": "Draft in two steps",
+          "text": "Thompson and Claude worked through each scene in her ComfyUI Video Builder. A two-step MiniMax H3 draft let her test ten seconds of action in under three minutes.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/"
+        },
+        {
+          "label": "Keep the settings",
+          "text": "She kept the prompt, seed, first frame and character sheets. She rendered the scene again with 20 steps and self-refinement, then enlarged it on a second pass. Her reply shows the drafts beside the finished shots.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/comment/19uf64msd8fsw/"
+        },
+        {
+          "label": "Keep the vocal character",
+          "text": "Thompson wrote lyrics with Claude, made the song in YuE2 and set audio influence to 75% for the Suno cover.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/"
+        },
+        {
+          "label": "Compare the two passes",
+          "text": "Thompson shared a ComfyUI workflow with the settings for both passes. She added the 1990s look after assembling the scenes.",
+          "source": "https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/main/Workflows/MiniMax-H3-Two-Stage-Sampling-v2/workflows/VRGDG_MiniMaxH3_2Pass_MusicVideo_Shareable.json"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-too-handsome",
+      "title": "A face everyone remembers",
+      "creator": "往事留声机",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1njUazaEHW/",
+      "url": "https://amusehall.com/videos/alt-too-handsome/",
+      "posted": "2026-12-18",
+      "checked": "2026-12-22",
+      "likes": 22540,
+      "duration": "2:44",
+      "description": "From a hospital room to a crowded classroom, everyone turns to look at the same person. The camera shows the world through his eyes.",
+      "tools": [
+        "HappyWan"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1njUazaEHW/",
+      "steps": [
+        {
+          "label": "Let the reactions tell the story",
+          "text": "往事留声机 keeps the camera in the lead character’s place as he grows up. The sponsor credit names Qianwen and describes generating video with HappyWan.",
+          "source": "https://www.bilibili.com/video/BV1njUazaEHW/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "alt-shinjuku-impact",
+      "title": "Shinjuku · The impact",
+      "creator": "-桥海鱼-",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1ZXUAz5Ej6/",
+      "url": "https://amusehall.com/videos/alt-shinjuku-impact/",
+      "posted": "2026-12-15",
+      "checked": "2026-12-22",
+      "likes": 137354,
+      "duration": "1:13",
+      "description": "Red streaks cut across a fight in Shinjuku. The scene shifts from a close look at the attack to a view of the street below.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1ZXUAz5Ej6/",
+      "steps": [
+        {
+          "label": "Animate the fight",
+          "text": "The animator credits Kling 4.5 Preview. Watch how a close shot of the slashes gives way to a much wider view of their path through the city.",
+          "source": "https://www.bilibili.com/video/BV1ZXUAz5Ej6/"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-ring-from-above",
