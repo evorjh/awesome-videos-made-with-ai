@@ -2,13 +2,27 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**217 videos** · **193 with making-of notes** · **52 with creator prompts or excerpts**
+**230 videos** · **204 with making-of notes** · **58 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-apartment-4c/"><img src="https://amusehall.com/film-previews/x-apartment-4c/738583fcf7f82f3a.webp" alt="The door to apartment 4C by Chetaslua (&#64;chetaslua)" width="100%"></a><br><b><a href="videos/x-apartment-4c.md">The door to apartment 4C</a></b><br><sub>Chetaslua (&#64;chetaslua)<br>GPT Ada · Claude Opus 5.6 · Higgsfield Arena</sub><br><sub><a href="https://x.com/chetaslua/status/2135438881587974274">▶ X</a> · <a href="videos/x-apartment-4c.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-yellow-top/"><img src="https://amusehall.com/film-previews/x-yellow-top/2a23e4982ca78f44.webp" alt="A change behind one hand by chris (&#64;chrisonss)" width="100%"></a><br><b><a href="videos/x-yellow-top.md">A change behind one hand</a></b><br><sub>chris (&#64;chrisonss)<br>Muse Image 2 · Muse Video 2</sub><br><sub><a href="https://x.com/chrisonss/status/2135438650653495364">▶ X</a> · <a href="videos/x-yellow-top.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ten-anime-styles/"><img src="https://amusehall.com/film-previews/x-ten-anime-styles/e65b796206d55cce.webp" alt="One rooftop in ten anime styles by DogukanE. (&#64;dogukanbuilds)" width="100%"></a><br><b><a href="videos/x-ten-anime-styles.md">One rooftop in ten anime styles</a></b><br><sub>DogukanE. (&#64;dogukanbuilds)<br>Kling 4.5</sub><br><sub><a href="https://x.com/dogukanbuilds/status/2135044439319965724">▶ X</a> · <a href="videos/x-ten-anime-styles.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-winter-scrolls/"><img src="https://amusehall.com/film-previews/x-winter-scrolls/2793e7d17f56545f.webp" alt="Twelve winter scrolls by 迪威 (&#64;fadeaway2024)" width="100%"></a><br><b><a href="videos/x-winter-scrolls.md">Twelve winter scrolls</a></b><br><sub>迪威 (&#64;fadeaway2024)<br>Midjourney V9 · Seedance 2.6</sub><br><sub><a href="https://x.com/fadeaway2024/status/2134981804453245141">▶ X</a> · <a href="videos/x-winter-scrolls.md#prompts">Full prompt</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-noodle-counter/"><img src="https://amusehall.com/film-previews/yt-noodle-counter/6c9cf7badbde7bdf.webp" alt="Across the noodle counter by Flick · Chloe" width="100%"></a><br><b><a href="videos/yt-noodle-counter.md">Across the noodle counter</a></b><br><sub>Flick · Chloe<br>Midjourney · Kling 4.5 · Flick</sub><br><sub><a href="https://www.youtube.com/watch?v=BrV_QLSZEXA">▶ YouTube</a> · <a href="videos/yt-noodle-counter.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
+
+- **[The Christmas ad in coloured blocks](videos/rd-christmas-blocking.md)** · Arturo Pola (u/a-ijoe) · Claude · Blender · MiniMax H3 · WanGP · [▶ Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/) · [Multiple prompts](videos/rd-christmas-blocking.md#prompts)
 
 <table>
 <tr>
@@ -27,14 +41,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (5)
+- [Full prompts](#full-prompts) (11)
 - [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (141)
-  - [YouTube](#youtube) (55)
+- [How it was made](#how-it-was-made) (146)
+  - [YouTube](#youtube) (58)
   - [Bilibili](#bilibili) (35)
   - [Reddit](#reddit) (28)
-  - [X](#x) (23)
-- [AI credits](#ai-credits) (24)
+  - [X](#x) (25)
+- [AI credits](#ai-credits) (26)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
 
@@ -132,6 +146,14 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-zombie-outbreak/"><img src="https://amusehall.com/film-previews/yt-zombie-outbreak/1ed5bd037009aef4.webp" alt="Zombie Outbreak by ProvenTube" width="100%"></a><br><b><a href="videos/yt-zombie-outbreak.md">Zombie Outbreak</a></b><br><sub>ProvenTube<br>Claude Code · Claude Opus</sub><br>Animate the town in code<br><sub><a href="https://www.youtube.com/watch?v=J2EopgebrxM">▶ YouTube</a> · <a href="videos/yt-zombie-outbreak.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-orb-nightfall/"><img src="https://amusehall.com/film-previews/yt-orb-nightfall/f5f020fd96101e53.webp" alt="The Orb · Nightfall by Beyondmade" width="100%"></a><br><b><a href="videos/yt-orb-nightfall.md">The Orb · Nightfall</a></b><br><sub>Beyondmade<br>Seedance</sub><br>Build the seaside sequence<br><sub><a href="https://www.youtube.com/watch?v=bAQ7SkY2FfE">▶ YouTube</a> · <a href="videos/yt-orb-nightfall.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-pachai/"><img src="https://amusehall.com/film-previews/yt-pachai/86d4554d63042063.webp" alt="PACHAI · The Green Cloth by VikeyAi" width="100%"></a><br><b><a href="videos/yt-pachai.md">PACHAI · The Green Cloth</a></b><br><sub>VikeyAi</sub><br>Build the village and its sound<br><sub><a href="https://www.youtube.com/watch?v=9ydSCY7Afi4">▶ YouTube</a> · <a href="videos/yt-pachai.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -337,6 +359,13 @@ These creators shared details of their process. Each entry links the steps to th
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-remote-control/"><img src="https://amusehall.com/film-previews/x-remote-control/d1b230b56a90d4e8.webp" alt="小宇宙 × 月光 · The remote control by CryptoMaid (&#64;maid_crypto)" width="100%"></a><br><b><a href="videos/x-remote-control.md">小宇宙 × 月光 · The remote control</a></b><br><sub>CryptoMaid (&#64;maid_crypto)<br>Kling 4.5</sub><br>Keep the fights one on one<br><sub><a href="https://x.com/maid_crypto/status/2135669685001592985">▶ X</a> · <a href="videos/x-remote-control.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-flower-field/"><img src="https://amusehall.com/film-previews/x-flower-field/e66c4734f4b5609a.webp" alt="花田与星光 · A duel in the meadow by CryptoMaid (&#64;maid_crypto)" width="100%"></a><br><b><a href="videos/x-flower-field.md">花田与星光 · A duel in the meadow</a></b><br><sub>CryptoMaid (&#64;maid_crypto)<br>Midjourney Niji 8 · Kling 4.5</sub><br>Put the cards beside the characters<br><sub><a href="https://x.com/maid_crypto/status/2135400225867190468">▶ X</a> · <a href="videos/x-flower-field.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ring-from-above/"><img src="https://amusehall.com/film-previews/x-ring-from-above/ea950df99fb350de.webp" alt="The ring from above by Avery Monroe (&#64;AveryMonroe_1)" width="100%"></a><br><b><a href="videos/x-ring-from-above.md">The ring from above</a></b><br><sub>Avery Monroe (&#64;AveryMonroe_1)<br>Seedance 2.6 · Dreamina Canvas</sub><br>Compare the movement<br><sub><a href="https://x.com/AveryMonroe_1/status/2134919194286407986">▶ X</a> · <a href="videos/x-ring-from-above.md#how-it-was-made">How it was made</a></sub></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-three-streaks/"><img src="https://amusehall.com/film-previews/x-three-streaks/ce07e66b26b9d667.webp" alt="Three streaks of light by snipyyz (&#64;Snipyyz)" width="100%"></a><br><b><a href="videos/x-three-streaks.md">Three streaks of light</a></b><br><sub>snipyyz (&#64;Snipyyz)<br>Kling 4.5 · GPT-6.3 Astra</sub><br>Combine two tools<br><sub><a href="https://x.com/Snipyyz/status/2134837353059426788">▶ X</a> · <a href="videos/x-three-streaks.md#how-it-was-made">How it was made</a></sub></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-sandstone-fight/"><img src="https://amusehall.com/film-previews/x-sandstone-fight/2b9365c7349f5d27.webp" alt="A fight in the dust by AI StackLab (&#64;AIStackLabX)" width="100%"></a><br><b><a href="videos/x-sandstone-fight.md">A fight in the dust</a></b><br><sub>AI StackLab (&#64;AIStackLabX)<br>Seedance 2.6 · Dreamina Canvas</sub><br>Stage the action<br><sub><a href="https://x.com/AIStackLabX/status/2134510321238950295">▶ X</a> · <a href="videos/x-sandstone-fight.md#how-it-was-made">How it was made</a></sub></td>
@@ -383,6 +412,13 @@ These creators shared details of their process. Each entry links the steps to th
 ## AI credits
 
 These creators confirmed they used AI. Each entry links to the original credit. If you know of a breakdown, please [send the source](https://github.com/evorjh/awesome-videos-made-with-ai/issues/new?template=change-or-removal.yml).
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-duckling-crossing/"><img src="https://amusehall.com/film-previews/x-duckling-crossing/e23c675375d0edc8.webp" alt="A duckling crosses the river by Sharon Riley (&#64;Just_sharon7)" width="100%"></a><br><b><a href="videos/x-duckling-crossing.md">A duckling crosses the river</a></b><br><sub>Sharon Riley (&#64;Just_sharon7)<br>Fish Creative · Seedance 2.0 Mini</sub><br><sub><a href="https://x.com/Just_sharon7/status/2135037241315545416">▶ X</a> · <a href="videos/x-duckling-crossing.md#ai-credit">AI credit</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-the-charge/"><img src="https://amusehall.com/film-previews/yt-the-charge/3df35095ad1314e8.webp" alt="The Charge by Mason Drake" width="100%"></a><br><b><a href="videos/yt-the-charge.md">The Charge</a></b><br><sub>Mason Drake</sub><br><sub><a href="https://www.youtube.com/watch?v=93vMNeJNzTI">▶ YouTube</a> · <a href="videos/yt-the-charge.md#ai-credit">AI credit</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>

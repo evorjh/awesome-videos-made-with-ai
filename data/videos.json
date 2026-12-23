@@ -1,6 +1,335 @@
 {
   "videos": [
     {
+      "slug": "x-apartment-4c",
+      "title": "The door to apartment 4C",
+      "creator": "Chetaslua (@chetaslua)",
+      "platform": "X",
+      "post": "https://x.com/chetaslua/status/2135438881587974274",
+      "url": "https://amusehall.com/videos/x-apartment-4c/",
+      "cover": "https://amusehall.com/film-previews/x-apartment-4c/738583fcf7f82f3a.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-23",
+      "likes": 1269,
+      "duration": "0:40",
+      "description": "A shadow passes the peephole. Two versions of a 20-second thriller play one above the other, with a different model in charge of each one.",
+      "tools": [
+        "GPT Ada",
+        "Claude Opus 5.6",
+        "Higgsfield Arena"
+      ],
+      "aiSource": "https://x.com/chetaslua/status/2135438881587974274",
+      "steps": [
+        {
+          "label": "Give both models the same scene",
+          "text": "Chetaslua asked for the thriller to run entirely in code, with no external assets. Watch how each version handles the light coming through the door.",
+          "source": "https://x.com/chetaslua/status/2135438881587974274"
+        },
+        {
+          "label": "Compare the results",
+          "text": "The creator checked the Ada result in Higgsfield Arena. The film labels the top view GPT Ada and the bottom one Opus 5.6.",
+          "source": "https://x.com/chetaslua/status/2135438881587974274"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The same 20-second scene for both models",
+          "kind": "full",
+          "text": "Thriller, 20 seconds. A shadow crosses a peephole before four masked officers enter apartment 4C and search its dark rooms. They find a board about themselves, including a fresh peephole photo still developing; red dots appear on their helmets and the lights go out. in pure code no external assets",
+          "source": "https://x.com/chetaslua/status/2135438881587974274",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-yellow-top",
+      "title": "A change behind one hand",
+      "creator": "chris (@chrisonss)",
+      "platform": "X",
+      "post": "https://x.com/chrisonss/status/2135438650653495364",
+      "url": "https://amusehall.com/videos/x-yellow-top/",
+      "cover": "https://amusehall.com/film-previews/x-yellow-top/2a23e4982ca78f44.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-23",
+      "likes": 385,
+      "duration": "0:13",
+      "description": "A woman holds up a yellow top and reaches toward the phone. When she pulls her hand back she is wearing it. The prompt times the change to the instant her palm covers the lens.",
+      "tools": [
+        "Muse Image 2",
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/chrisonss/status/2135438650653495364",
+      "steps": [
+        {
+          "label": "Start from a reference image",
+          "text": "The creator used Muse Image 2 and Muse Video 2. The video instructions lock the first frame to a reference image and keep the phone still.",
+          "source": "https://x.com/chrisonss/status/2135438650653495364"
+        },
+        {
+          "label": "Hide the wardrobe change",
+          "text": "Between 6.5 and 7.5 seconds the hand fills the frame. The instructions specify how to bring the room back into focus and ask for a silent generation so music can be added later.",
+          "source": "https://x.com/chrisonss/status/2135438650653495364"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Muse Video 2 · one continuous wardrobe change",
+          "kind": "full",
+          "text": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone front-camera video, 13.19 seconds, 24 FPS. Authentic TikTok-style outfit transition video recorded in a bedroom using a stationary smartphone.\n\nUse the attached image as the exact starting frame and visual reference. Preserve the woman's facial identity, facial proportions, skin tone, natural skin texture, body shape, long dark wavy hair and accessories throughout the entire video.\n\nShe initially wears a fitted white short-sleeved top and dark charcoal athletic shorts while holding a mustard-yellow sleeveless crop top. Only the white top changes during the outfit transition. Everything else remains completely consistent.\n\n=== ACTION & NATURAL MOVEMENT ===\n\n0–3s: She stands facing the stationary camera, holding the mustard-yellow crop top by one shoulder strap with her raised hand on the right side of the frame. Her other hand rests casually across her lower torso. She alternates between looking at the camera and glancing upward toward the garment, making small, playful smiles and subtle head tilts. The yellow fabric hangs loosely and gently rotates with her wrist movements.\n\n3–5s: She lowers the yellow top and grabs it with both hands, unfolding it naturally before holding it up by its shoulder straps in front of her chest. She briefly displays the garment toward the camera with a soft, confident smile. The fabric folds, stretches and settles realistically between her fingers.\n\n5–6.5s: She takes a small step toward the camera while gathering the yellow top against her torso with one hand. Her face becomes larger within the frame. She makes a subtle playful pout and raises her free hand toward the camera, with her palm facing directly toward the lens and her fingers naturally extended.\n\n6.5–7.5s: She moves her open palm directly toward the phone until it completely covers the camera lens. The hand becomes progressively larger and naturally out of focus as it approaches. Visible palm lines, realistic skin texture and natural finger proportions. Perform a single invisible hard cut while the entire lens is fully covered.\n\n7.5–9s: She withdraws her hand from the lens, revealing herself wearing the exact same mustard-yellow sleeveless crop top she was previously holding. The white top is now completely replaced. Her shorts, hairstyle, jewelry, facial identity and surrounding environment remain unchanged. She briefly lowers her eyelids, makes a subtle pout and steps backward into her original position.\n\n9–11s: She places both hands on her hips, elbows pointing naturally outward, and casually displays the new outfit. She subtly shifts her body weight between her legs while maintaining relaxed eye contact and a confident expression.\n\n11–12s: Keeping one hand on her hip, she raises the other hand toward her temple and gently brushes a section of hair away from her face. She tilts her head slightly, briefly closes her eyes and forms a soft, spontaneous smile.\n\n12–13.19s: She returns both hands to her hips, straightens her head and makes a relaxed, satisfied smile. Her shoulders and hair continue making subtle natural movements. The recording ends abruptly while she is still posing.\n\n=== HAND-COVER OUTFIT TRANSITION ===\n\nThe outfit change must occur exclusively while the palm completely obstructs the camera lens. Before the obstruction, she wears the white short-sleeved top and physically holds the yellow garment. After the obstruction, she wears the yellow sleeveless crop top and no longer holds any garment.\n\nThe yellow top must retain the exact same mustard-yellow color, fabric texture, neckline, shoulder straps and design shown before the transition.\n\nNo visible clothing transformation, magical morphing, dissolving fabric, digital transition effects or artificial flashes. The transition must look like two authentic smartphone recordings seamlessly joined through a traditional hand-cover TikTok transition.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone front-camera recording, positioned on a stable surface at approximately waist-to-chest height.\n\nMaintain the same camera position, viewing angle, focal length and background composition throughout both sequences. Frame the woman from the top of her head to her upper thighs, with substantial empty space above her and the bedroom ceiling visible.\n\nThe subject changes size within the frame exclusively by physically approaching or stepping away from the camera.\n\nInclude realistic smartphone autofocus behavior as her palm approaches the lens, brief natural exposure changes during complete lens obstruction and subtle motion blur during faster hand movements.\n\nNo artificial zoom, camera tracking, cinematic movement, camera shake or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic lip compression, tiny eyebrow adjustments and smooth, slightly asymmetrical facial expressions. Every gesture feels casual, spontaneous and unplanned.\n\nHer long dark wavy hair reacts naturally to gravity, head tilts, hand movements and changes in posture. Individual strands move independently with realistic weight, momentum and delayed secondary motion.\n\nThe yellow garment behaves like real lightweight, stretchy fabric. It naturally folds, twists, hangs and unfolds according to gravity and the movement of her hands. Her fingers maintain believable physical contact with the fabric without clipping or deformation.\n\nAfter the outfit change, the yellow top fits naturally against her torso, maintaining realistic fabric tension and subtle folds as she moves.\n\nInclude small weight transfers, relaxed shoulders, natural breathing movements and subtle posture adjustments. No robotic movements or exaggerated model-like posing.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nPreserve the exact bright residential bedroom environment from the reference image, including off-white walls, high ceiling with visible structural beams, recessed ceiling lights, rectangular ventilation grille, mirrored surfaces, light-colored furniture, wooden flooring and the partially visible bed on the right side of the frame.\n\nSoft natural daylight illuminates her face and body from the front, creating gentle shadows and realistic highlights across her skin and hair.\n\nMaintain identical lighting direction, color temperature, background geometry and object placement before and after the outfit transition.\n\nAuthentic iPhone front-camera image quality with mild digital compression, realistic smartphone sharpening, subtle noise and occasional motion softness.\n\nPreserve visible pores, natural skin imperfections and realistic hair texture. No beauty filters, skin smoothing, artificial background blur, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, intentional lip-syncing, footsteps, breathing, fabric rustling, phone handling sounds, environmental sounds or background music.\n\nHer occasional lip pursing, subtle mouth movements and spontaneous smiles remain completely silent and naturally connected to her facial expressions.\n\nMusic will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, inconsistent hair length, disappearing accessories, unnatural fingers, distorted hands, floating fabric, robotic expressions, repetitive movements, background warping or flickering textures.\n\nOnly one invisible hard cut while the palm completely covers the camera lens. No additional cuts, artificial transitions, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from an authentic 13-second iPhone TikTok outfit transition video of the exact woman in the attached reference image, casually displaying a mustard-yellow crop top, covering the camera with her palm, revealing herself wearing the garment and naturally posing in front of the camera.",
+          "source": "https://x.com/chrisonss/status/2135438650653495364",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "rd-christmas-blocking",
+      "title": "The Christmas ad in coloured blocks",
+      "creator": "Arturo Pola (u/a-ijoe)",
+      "platform": "Reddit",
+      "post": "https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/",
+      "url": "https://amusehall.com/videos/rd-christmas-blocking/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-23",
+      "score": 548,
+      "duration": "1:00",
+      "description": "The filmmaker plays the first minute of a Christmas ad beside the rough 3D footage that guided it. A stack of olive blocks on the left becomes Sofía at a café table on the right.",
+      "tools": [
+        "Claude",
+        "Blender",
+        "MiniMax H3",
+        "WanGP"
+      ],
+      "aiSource": "https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/",
+      "steps": [
+        {
+          "label": "Build the room once",
+          "text": "Arturo gave Claude a photograph and used its Python scripts to build the room in Blender. He gave each actor a different colour and kept the furniture grey.",
+          "source": "https://crisalida.pictures/magazine/article.html?a=refs-3d&ref=reddit"
+        },
+        {
+          "label": "Give the camera a human touch",
+          "text": "He moved the camera by about a centimetre to mimic a handheld shot. In WanGP, MiniMax H3 followed the camera and the blocks while the prompt matched the colours to the actor references.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/"
+        },
+        {
+          "label": "Try the method in a browser",
+          "text": "The first prompt is the complete five-second Sofía shot. The second is a separate Three.js practice example the creator shared in a reply. He used Blender for the ad.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/comment/19ugpal1tjan4/"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "MiniMax H3 · Sofía at the table",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1> is Sofía in <Picture 1>, a Spanish woman of about forty with shoulder-length wavy dark-blonde hair with lighter honey streaks, an olive-green cotton overshirt with two chest pockets worn open over a white T-shirt, thin layered gold necklaces with a small coin pendant, small gold earrings up the ear and a watch on her wrist; <Picture 1> supplies her face, hair, body, skin and clothing, and in the target video she sits in a café armchair. In the target video she talks the way people really talk to their sister over coffee when the sister has just snapped at them: she backs off at once with a half laugh, then tries a new idea, thinking it up as she says it, at a normal conversational volume, her words running into each other. She speaks in Castilian Spanish with the accent of Madrid, in the voice of a Spanish woman of about forty: a bright, slightly husky mid voice, breath audible between phrases, at a quick everyday pace that slows down where she is still finding the words. Her tone is conciliatory and amused, a little teasing, then warm and hopeful as she proposes.\n<Subject 2> is the café behind her in <Picture 2>: salmon-terracotta lime-plaster walls, a big black-framed window with crossed mullions showing the old-town street at blue dusk with warm Christmas lights strung across it, a log post at the left, a reed ceiling with log beams and fairy lights, a faceted brass pendant lamp, a rust-coloured bouclé tub armchair and a round wooden table with a white coffee mug and a small white plate on it.\n<Video 1> is the previs of this exact shot and the frame itself: it supplies the camera position, the camera height, the medium close crop, the distance, where <Subject 1> sits and how she moves; in it <Subject 1> is the olive-green box figure, the brown disc in the foreground is the table, the white cylinder is her mug and the white disc is her plate.\nsummary:\n[reference generation] A single continuous vertical 9:16 take of 5 seconds, shot handheld on the shoulder by an operator across the table at her left-front side, on an ARRI Alexa Mini with a 35mm Cooke S4/i lens: the frame moves all the time with the operator's breathing, sways as they shift their weight, drifts a few degrees off level and is pulled back with small late corrections; the sound is the live sound of the café recorded on set. The frame is the frame of <Video 1>, carried over shot for shot: the same camera angle from her left-front side, the same camera height, the same medium close crop, the same distance, her seated body placed exactly where the olive figure sits and turned the way it is turned, her face toward the left of the frame where her sister sits off-screen, the table, her mug and her plate in the foreground. <Subject 1> sits in the armchair at the table in <Subject 2>, backs off with her hands up and then proposes a new idea to her sister. Her face and clothes come from <Picture 1> and the café from <Picture 2>.\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): partially_preserved - her face, hair, body, skin, olive-green overshirt, white T-shirt, gold necklaces and earrings are retained; her pose changes from standing in the street to sitting in the café armchair, and she is lit by the café's warm lamps and the blue dusk from the window behind her.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the terracotta walls, the black-framed window with the street at dusk and its Christmas lights, the log post, the reed ceiling with fairy lights, the brass pendant lamp, the bouclé armchair and the round wooden table with the white mug and plate are retained.\n<Video 1> (composition and framing): fully_preserved - the camera position, camera height, medium close crop, distance and the blocking of <Subject 1> are used directly as the frame, matched shot for shot; only its flat coloured boxes, plain shapes and grey lighting are replaced by the real woman and the real café.\ndetailed_description:\nThe target video is a vertical 9:16 recording on an ARRI Alexa Mini with a 35mm Cooke S4/i lens at f/2.0, operated handheld on the shoulder from across the table at her left-front side: the frame is never still, it rises and falls slightly with the operator's breathing, sways a little left and right as they shift their weight, tilts a few degrees off level and comes back, and every correction arrives a beat late; the focus is pulled by hand and breathes slightly on her face. The light is the café's own at dusk: the cool blue of the evening street through the window behind her, rimming her hair and shoulders, against the warm golden glow of the brass pendant lamp and the small warm points of the fairy lights on her face, warm skin tones, deep clean shadows, moderate modern contrast, subtle fine grain, crisp focus on her face and the street outside softly out of focus with its Christmas lights as warm blurred points. The sound is her voice recorded on set from about a metre away with the café around it: close and present, a little roomy, its level dropping as she sits back and rising as she leans in, with the low murmur and clink of the café under it.\n[Shot 1] The frame is the frame of <Video 1>: a medium close shot from her left-front side at her eye line, her head, shoulders and hands in the frame, her body and face turned toward the left of the frame in three-quarter view exactly as the olive figure is turned in <Video 1>, her eyes on her sister sitting off-screen at the left; the black-framed window with the blue street and its Christmas lights fills the background behind her, the log post at the left edge, the rim of the round wooden table, her white mug and a small white plate with a slice of cake at the bottom of the frame. The camera on the operator's shoulder keeps swaying and drifting through the whole take, and when she leans in the operator reframes a moment late. She starts with both hands by her mug, listening. Then <Subject 1> (S1) backs off with a half laugh, sitting back and raising both hands with the palms toward her sister, <d>[Spanish] ¡Vale, vale! <her hands come down onto the table, she leans in a little and her voice goes softer, thinking it up as she speaks> ¿Y qué te parece algo que sepamos... <her right hand opens toward her sister in a small turn, her eyebrows going up> al 100%, que ya use y le guste?</d> She stays leaning in, her head tilted, her right hand coming back to the table, waiting for her sister's answer with a small hopeful smile. Her hands knock lightly on the wooden table, the mug clinks on the plate, and her overshirt rustles as she moves.\noverall_soundscape:\nThe live sound of the café as it is recorded on set: a low murmur of other customers' conversations at the back, cups and saucers clinking, the hiss and knock of the espresso machine behind the bar, her hands knocking lightly on the wooden table, the rustle of her overshirt and the creak of the armchair.\nnon_diegetic_music:\nN/A",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/",
+          "excerpt": false
+        },
+        {
+          "label": "Three.js · practice café scene",
+          "kind": "full",
+          "text": "Make me a rough 3D version of a film shot. Use Three.js, in one HTML file that I can open in my browser.\n\nTHE PLACE\n- It's the café in the photo I attached. Put the walls, windows, bar, tables, chairs and lamps where they are in the photo, at their real size in metres.\n- Take only the shapes and positions from the photo. Make everything grey.\n\nMY SHOT\n- People: Ana, navy blue, sitting at the table in front.\n- What happens: from 0 to 1 second she listens. At 1 second she leans forward and hits the table with her right hand. At 3 seconds she sits back.\n- Camera: close, at the height of her eyes, in front of her and a little to the left.\n- Length: 5 seconds.\n\nHOW TO MAKE IT\n- Use only simple blocks. No textures and no small details.\n- Make each person out of blocks in one flat colour, at their real height: head, a small block for the nose, body, arms, hands and legs.\n- Nothing else can have the colour of a person.\n- The camera is always moving a little, slowly, about 1 centimetre, like someone is holding it.\n- Vertical video, 144x256, exactly 24 frames per second. Save it frame by frame so it's steady.\n- Add a Play button, a time slider, and a button that saves the shot as an MP4.\n\nShow it to me first, and I'll tell you what to change.",
+          "source": "https://www.reddit.com/r/StableDiffusion/comments/1yq9ltf/how_3d_blocking_saved_consistency_camera_feel_and/comment/19ugpal1tjan4/",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-ten-anime-styles",
+      "title": "One rooftop in ten anime styles",
+      "creator": "DogukanE. (@dogukanbuilds)",
+      "platform": "X",
+      "post": "https://x.com/dogukanbuilds/status/2135044439319965724",
+      "url": "https://amusehall.com/videos/x-ten-anime-styles/",
+      "cover": "https://amusehall.com/film-previews/x-ten-anime-styles/e65b796206d55cce.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-23",
+      "likes": 664,
+      "duration": "0:09",
+      "description": "A figure in a yellow jacket watches a glowing shape flutter against the city skyline. Ten versions play together. Watch what happens to the light and the edges of her coat.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/dogukanbuilds/status/2135044439319965724",
+      "steps": [
+        {
+          "label": "Keep the scene and change the style",
+          "text": "DogukanE. tested 33 looks in Kling 4.5. Each of the ten prompts below is a complete style instruction to append to a scene. The creator did not post the base scene wording.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724"
+        },
+        {
+          "label": "Try styles 11 to 22",
+          "text": "The first set of additional instructions covers looks from Ember Spirit to Clay Relief. These are alternatives to the ten shown in the clip.",
+          "source": "https://x.com/dogukanbuilds/status/2135044443875029057"
+        },
+        {
+          "label": "Try styles 23 to 33",
+          "text": "The final set ranges from coloured pencil to wet ink. Each describes how the material should move.",
+          "source": "https://x.com/dogukanbuilds/status/2135044446471262417"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Style ending 1. Modern TV",
+          "kind": "full",
+          "text": "Present-day Japanese TV anime. Thin even dark contour, two-tone cel shading with one crisp shadow edge, large detailed irises with two highlights, smooth bright skin, soft painted backgrounds with clear air. With clean in-betweens, hair and cloth settling a beat late.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 2. 90s Cel",
+          "kind": "full",
+          "text": "1990s Japanese cel animation shot on film. Slightly thick ink line with tiny wobble, opaque paint in muted warm tones, hard two-tone shadows, gouache backgrounds, faint dust, soft film grain and a gentle glow on lights. Held poses with moving mouth, eyes and hair.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 3. Soft Shoujo",
+          "kind": "full",
+          "text": "Romantic Japanese shoujo drama. Hair-thin delicate line, long lashes and tall shining eyes, pale rose and cream palette, soft light blooming at the edges, loose flower petals and fine lace detail in the foreground. Slow drifting motion, petals and hair floating, long held looks.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 4. Shounen Action",
+          "kind": "full",
+          "text": "Japanese shounen action. Bold brush-like contour that swells and tapers, large solid black shadows, hot rim light, gritted expressions, speed lines drawn into the background, saturated reds and oranges. Action with smears and impact drawings, poses snapping from one to the next.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 5. Dark Seinen",
+          "kind": "full",
+          "text": "Japanese seinen thriller for adults. Realistic proportions and small eyes, fine broken line, wet hair in separate strands, desaturated gray-green palette, low key light, detailed real-world streets and rooms. Restrained naturalistic acting, small weight shifts, rain and breath always moving.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 6. Painted Film",
+          "kind": "full",
+          "text": "Hand-painted Japanese family feature film. Simple round faces with small dot-like highlights, soft brown line instead of black, rich gouache landscapes with visible brushwork, warm natural light, huge skies. Full, weighty character animation, wind moving through grass, cloth and hair.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 7. 80s Sci-Fi",
+          "kind": "full",
+          "text": "1980s Japanese science-fiction OVA. Confident inked line, airbrushed gradients on metal, glass and hair, sharp white star glints, deep blue night against hot orange light, dense mechanical detail. Dramatic held frames, light sweeping over metal.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 8. Mecha Pilot",
+          "kind": "full",
+          "text": "Japanese mecha anime. Crisp technical line, panel seams and warning decals, hard specular bands on painted armor, cockpit light on the face, smoke and sparks with hard edges. Heavy machines with inertia, vernier bursts, debris in depth.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 9. Super Chibi",
+          "kind": "full",
+          "text": "Super-deformed chibi anime. Head as large as the body, tiny hands, thick round contour, flat candy colors, huge simple eyes, backgrounds reduced to a few rounded shapes. Bouncy squash and stretch, big readable reactions, quick pops between poses.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        },
+        {
+          "label": "Style ending 10. Indie Short",
+          "kind": "full",
+          "text": "Independent animated short. Figures and places built from flat shapes with no outline at all, few colors in deep navy, warm brown, cream and coral, long simple curves, small sharp features, a light paper grain, large calm areas. Shapes gliding and folding into each other, eyes and hands doing the acting.",
+          "source": "https://x.com/dogukanbuilds/status/2135044439319965724",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-winter-scrolls",
+      "title": "Twelve winter scrolls",
+      "creator": "迪威 (@fadeaway2024)",
+      "platform": "X",
+      "post": "https://x.com/fadeaway2024/status/2134981804453245141",
+      "url": "https://amusehall.com/videos/x-winter-scrolls/",
+      "cover": "https://amusehall.com/film-previews/x-winter-scrolls/2793e7d17f56545f.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-23",
+      "likes": 508,
+      "duration": "0:48",
+      "description": "A boat glides past a snowy village. Smoke, reeds and the tiny people on the riverbank move at different speeds in twelve scenes inspired by Song dynasty painting.",
+      "tools": [
+        "Midjourney V9",
+        "Seedance 2.6"
+      ],
+      "aiSource": "https://x.com/fadeaway2024/status/2134981804453245141",
+      "steps": [
+        {
+          "label": "Leave space for the river",
+          "text": "迪威 arranged each still like a horizontal handscroll. The same Midjourney style prompt keeps the snow ivory, the water blue-green and the figures small.",
+          "source": "https://x.com/fadeaway2024/status/2134981804453245141"
+        },
+        {
+          "label": "Hold the camera still",
+          "text": "In Seedance the image guides the look of the scene. The filmmaker describes what each person does and how the wind moves the reeds, branches and smoke, with a separate rhythm for each.",
+          "source": "https://x.com/fadeaway2024/status/2134981804453245141"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Midjourney V9 · shared visual style",
+          "kind": "full",
+          "text": "Traditional Chinese horizontal handscroll composition, elegant lateral arrangement from left to right, balanced asymmetric composition, distant frontal viewpoint, restrained perspective, spacious uncluttered foreground, tiny human figures, poetic Jiangnan, Song dynasty landscape aesthetics, refined Chinese painterly realism, traditional gongbi detailing blended with classical landscape oil painting, subtle impressionistic lighting, layered atmospheric perspective, generous negative space, muted mineral pigments, desaturated blue-gray and celadon green, soft ivory snow, earthy ochre and subtle champagne gold highlights, luminous humid winter air, delicate mist, exquisite fine brushwork, delicate pigment layering, matte painterly finish, serene, nostalgic, timeless, lyrical Chinese pastoral beauty --ar 16:9 --stylize 150 --v 9",
+          "source": "https://x.com/fadeaway2024/status/2134981804453245141",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-noodle-counter",
+      "title": "Across the noodle counter",
+      "creator": "Flick · Chloe",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=BrV_QLSZEXA",
+      "url": "https://amusehall.com/videos/yt-noodle-counter/",
+      "cover": "https://amusehall.com/film-previews/yt-noodle-counter/6c9cf7badbde7bdf.webp",
+      "posted": "2026-12-18",
+      "checked": "2026-12-23",
+      "likes": 358,
+      "duration": "5:42",
+      "description": "A cook and a masked fighter square off across a noodle counter. Flick shows how the opening picture kept the fight in the same shop for 30 seconds, even with a one-sentence video prompt.",
+      "tools": [
+        "Midjourney",
+        "Kling 4.5",
+        "Flick"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=BrV_QLSZEXA",
+      "steps": [
+        {
+          "label": "Draw the whole shop",
+          "text": "Chloe put both fighters, the counter, crates and hanging lanterns in a single wide Midjourney frame. The close-up test left out much of the room, and Kling moved the action to a warehouse.",
+          "source": "https://flick.art/film/kling-4-5-workflow-one-image-one-sentence-151343"
+        },
+        {
+          "label": "Give Kling one sentence",
+          "text": "Chloe used the wide frame as the starting image for a 30-second, 16:9 generation at 1080p. The studio shows the sentence in its lesson and publishes it in the linked workflow.",
+          "source": "https://www.youtube.com/watch?v=BrV_QLSZEXA&t=88s"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Midjourney · wide starting frame",
+          "kind": "full",
+          "text": "Hand-drawn 2D animation frame. Low wide shot down a long counter in a cramped neon noodle shop at night: at the left end a scrappy cook girl with a messy dark bun, a bandage across her nose and one fist wrapped in cloth tape crouches on the countertop grinning wildly; at the right end a towering masked brawler cracks his knuckles, wooden crates stacked behind him; bowls, chopsticks and stools between them, paper lanterns overhead, steam as single curling lines. Both fighters full body, slight dutch tilt. Loose expressive ink linework in deep navy and violet, flat shapes of extreme saturated neon color like sour candy: hot pink, acid lime green, electric cyan, violet, lemon yellow, tangerine, with soft gradients inside the flat shapes; her skin pink against a cyan wall. Hand-drawn sparkle stars and paint splats, rubbery exaggerated anatomy, graphic speed lines. No realistic lighting, no 3D, no glossy shading, no bloom, no generic anime face.",
+          "source": "https://flick.art/film/kling-4-5-workflow-one-image-one-sentence-151343",
+          "excerpt": false
+        },
+        {
+          "label": "Kling 4.5 · 30-second fight",
+          "kind": "full",
+          "text": "Make me an epic fight scene out of this frame with high impact frames.",
+          "source": "https://flick.art/film/kling-4-5-workflow-one-image-one-sentence-151343",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "x-last-hill",
       "title": "The last hill",
       "creator": "Alex Patrascu (@maxescu)",
@@ -2304,6 +2633,151 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "x-remote-control",
+      "title": "小宇宙 × 月光 · The remote control",
+      "creator": "CryptoMaid (@maid_crypto)",
+      "platform": "X",
+      "post": "https://x.com/maid_crypto/status/2135669685001592985",
+      "url": "https://amusehall.com/videos/x-remote-control/",
+      "cover": "https://amusehall.com/film-previews/x-remote-control/d1b230b56a90d4e8.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-23",
+      "likes": 495,
+      "duration": "3:48",
+      "description": "Two children want to watch different cartoons on the same television. In this fan film their argument spills into a moonlit battle between the shows.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/maid_crypto/status/2135669685001592985",
+      "steps": [
+        {
+          "label": "Keep the fights one on one",
+          "text": "CryptoMaid found that Kling 4.5 mixed up faces when too many characters from the two series appeared together. Pairing the fighters made each face easier to keep consistent.",
+          "source": "https://x.com/maid_crypto/status/2135669685001592985"
+        },
+        {
+          "label": "Approve one shot at a time",
+          "text": "When several shots were generated at once, a mistake meant repeating the whole group. The filmmaker finished each shot before starting the next.",
+          "source": "https://x.com/maid_crypto/status/2135669685001592985"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-flower-field",
+      "title": "花田与星光 · A duel in the meadow",
+      "creator": "CryptoMaid (@maid_crypto)",
+      "platform": "X",
+      "post": "https://x.com/maid_crypto/status/2135400225867190468",
+      "url": "https://amusehall.com/videos/x-flower-field/",
+      "cover": "https://amusehall.com/film-previews/x-flower-field/e66c4734f4b5609a.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-23",
+      "likes": 1937,
+      "duration": "1:51",
+      "description": "A card rises in a field of gold. This fan animation follows a magical duel from the grass at the fighters’ feet to the sky above them.",
+      "tools": [
+        "Midjourney Niji 8",
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/maid_crypto/status/2135400225867190468",
+      "steps": [
+        {
+          "label": "Put the cards beside the characters",
+          "text": "CryptoMaid used Niji 8 to prepare references for the cards and the two fighters. Keeping them together at the top of Kling’s reference sheet helped through long camera moves.",
+          "source": "https://x.com/maid_crypto/status/2135400225867190468"
+        },
+        {
+          "label": "Plan the camera at both ends",
+          "text": "The filmmaker chose steep high and low angles for the first and last frames, using objects in the foreground to give the wide shots depth.",
+          "source": "https://x.com/maid_crypto/status/2135400225867190468"
+        },
+        {
+          "label": "Cut before increasing resolution",
+          "text": "CryptoMaid tested the motion at 480p, dropped shots with visible problems and took the surviving ones to 1080p.",
+          "source": "https://x.com/maid_crypto/status/2135400225867190468"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-zombie-outbreak",
+      "title": "Zombie Outbreak",
+      "creator": "ProvenTube",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=J2EopgebrxM",
+      "url": "https://amusehall.com/videos/yt-zombie-outbreak/",
+      "cover": "https://amusehall.com/film-previews/yt-zombie-outbreak/1ed5bd037009aef4.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-23",
+      "likes": 345,
+      "duration": "2:58",
+      "description": "A rooster greets the morning and a boy wakes up to a sunny street. The quiet neighbourhood is about to become the scene of a zombie outbreak.",
+      "tools": [
+        "Claude Code",
+        "Claude Opus"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=J2EopgebrxM",
+      "steps": [
+        {
+          "label": "Animate the town in code",
+          "text": "In the pinned comment, ProvenTube says the entire animation was coded with the Opus model in Claude Code. The creator made the scenes without Blender or an image or video generator.",
+          "source": "https://www.youtube.com/watch?v=J2EopgebrxM"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-orb-nightfall",
+      "title": "The Orb · Nightfall",
+      "creator": "Beyondmade",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=bAQ7SkY2FfE",
+      "url": "https://amusehall.com/videos/yt-orb-nightfall/",
+      "cover": "https://amusehall.com/film-previews/yt-orb-nightfall/f5f020fd96101e53.webp",
+      "posted": "2026-12-18",
+      "checked": "2026-12-23",
+      "likes": 408,
+      "duration": "7:12",
+      "description": "A woman follows her missing father to the Welsh coast. The surface of the sea is perfectly still until a dark sphere rises through it.",
+      "tools": [
+        "Seedance"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=bAQ7SkY2FfE",
+      "steps": [
+        {
+          "label": "Build the seaside sequence",
+          "text": "BeyondMade created the video with Seedance. The studio then edited the shots, adjusted their colour and designed the sound for this sequel to The Orb.",
+          "source": "https://www.youtube.com/watch?v=bAQ7SkY2FfE"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-pachai",
+      "title": "PACHAI · The Green Cloth",
+      "creator": "VikeyAi",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=9ydSCY7Afi4",
+      "url": "https://amusehall.com/videos/yt-pachai/",
+      "cover": "https://amusehall.com/film-previews/yt-pachai/86d4554d63042063.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-23",
+      "likes": 2427,
+      "duration": "1:29",
+      "description": "A crow guards its eggs in the last neem tree in a Tamil Nadu village. When someone arrives to cut it down, an older woman steps in with a green cloth.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=9ydSCY7Afi4",
+      "steps": [
+        {
+          "label": "Build the village and its sound",
+          "text": "Vikey says the film took 48 hours. The filmmaker used AI for the images and moving shots, as well as the sound effects and background music.",
+          "source": "https://www.youtube.com/watch?v=9ydSCY7Afi4"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "rd-maybe-after-party",
@@ -6870,6 +7344,45 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "x-duckling-crossing",
+      "title": "A duckling crosses the river",
+      "creator": "Sharon Riley (@Just_sharon7)",
+      "platform": "X",
+      "post": "https://x.com/Just_sharon7/status/2135037241315545416",
+      "url": "https://amusehall.com/videos/x-duckling-crossing/",
+      "cover": "https://amusehall.com/film-previews/x-duckling-crossing/e23c675375d0edc8.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-23",
+      "likes": 301,
+      "duration": "0:38",
+      "description": "A duckling in a sun hat has to cross a river full of crocodiles. A slice of watermelon makes a surprisingly good raft. Sharon Riley credits Fish Creative and Seedance 2.0 Mini for the animation.",
+      "tools": [
+        "Fish Creative",
+        "Seedance 2.0 Mini"
+      ],
+      "aiSource": "https://x.com/Just_sharon7/status/2135037241315545416",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "yt-the-charge",
+      "title": "The Charge",
+      "creator": "Mason Drake",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=93vMNeJNzTI",
+      "url": "https://amusehall.com/videos/yt-the-charge/",
+      "cover": "https://amusehall.com/film-previews/yt-the-charge/3df35095ad1314e8.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-23",
+      "likes": 509,
+      "duration": "2:21",
+      "description": "A line of riders gathers on a hillside. Between them and the city they came to defend stands an orc army. Mason Drake directed and edited this standalone chapter of Legacy of the Sundering using AI filmmaking tools.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=93vMNeJNzTI",
+      "steps": [],
       "prompts": []
     },
     {
