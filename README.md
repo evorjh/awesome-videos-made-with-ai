@@ -2,13 +2,22 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**230 videos** · **204 with making-of notes** · **58 with creator prompts or excerpts**
+**246 videos** · **216 with making-of notes** · **61 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-kagura-rescue/"><img src="https://amusehall.com/film-previews/x-kagura-rescue/f7bdda5689051074.webp" alt="What if Sesshomaru saved Kagura? by Cara卡拉 (&#64;caravfxaigc)" width="100%"></a><br><b><a href="videos/x-kagura-rescue.md">What if Sesshomaru saved Kagura?</a></b><br><sub>Cara卡拉 (&#64;caravfxaigc)<br>Kling 4.5 Preview</sub><br><sub><a href="https://x.com/caravfxaigc/status/2134245706185728066">▶ X</a> · <a href="videos/x-kagura-rescue.md#prompts">Multiple prompts</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-marble-lighthouse/"><img src="https://amusehall.com/film-previews/yt-marble-lighthouse/40ee39c26d0d3535.webp" alt="Three brass keys and a lighthouse by ErtanLabs" width="100%"></a><br><b><a href="videos/yt-marble-lighthouse.md">Three brass keys and a lighthouse</a></b><br><sub>ErtanLabs<br>Codex · Claude Code · Gemini · C++</sub><br><sub><a href="https://www.youtube.com/watch?v=ec2CrmGOh3I">▶ YouTube</a> · <a href="videos/yt-marble-lighthouse.md#prompts">Full prompt</a></sub></td>
+</tr>
+</table>
+
+- **[Five ways to light a scene](videos/rd-five-looks.md)** · Arturo Pola (u/a-ijoe) · MiniMax H3 · CapCut · Osmo · [▶ Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yr7spv/how_i_get_film_looks_from_ai_video_a_study_of_5/) · [Multiple prompts](videos/rd-five-looks.md#prompts)
 
 <table>
 <tr>
@@ -41,14 +50,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (11)
+- [Full prompts](#full-prompts) (14)
 - [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (146)
-  - [YouTube](#youtube) (58)
+- [How it was made](#how-it-was-made) (155)
+  - [YouTube](#youtube) (64)
   - [Bilibili](#bilibili) (35)
-  - [Reddit](#reddit) (28)
-  - [X](#x) (25)
-- [AI credits](#ai-credits) (26)
+  - [Reddit](#reddit) (29)
+  - [X](#x) (27)
+- [AI credits](#ai-credits) (30)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
 
@@ -146,6 +155,19 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-the-fall/"><img src="https://amusehall.com/film-previews/yt-the-fall/df1f3cb86798ec00.webp" alt="The Fall by Patrick Assalé" width="100%"></a><br><b><a href="videos/yt-the-fall.md">The Fall</a></b><br><sub>Patrick Assalé<br>Kling 4.5 Preview</sub><br>Use multiple references<br><sub><a href="https://www.youtube.com/watch?v=gSfurNvT0gQ">▶ YouTube</a> · <a href="videos/yt-the-fall.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-moody-lighting/"><img src="https://amusehall.com/film-previews/yt-moody-lighting/4dc03d4dce97049b.webp" alt="Moody lighting, Blender rig vs AI by Ben Crawshaw" width="100%"></a><br><b><a href="videos/yt-moody-lighting.md">Moody lighting, Blender rig vs AI</a></b><br><sub>Ben Crawshaw<br>Blender · HappyWan · Higgsfield</sub><br>Animate the head<br><sub><a href="https://www.youtube.com/watch?v=LEh9gpOfBHk">▶ YouTube</a> · <a href="videos/yt-moody-lighting.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-temple-fight/"><img src="https://amusehall.com/film-previews/yt-temple-fight/dde772c27cbfea7e.webp" alt="Street Fighter vs Mortal Kombat by MaiChemical" width="100%"></a><br><b><a href="videos/yt-temple-fight.md">Street Fighter vs Mortal Kombat</a></b><br><sub>MaiChemical<br>Kling 4.5</sub><br>Animate the crossover<br><sub><a href="https://www.youtube.com/watch?v=pp9rfxtIZU4">▶ YouTube</a> · <a href="videos/yt-temple-fight.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-goblin-short/"><img src="https://amusehall.com/film-previews/yt-goblin-short/b5cbc283f83fd9cc.webp" alt="The goblin short by HOLT" width="100%"></a><br><b><a href="videos/yt-goblin-short.md">The goblin short</a></b><br><sub>HOLT<br>Kling 4.5</sub><br>Plan the movement<br><sub><a href="https://www.youtube.com/watch?v=1xcr0_0RPyk">▶ YouTube</a> · <a href="videos/yt-goblin-short.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-romance-revealed/"><img src="https://amusehall.com/film-previews/yt-romance-revealed/f45c2d52ce524392.webp" alt="The secret is out by 回影Talk" width="100%"></a><br><b><a href="videos/yt-romance-revealed.md">The secret is out</a></b><br><sub>回影Talk<br>Jimeng</sub><br>Create the short<br><sub><a href="https://www.youtube.com/watch?v=AF-PMfRXBjU">▶ YouTube</a> · <a href="videos/yt-romance-revealed.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-jelena-aero/"><img src="https://amusehall.com/film-previews/yt-jelena-aero/0599031dc427cb7e.webp" alt="Jelena Aero by Jelena 耶萊娜 AIGC" width="100%"></a><br><b><a href="videos/yt-jelena-aero.md">Jelena Aero</a></b><br><sub>Jelena 耶萊娜 AIGC<br>Gemini · Antigravity · Google Flow · Nano Banana 3 · Omni 1.2</sub><br>Plan from two references<br><sub><a href="https://www.youtube.com/watch?v=RHliHElRmFA">▶ YouTube</a> · <a href="videos/yt-jelena-aero.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -303,6 +325,8 @@ These creators shared details of their process. Each entry links the steps to th
 
 ### Reddit
 
+- **[The market stall](videos/rd-market-bun.md)** · u/ArjanDoge · MiniMax H3 · [▶ Reddit](https://www.reddit.com/r/StableDiffusion/comments/1yr3k3p/locally_with_ref2vid_minimax_h3/) · [How it was made](videos/rd-market-bun.md#how-it-was-made)
+
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/rd-maybe-after-party/"><img src="https://amusehall.com/film-previews/rd-maybe-after-party/de61d8fc7e64fe85.webp" alt="Maybe by Dorothy Jean Thompson (u/Cheap_Credit_3957)" width="100%"></a><br><b><a href="videos/rd-maybe-after-party.md">Maybe</a></b><br><sub>Dorothy Jean Thompson (u/Cheap_Credit_3957)<br>ComfyUI · MiniMax H3 · Claude · YuE2 · Suno</sub><br>Draft in two steps<br><sub><a href="https://www.reddit.com/r/StableDiffusion/comments/1ypkeon/minimaxh3_impressed_again_made_in_comfyui_with_my/">▶ Reddit</a> · <a href="videos/rd-maybe-after-party.md#how-it-was-made">How it was made</a></sub></td>
@@ -359,6 +383,13 @@ These creators shared details of their process. Each entry links the steps to th
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-silent-night/"><img src="https://amusehall.com/film-previews/x-silent-night/e5e0dcfd2be95457.webp" alt="Silent Night by Xydespair Studio (&#64;Xydespair)" width="100%"></a><br><b><a href="videos/x-silent-night.md">Silent Night</a></b><br><sub>Xydespair Studio (&#64;Xydespair)<br>Seedream · Kling 4.5 Preview · ElevenLabs Music · ElevenCreative MCP</sub><br>Keep the series look<br><sub><a href="https://x.com/Xydespair/status/2136105817451761703">▶ X</a> · <a href="videos/x-silent-night.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-owlery/"><img src="https://amusehall.com/film-previews/x-owlery/169a100a9407df73.webp" alt="Misunderstanding at the Owlery?! by Kevin Le Guillou (&#64;kevinleguillou)" width="100%"></a><br><b><a href="videos/x-owlery.md">Misunderstanding at the Owlery?!</a></b><br><sub>Kevin Le Guillou (&#64;kevinleguillou)<br>HappyWan</sub><br>Make the episode<br><sub><a href="https://x.com/kevinleguillou/status/2135855757795246108">▶ X</a> · <a href="videos/x-owlery.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top"><a href="https://amusehall.com/videos/x-remote-control/"><img src="https://amusehall.com/film-previews/x-remote-control/d1b230b56a90d4e8.webp" alt="小宇宙 × 月光 · The remote control by CryptoMaid (&#64;maid_crypto)" width="100%"></a><br><b><a href="videos/x-remote-control.md">小宇宙 × 月光 · The remote control</a></b><br><sub>CryptoMaid (&#64;maid_crypto)<br>Kling 4.5</sub><br>Keep the fights one on one<br><sub><a href="https://x.com/maid_crypto/status/2135669685001592985">▶ X</a> · <a href="videos/x-remote-control.md#how-it-was-made">How it was made</a></sub></td>
 <td width="50%" valign="top"><a href="https://amusehall.com/videos/x-flower-field/"><img src="https://amusehall.com/film-previews/x-flower-field/e66c4734f4b5609a.webp" alt="花田与星光 · A duel in the meadow by CryptoMaid (&#64;maid_crypto)" width="100%"></a><br><b><a href="videos/x-flower-field.md">花田与星光 · A duel in the meadow</a></b><br><sub>CryptoMaid (&#64;maid_crypto)<br>Midjourney Niji 8 · Kling 4.5</sub><br>Put the cards beside the characters<br><sub><a href="https://x.com/maid_crypto/status/2135400225867190468">▶ X</a> · <a href="videos/x-flower-field.md#how-it-was-made">How it was made</a></sub></td>
 </tr>
@@ -412,6 +443,16 @@ These creators shared details of their process. Each entry links the steps to th
 ## AI credits
 
 These creators confirmed they used AI. Each entry links to the original credit. If you know of a breakdown, please [send the source](https://github.com/evorjh/awesome-videos-made-with-ai/issues/new?template=change-or-removal.yml).
+
+<table>
+<tr>
+<td width="100%" valign="top"><a href="https://amusehall.com/videos/yt-the-passing/"><img src="https://amusehall.com/film-previews/yt-the-passing/bebf509fe1eb783a.webp" alt="The Passing by Mochuelo Marin" width="100%"></a><br><b><a href="videos/yt-the-passing.md">The Passing</a></b><br><sub>Mochuelo Marin</sub><br><sub><a href="https://www.youtube.com/watch?v=Q8Geb8CzDpc">▶ YouTube</a> · <a href="videos/yt-the-passing.md#ai-credit">AI credit</a></sub></td>
+</tr>
+</table>
+
+- **[Draconia, part two](videos/bili-draconia-two.md)** · Foyege弗曳哥 · [▶ Bilibili](https://www.bilibili.com/video/BV1K6Utz8ECj/) · [AI credit](videos/bili-draconia-two.md#ai-credit)
+- **[A perfect report card](videos/bili-report-card.md)** · 孔问道 · [▶ Bilibili](https://www.bilibili.com/video/BV1GqUezdEzc/) · [AI credit](videos/bili-report-card.md#ai-credit)
+- **[The galaxy’s daughter goes to school](videos/bili-school-run.md)** · 往事留声机 · [▶ Bilibili](https://www.bilibili.com/video/BV1a2mRzjErF/) · [AI credit](videos/bili-school-run.md#ai-credit)
 
 <table>
 <tr>
