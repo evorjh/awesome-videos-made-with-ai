@@ -2,13 +2,21 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**246 videos** · **216 with making-of notes** · **61 with creator prompts or excerpts**
+**260 videos** · **226 with making-of notes** · **64 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-silver-spin/"><img src="https://amusehall.com/film-previews/x-silver-spin/64967b0b5e02bc93.webp" alt="The purple flash by AI Dance Paradise (&#64;LoveUolanda)" width="100%"></a><br><b><a href="videos/x-silver-spin.md">The purple flash</a></b><br><sub>AI Dance Paradise (&#64;LoveUolanda)<br>MiniMax H3</sub><br><sub><a href="https://x.com/LoveUolanda/status/2136294963717849422">▶ X</a> · <a href="videos/x-silver-spin.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-light-duel/"><img src="https://amusehall.com/film-previews/x-light-duel/97bfccfac9b2111a.webp" alt="The Light Duel by Ronin (&#64;DeRonin_)" width="100%"></a><br><b><a href="videos/x-light-duel.md">The Light Duel</a></b><br><sub>Ronin (&#64;DeRonin_)<br>Kling 4.5 Preview · Claude Opus 5.5 · Claude Opus 5.6 · Nano Banana 3 · Higgsfield · DaVinci Resolve · Diko AI Film Director</sub><br><sub><a href="https://x.com/DeRonin_/status/2136177848843182384">▶ X</a> · <a href="videos/x-light-duel.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-wukong-waterfall/"><img src="https://amusehall.com/film-previews/yt-wukong-waterfall/f67c08f5cea6b158.webp" alt="Wukong vs Erlang Shen by SiJiaFilm" width="100%"></a><br><b><a href="videos/yt-wukong-waterfall.md">Wukong vs Erlang Shen</a></b><br><sub>SiJiaFilm<br>Kling 4.5 · Midjourney V9 · GPT · Suno</sub><br><sub><a href="https://www.youtube.com/watch?v=FrRHOB612As">▶ YouTube</a> · <a href="videos/yt-wukong-waterfall.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -50,14 +58,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (14)
+- [Full prompts](#full-prompts) (17)
 - [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (155)
-  - [YouTube](#youtube) (64)
-  - [Bilibili](#bilibili) (35)
+- [How it was made](#how-it-was-made) (162)
+  - [YouTube](#youtube) (67)
+  - [Bilibili](#bilibili) (36)
   - [Reddit](#reddit) (29)
-  - [X](#x) (27)
-- [AI credits](#ai-credits) (30)
+  - [X](#x) (30)
+- [AI credits](#ai-credits) (34)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
 
@@ -155,6 +163,14 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-gundam-wing/"><img src="https://amusehall.com/film-previews/yt-gundam-wing/ddb0c6b494849419.webp" alt="Gundam Wing on city streets by 阿硕讲AI" width="100%"></a><br><b><a href="videos/yt-gundam-wing.md">Gundam Wing on city streets</a></b><br><sub>阿硕讲AI<br>Kling 4.5 · SHUO Canvas</sub><br>Build the scene on a canvas<br><sub><a href="https://www.youtube.com/watch?v=pmDFR7dpOdU">▶ YouTube</a> · <a href="videos/yt-gundam-wing.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-evo-moment/"><img src="https://amusehall.com/film-previews/yt-evo-moment/61c3f12b4a61f4d4.webp" alt="EVO Moment 38 by MaiChemical" width="100%"></a><br><b><a href="videos/yt-evo-moment.md">EVO Moment 38</a></b><br><sub>MaiChemical<br>Kling 4.5</sub><br>Recreate a match<br><sub><a href="https://www.youtube.com/watch?v=trPO8_KnxCg">▶ YouTube</a> · <a href="videos/yt-evo-moment.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-makima-reze/"><img src="https://amusehall.com/film-previews/yt-makima-reze/802656dc3dd9c768.webp" alt="Makima vs Reze by IMA animation" width="100%"></a><br><b><a href="videos/yt-makima-reze.md">Makima vs Reze</a></b><br><sub>IMA animation<br>Kling 4.5</sub><br>Keep the same character design<br><sub><a href="https://www.youtube.com/watch?v=MLIJKKFgqQI">▶ YouTube</a> · <a href="videos/yt-makima-reze.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -263,6 +279,8 @@ These creators shared details of their process. Each entry links the steps to th
 [Back to contents](#contents)
 
 ### Bilibili
+
+- **[Study hard](videos/bili-study-hard.md)** · AI邪修Q · 奇想AI · [▶ Bilibili](https://www.bilibili.com/video/BV1aKUbzrEfQ/) · [How it was made](videos/bili-study-hard.md#how-it-was-made)
 
 <table>
 <tr>
@@ -383,6 +401,14 @@ These creators shared details of their process. Each entry links the steps to th
 
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-santa-cam/"><img src="https://amusehall.com/film-previews/x-santa-cam/0e099f7e3594bb99.webp" alt="Santa on the living room camera by Chase (&#64;chaseshake)" width="100%"></a><br><b><a href="videos/x-santa-cam.md">Santa on the living room camera</a></b><br><sub>Chase (&#64;chaseshake)<br>Astra 6.3 · Runway</sub><br>Keep the security camera view<br><sub><a href="https://x.com/chaseshake/status/2136297378508374315">▶ X</a> · <a href="videos/x-santa-cam.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ridge-jump/"><img src="https://amusehall.com/film-previews/x-ridge-jump/75e4f1b565becd30.webp" alt="Over the ridge by Eian (&#64;EianLu)" width="100%"></a><br><b><a href="videos/x-ridge-jump.md">Over the ridge</a></b><br><sub>Eian (&#64;EianLu)<br>Kling 4.5</sub><br>Start with a single image<br><sub><a href="https://x.com/EianLu/status/2136077582173102343">▶ X</a> · <a href="videos/x-ridge-jump.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ornament-match/"><img src="https://amusehall.com/film-previews/x-ornament-match/90dbd18375174ab4.webp" alt="Two takes on a Christmas ornament by Ben Mildenhall (&#64;BenMildenhall)" width="100%"></a><br><b><a href="videos/x-ornament-match.md">Two takes on a Christmas ornament</a></b><br><sub>Ben Mildenhall (&#64;BenMildenhall)<br>Muse Video 2 · Codex</sub><br>Choose a difficult reference<br><sub><a href="https://x.com/BenMildenhall/status/2136197002346263020">▶ X</a> · <a href="videos/x-ornament-match.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top"><a href="https://amusehall.com/videos/x-silent-night/"><img src="https://amusehall.com/film-previews/x-silent-night/e5e0dcfd2be95457.webp" alt="Silent Night by Xydespair Studio (&#64;Xydespair)" width="100%"></a><br><b><a href="videos/x-silent-night.md">Silent Night</a></b><br><sub>Xydespair Studio (&#64;Xydespair)<br>Seedream · Kling 4.5 Preview · ElevenLabs Music · ElevenCreative MCP</sub><br>Keep the series look<br><sub><a href="https://x.com/Xydespair/status/2136105817451761703">▶ X</a> · <a href="videos/x-silent-night.md#how-it-was-made">How it was made</a></sub></td>
 <td width="50%" valign="top"><a href="https://amusehall.com/videos/x-owlery/"><img src="https://amusehall.com/film-previews/x-owlery/169a100a9407df73.webp" alt="Misunderstanding at the Owlery?! by Kevin Le Guillou (&#64;kevinleguillou)" width="100%"></a><br><b><a href="videos/x-owlery.md">Misunderstanding at the Owlery?!</a></b><br><sub>Kevin Le Guillou (&#64;kevinleguillou)<br>HappyWan</sub><br>Make the episode<br><sub><a href="https://x.com/kevinleguillou/status/2135855757795246108">▶ X</a> · <a href="videos/x-owlery.md#how-it-was-made">How it was made</a></sub></td>
 </tr>
@@ -443,6 +469,16 @@ These creators shared details of their process. Each entry links the steps to th
 ## AI credits
 
 These creators confirmed they used AI. Each entry links to the original credit. If you know of a breakdown, please [send the source](https://github.com/evorjh/awesome-videos-made-with-ai/issues/new?template=change-or-removal.yml).
+
+<table>
+<tr>
+<td width="100%" valign="top"><a href="https://amusehall.com/videos/yt-snowball-duty/"><img src="https://amusehall.com/film-previews/yt-snowball-duty/2abbc57bf3c42542.webp" alt="A Terminator Christmas by ESTASWOOD" width="100%"></a><br><b><a href="videos/yt-snowball-duty.md">A Terminator Christmas</a></b><br><sub>ESTASWOOD<br>Dreamina</sub><br><sub><a href="https://www.youtube.com/watch?v=H-k6aQOqN20">▶ YouTube</a> · <a href="videos/yt-snowball-duty.md#ai-credit">AI credit</a></sub></td>
+</tr>
+</table>
+
+- **[Mochi and Pochi on Christmas Eve](videos/bili-mochi-christmas.md)** · Mochi\_Pochi · [▶ Bilibili](https://www.bilibili.com/video/BV1C1SszpEXZ/) · [AI credit](videos/bili-mochi-christmas.md#ai-credit)
+- **[A witness at the wedding](videos/bili-teacher-witness.md)** · 吾不易 · [▶ Bilibili](https://www.bilibili.com/video/BV1qrUJzdE5U/) · [AI credit](videos/bili-teacher-witness.md#ai-credit)
+- **[A donkey cart on the zombie highway](videos/bili-donkey-cart.md)** · 无定义姿态 · [▶ Bilibili](https://www.bilibili.com/video/BV1mwUnzGEen/) · [AI credit](videos/bili-donkey-cart.md#ai-credit)
 
 <table>
 <tr>

@@ -1,6 +1,204 @@
 {
   "videos": [
     {
+      "slug": "x-silver-spin",
+      "title": "The purple flash",
+      "creator": "AI Dance Paradise (@LoveUolanda)",
+      "platform": "X",
+      "post": "https://x.com/LoveUolanda/status/2136294963717849422",
+      "url": "https://amusehall.com/videos/x-silver-spin/",
+      "cover": "https://amusehall.com/film-previews/x-silver-spin/64967b0b5e02bc93.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-25",
+      "likes": 2411,
+      "duration": "0:15",
+      "description": "A silver-haired dancer reaches toward the lens. Her face flashes purple, and a hand gesture carries us into a new studio. The creator published both prompts for this 15-second remake.",
+      "tools": [
+        "MiniMax H3"
+      ],
+      "aiSource": "https://x.com/LoveUolanda/status/2136294963717849422",
+      "steps": [
+        {
+          "label": "Give each reference a job",
+          "text": "AI Dance Paradise used one picture for the performer and costume, the original video for movement and camera positions, and the original soundtrack to keep time.",
+          "source": "https://github.com/LoveRain1997/h3-prompt-journal/tree/main/case-studies/2026-12-pool-summer-remake-2-segment"
+        },
+        {
+          "label": "Cut on a flash",
+          "text": "The creator generated the two parts separately. The first prompt ends on a purple face at 7.750 seconds. The second starts on that face and moves into a purple studio.",
+          "source": "https://github.com/LoveRain1997/h3-prompt-journal/tree/main/case-studies/2026-12-pool-summer-remake-2-segment"
+        },
+        {
+          "label": "Time the quick cuts",
+          "text": "The second prompt describes eight short inserts one by one, each with a start time, a colour treatment and a gesture.",
+          "source": "https://github.com/LoveRain1997/h3-prompt-journal/tree/main/case-studies/2026-12-pool-summer-remake-2-segment"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "First segment · 7.750 seconds",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1>: the single adult woman shown in <Picture 1>. <Picture 1> is her sole identity, hair, body and complete outfit authority; it is not the first frame of this video.\n\nsummary:\n[Reference-guided motion transfer] Map the first 7.750 seconds of <Video 1> onto <Subject 1>, the single woman defined only by <Picture 1>, with <Audio 1> as the complete original soundtrack; reproduce every source action, body mechanic, camera behavior, cut, flash insert and graphic studio transition in exact timing, with no added, removed, advanced or delayed motion.\n\nretention_analysis:\n<Picture 1> — fully_preserved: identity, face, hair, body proportions, complete outfit and accessories exactly as depicted in <Picture 1>; identity and costume anchor ONLY, never the video's first frame.\n<Video 1> — transferred: complete action sequence, body mechanics, timing, camera positions, fisheye and snap-zoom behavior, cut timestamps, flash inserts, framing, graphic studio sets, lighting and color blocks ONLY.\n<Audio 1> — fully_copy: the supplied 160 BPM instrumental track is used continuously and unchanged from first frame to last; no re-timing, looping, added vocals or new music.\n\ndetailed_description:\n[Shot 1]\nREFERENCE AUTHORITY:\nThe only performer in every shot is <Subject 1>, exactly the woman shown in <Picture 1>. <Picture 1> defines her complete identity, face, hair, body, outfit and accessories; it is not the video's first frame.\n<Video 1> supplies choreography, timing, body mechanics, camera positions, cuts, flash inserts, framing and graphic studio environment ONLY. Do not add, remove, advance or delay any action, camera move, flash insert or cut.\n<Audio 1> is the complete soundtrack and timing authority.\n\nSUBJECT APPEARANCE — MATCH <Picture 1>: The performer is the same woman as <Picture 1>: long silver-blue hair with a high half-up ponytail and long loose strands, a navy-and-gold bow headpiece with a gold ornament on top, pink flower ornaments beside both ears, a delicate pale face with large light grey-violet eyes, a slender body, and the exact blue-and-white floral sheer ruffled halter swimsuit dress with navy collar bow, gold tassel, navy waist bow, pink tassel and blue wrist cuffs shown in <Picture 1>. Same face, hair and outfit in every frame.\n\nENVIRONMENT SOURCE: Keep source environment [A]. Inherit the non-character graphic studio design shown in <Video 1>: fluorescent-yellow, brushed-metal silver, black-and-white fish-eye grid, seamless white, deep-purple graphic and pure-black spaces, with their graphic lighting and color blocks.\n\nSTYLE: High-end photoreal fashion film crossed with an ultra-fast cutting-edge hyperpop music video; crisp physical skin and fabric texture, real lens distortion, hard studio highlights, graphic color blocks, deliberate print/grain/negative effects; anatomically natural face, consistent identity and one unchanged outfit across every shot.\n\nCHARACTER MAPPING: The only performer in every shot is <Subject 1> from <Picture 1>; one performer only; the same face, hair and outfit remain in every shot.\n\nCLEAN FRAME: No subtitles, captions, titles, logos, watermarks, UI, progress bars, readable or pseudo text anywhere in frame. Any player UI, platform logo or watermark is visual noise: erase it and repaint matching background material; output is a clean rendered image with no screen-recording look.\n\nCHOREOGRAPHY — SOURCE TIMING [00:00.000–00:02.000]: Fluorescent-yellow graphic background. At 00:00.000, <Subject 1> begins in an upper-body close shot facing the lens, then drives her face toward the camera; by 00:00.500 her face fills the frame through a super-wide fisheye lens. At 00:00.750 she sticks her tongue out, lifts one eyebrow and settles into a teasing smile; at 00:01.500 she raises both hands and spreads her fingers; at 00:01.650–00:01.875 she pushes the open hand and fingertips into the lens, the fingers looming huge and slightly smearing the edges. Insert two 1–2-frame accent flashes during 00:01.500–00:01.875: a fingertip close-up and a sideways eye glance. At 00:01.875 a two-frame neon-pink/yellow flash wipes across the frame and hard-cuts to silver.\nCAMERA [00:00.000–00:02.000]: Frontal super-wide fisheye close-up; continuous rapid push-in from upper body to extreme facial close-up; slight Dutch tilt that increases as she reaches the lens; camera remains physically close, never static and never a distant shot.\n\n[Shot 2] At 00:02.000, the edit hard-cuts to a brushed-metal silver studio with distorted reflective folds.\nCHOREOGRAPHY — SOURCE TIMING [00:02.000–00:04.792]: <Subject 1> starts side-on with weight on the screen-left leg, then twists her torso sharply and raises the other leg high toward the lens at 00:02.750–00:03.250 so the bent knee and foot dominate the center of frame; she lowers the leg while turning her shoulders. At 00:03.500 she points two fingers at the lens and flicks/taps it; at 00:03.600 the frame jolts, tilts and snaps closer. At 00:03.900–00:04.250 she rotates her shoulder toward the camera and looks back over it with a challenging smirk; keep her face, hair and outfit consistent with <Picture 1>. At 00:04.500–00:04.750 a three-frame neon-pink backlight flash catches her shoulder line and back as she turns away; the camera whips sideways.\nCAMERA [00:02.000–00:04.792]: Close low-angle super-wide lens; aggressive Dutch tilt; quick handheld whip and a snap-zoom punch-in when the fingers hit the lens; at 00:04.500 the camera swings behind her shoulder into a tight backlight close-up. No static framing.\n\n[Shot 3] At 00:04.792, the edit hard-cuts to a high-contrast black-and-white fish-eye overhead space: a distorted white ceiling wrapped in black radial grid lines and warped speed-line graphics.\nCHOREOGRAPHY — SOURCE TIMING [00:04.792–00:05.583]: <Subject 1> appears small near the center of the fish-eye field; at 00:04.950 the screen-left foot steps toward the lens, at 00:05.150 the screen-right foot follows; each step enlarges under the fisheye until at 00:05.400 both feet press close to the lens and the feet occlude the whole frame. The body remains upright above the camera; no lying down and no change of clothing.\nCAMERA [00:04.792–00:05.583]: Locked extreme top-down fisheye view looking straight down past her body to the floor; the subject advances toward the lens rather than the camera moving; harsh black-and-white contrast with radial distortion. No cut inside this block.\n\n[Shot 4] At 00:05.583, the edit hard-cuts from the feet to a seamless white studio extreme close-up.\nCHOREOGRAPHY — SOURCE TIMING [00:05.583–00:07.750]: A hand pulls away from the lens and reveals <Subject 1>'s face at 00:05.650. At 00:06.200 she curls two fingers in a beckoning \"come here\" gesture, tilts her head and gives a single-eyed wink; keep the facial action natural and human. At 00:06.700 the lens punches in toward her face; at 00:07.000 she points two fingers toward the lens, then at 00:07.350 lifts one eyebrow into a confident smirk. From 00:07.680 to 00:07.750 her face flashes into a one-frame deep-purple negative image as the outgoing edge.\nCAMERA [00:05.583–00:07.750]: Frontal extreme close-up on white seamless; a snap push-in at 00:06.700 followed by a small jitter when the fingers approach the lens; shallow but readable focus on the face and hand; no wide shot, no static distance.\n\nSEGMENT ENDING / TRANSITION: Ends at 00:07.750 on the one-frame deep-purple negative face flash; hard-cut boundary only, no fade to black. The cut leads directly into SEG02's opening purple negative flash and purple graphic studio.\n\noverall_soundscape: No separately added ambience, foley, voice or room tone. All audible sound comes from <Audio 1>, whose existing electronic transients and beat accents stay locked to the visual cuts; never bury or replace the supplied track.\n\nnon_diegetic_music: <Audio 1> is the complete soundtrack from first frame to last, unchanged: original 160 BPM experimental electronic / hyperpop / glitch-hop / industrial-bass / breakbeat instrumental with distorted sub-bass, sharp synth stabs and crisp drum hits. Pure instrumental; no singing, dialogue, narration or added music.\n\n[End of file.]",
+          "source": "https://github.com/LoveRain1997/h3-prompt-journal/blob/main/case-studies/2026-12-pool-summer-remake-2-segment/prompt.md#L70-L121",
+          "excerpt": false
+        },
+        {
+          "label": "Second segment · 7.292 seconds",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1>: the single adult woman shown in <Picture 1>. <Picture 1> is her sole identity, hair, body and complete outfit authority; it is not the first frame of this video.\n\nsummary:\n[Reference-guided motion transfer] Map the complete 7.292-second <Video 1> excerpt onto <Subject 1>, the single woman defined only by <Picture 1>, with <Audio 1> as the continuing original soundtrack; reproduce the purple gesture burst, the 1–4 frame flash-cut montage, and the black-background palm-cover ending in exact timing, with no added, removed, advanced or delayed motion.\n\nretention_analysis:\n<Picture 1> — fully_preserved: identity, face, hair, body proportions, complete outfit and accessories exactly as depicted in <Picture 1>; identity and costume anchor ONLY, never the video's first frame.\n<Video 1> — transferred: complete action sequence, body mechanics, timing, camera positions, snap zooms, orbit moves, Dutch tilts, every cut and flash insert, framing, graphic studio sets, lighting and color blocks ONLY.\n<Audio 1> — fully_copy: the supplied 160 BPM instrumental track is used continuously and unchanged from first frame to last; no re-timing, looping, added vocals or new music.\n\ndetailed_description:\n[Shot 1]\nREFERENCE AUTHORITY:\nThe only performer in every shot is <Subject 1>, exactly the woman shown in <Picture 1>. <Picture 1> defines her complete identity, face, hair, body, outfit and accessories; it is not the video's first frame.\n<Video 1> supplies choreography, timing, body mechanics, camera positions, cuts, flash inserts, framing and graphic studio environment ONLY. Do not add, remove, advance or delay any action, camera move, flash insert or cut.\n<Audio 1> is the complete soundtrack and timing authority.\n\nSUBJECT APPEARANCE — MATCH <Picture 1>: The performer is the same woman as <Picture 1>: long silver-blue hair with a high half-up ponytail and long loose strands, a navy-and-gold bow headpiece with a gold ornament on top, pink flower ornaments beside both ears, a delicate pale face with large light grey-violet eyes, a slender body, and the exact blue-and-white floral sheer ruffled halter swimsuit dress with navy collar bow, gold tassel, navy waist bow, pink tassel and blue wrist cuffs shown in <Picture 1>. Same face, hair and outfit in every frame.\n\nENVIRONMENT SOURCE: Keep source environment [A]. Inherit the non-character graphic studio design shown in <Video 1>: the deep-purple graphic studio, fluorescent-yellow/purple posterized backdrops, black-and-white print and negative treatments, and the final pure-black background, with their lighting and graphic overlays.\n\nSTYLE: High-end photoreal fashion film crossed with an ultra-fast cutting-edge hyperpop music video; crisp physical skin and fabric texture, real lens distortion, hard studio highlights, graphic color blocks, deliberate print/halftone/negative/glitch effects; anatomically natural face, consistent identity and one unchanged outfit across every shot.\n\nCHARACTER MAPPING: The only performer in every shot is <Subject 1> from <Picture 1>; one performer only; the same face, hair and outfit remain in every shot.\n\nCLEAN FRAME: No subtitles, captions, titles, logos, watermarks, UI, progress bars, readable or pseudo text anywhere in frame. Any player UI, platform logo or watermark is visual noise: erase it and repaint matching background material; output is a clean rendered image with no screen-recording look.\n\nCHOREOGRAPHY — SOURCE TIMING [00:00.000–00:00.750]: The outgoing first frame is a one-frame deep-purple negative face flash, then lands on a saturated deep-purple graphic background. At 00:00.250 <Subject 1> is centered in a half-body close-up facing the lens; she brings both hands together into a heart shape at chest height, holds it for a beat, then at 00:00.500 sharply pulls the two hands apart to break the heart. The camera orbits tightly around her face and shoulders while tilting in the opposite direction.\nCAMERA [00:00.000–00:00.750]: Close frontal half-body; fast lateral orbit; Dutch tilt flips direction across the heart break; snap-zoom toward the hands when they part.\n\n[Shot 2] At 00:00.750, a hard cut lands on a slightly wider purple graphic frame.\nCHOREOGRAPHY — SOURCE TIMING [00:00.750–00:02.000]: <Subject 1> points her index finger straight into the lens, then snaps the same hand at 00:01.000 while tilting her head toward the pointing hand. At 00:01.150 she flashes a two-finger peace sign beside her cheek; at 00:01.350 she throws both hands up into a bold open-palm gesture; at 00:01.550 she sticks her tongue out and immediately retracts it; at 00:01.750 she lifts one eyebrow and gives a reckless grin. Each gesture starts on a sharp beat and is held just long enough to read.\nCAMERA [00:00.750–00:02.000]: Rapid orbit around the head; consecutive snap zooms that alternate between half-body and face-close scale; Dutch angle rotates by roughly 15–20 degrees between gestures; camera always close, never static or distant.\n\n[Shot 3] At 00:02.000, a hard jump-cut lands on a tilted face-and-hands close-up.\nCHOREOGRAPHY — SOURCE TIMING [00:02.000–00:03.250]: <Subject 1> leans toward the lens, sticks her tongue out at 00:02.100, retracts it and lifts one eyebrow at 00:02.300; she flashes a quick one-eye squint, then at 00:02.600 lifts both hands beside her head and tilts her head far to one side, hovering closer with a teasing grin; at 00:02.950 she drops one shoulder and curls her fingers toward the lens; at 00:03.150 the hair and upper body whip away as the camera swings. Keep her facial features and outfit consistent with <Picture 1> across every angle.\nCAMERA [00:02.000–00:03.250]: Handheld extreme close-up; fast 180-degree orbit from one cheek to the other; snap zoom on the tongue-out beat; whip tilt into the montage.\n\n[Shot 4] At 00:03.250, the edit slams into a high-contrast black-and-white print silhouette.\nCHOREOGRAPHY — SOURCE TIMING [00:03.250–00:03.500]: One or two frames of <Subject 1>'s sharply posterized face, shoulder and raised elbow as a black-and-white printed cutout against white.\nCAMERA [00:03.250–00:03.500]: Locked off-axis close-up; heavy halftone grain; cut on the first beat.\n\n[Shot 5] At 00:03.500, a two-frame hard cut to a magenta/deep-purple negative extreme close-up of her face.\nCHOREOGRAPHY — SOURCE TIMING [00:03.500–00:03.750]: Direct eye contact, head slightly tilted, lips parted, the negative image turning skin into violet/magenta and the eyes into pale glowing shapes.\nCAMERA [00:03.500–00:03.750]: Front extreme close-up; slight Dutch tilt; no movement except a micro push-in.\n\n[Shot 6] At 00:03.750, a two-frame hard cut to a fluorescent yellow-and-purple posterized graphic of her torso and lifted arm.\nCHOREOGRAPHY — SOURCE TIMING [00:03.750–00:04.000]: <Subject 1> twists her waist and lifts one arm over her head; the fabric of her outfit swings outward as high-contrast purple/yellow shapes.\nCAMERA [00:03.750–00:04.000]: Low side close-up; snap zoom; jagged posterized edge; one-beat hold.\n\n[Shot 7] At 00:04.000, a two-frame hard cut to a macro close-up of her hand making a peace sign against fluorescent yellow.\nCHOREOGRAPHY — SOURCE TIMING [00:04.000–00:04.250]: Two fingers snap apart into a V at 00:04.050, wrist twisting quickly; the rest of her face is cropped out.\nCAMERA [00:04.000–00:04.250]: Macro lens; high shine; hard cut on the second beat.\n\n[Shot 8] At 00:04.250, a two-frame hard cut to a negative close-up of her waist and outfit as her torso twists.\nCHOREOGRAPHY — SOURCE TIMING [00:04.250–00:04.500]: <Subject 1> rotates her hips sharply; the fabric of her outfit sweeps sideways in a violet-black negative image; the frame remains a clean graphic silhouette.\nCAMERA [00:04.250–00:04.500]: Tight low-angle close-up; locked; high-contrast negative; no added exposure or invented garment.\n\n[Shot 9] At 00:04.500, a two-frame hard cut to a yellow-and-purple silhouette of her torso, hip and raised arm.\nCHOREOGRAPHY — SOURCE TIMING [00:04.500–00:04.750]: She arches to one side and throws the same arm diagonally upward, hips shifted; her outfit and silhouette snap to a sharp graphic edge.\nCAMERA [00:04.500–00:04.750]: Full-body or three-quarter graphic cutout, centered; zero camera drift; one-beat hold.\n\n[Shot 10] At 00:04.750, a two-frame hard cut to a vivid full-color face close-up.\nCHOREOGRAPHY — SOURCE TIMING [00:04.750–00:05.000]: Natural full color returns; <Subject 1>, the silver-blue-haired woman from <Picture 1> with pink flower ornaments and the blue-and-white floral halter dress, locks eyes with the lens, chin slightly down and one eyebrow lifted; a tiny head tilt at 00:04.900.\nCAMERA [00:04.750–00:05.000]: Front close-up; crisp highlight; locked; the calm face contrasts with the flashing treatment around it.\n\n[Shot 11] At 00:05.000, a one-frame white-pink flash then a two-frame hard cut to a fluorescent yellow-and-purple full-body graphic.\nCHOREOGRAPHY — SOURCE TIMING [00:05.000–00:05.250]: <Subject 1> strikes a sharp off-axis pose with one arm angled up and one hip pushed out; her outfit and silhouette freeze into the graphic shape.\nCAMERA [00:05.000–00:05.250]: Graphic full-body cutout; locked; cut to pure black on the final flash.\n\n[Shot 12] At 00:05.250, the edit hard-cuts to a pure black background.\nCHOREOGRAPHY — SOURCE TIMING [00:05.250–00:07.292]: Against solid black, the single woman is <Subject 1> exactly as shown in <Picture 1>: long silver-blue hair with a high half-up ponytail, a navy-and-gold bow headpiece, pink flower ornaments beside both ears, a pale delicate face with large light grey-violet eyes, and the blue-and-white floral sheer ruffled halter dress with navy collar bow, gold tassel and blue wrist cuffs visible at the neckline and shoulders. A clean frontal face close-up of this same silver-blue-haired woman holds direct eye contact (00:05.250–00:05.800), then slowly tilts her head about ten degrees to one side and lets a calm, proud smirk arrive at 00:06.100–00:06.500. At 00:06.750 she lifts one open palm toward the lens; by 00:06.950 the palm fully covers the frame; the picture goes to solid black by 00:07.000 and holds black to the end at 00:07.292, leaving the last musical silence clean. Her silver-blue hair, pale face and blue-and-white floral neckline stay consistent with <Picture 1> through the palm-cover and into the black hold.\nCAMERA [00:05.250–00:07.292]: Frontal locked close-up; only her hand grows toward the lens; when the palm covers the frame it becomes a natural black occlusion, not a digital wipe; hold black to the end; no text, no logo.\n\nSEGMENT ENDING / TRANSITION: The final black-background close-up and palm-cover belong to the same silver-blue-haired <Subject 1> from <Picture 1>; no other performer or outfit enters. Hand occludes the lens and the frame resolves to pure black at 00:07.000, holding black through 00:07.292. No fade image, no end card, no text.\n\noverall_soundscape: No separately added ambience, foley, voice or room tone. All audible sound comes from <Audio 1>; its existing electronic transients stay locked to the visual cuts, including the sparse final beat and the silent tail in the last seconds. Never bury, loop or replace the supplied track.\n\nnon_diegetic_music: <Audio 1> is the complete continuing soundtrack from first frame to last, unchanged: original 160 BPM experimental electronic / hyperpop / glitch-hop / industrial-bass / breakbeat instrumental with distorted sub-bass, jagged synth stabs and tight drum hits. Pure instrumental; no singing, dialogue, narration or added music.\n\n[End of file.]",
+          "source": "https://github.com/LoveRain1997/h3-prompt-journal/blob/main/case-studies/2026-12-pool-summer-remake-2-segment/prompt.md#L127-L210",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-light-duel",
+      "title": "The Light Duel",
+      "creator": "Ronin (@DeRonin_)",
+      "platform": "X",
+      "post": "https://x.com/DeRonin_/status/2136177848843182384",
+      "url": "https://amusehall.com/videos/x-light-duel/",
+      "cover": "https://amusehall.com/film-previews/x-light-duel/97bfccfac9b2111a.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-25",
+      "likes": 2783,
+      "duration": "4:23",
+      "description": "Sung Jinwoo and Antares race across a volcanic island. At a distance they become two trails of light. Up close, a claw meets a dagger. Ronin shared two reference prompts for this fan film.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "Claude Opus 5.5",
+        "Claude Opus 5.6",
+        "Nano Banana 3",
+        "Higgsfield",
+        "DaVinci Resolve",
+        "Diko AI Film Director"
+      ],
+      "aiSource": "https://x.com/DeRonin_/status/2136177848843182384",
+      "steps": [
+        {
+          "label": "Draw the fighters from every side",
+          "text": "Ronin had Claude write a prompt for Nano Banana 3 to put front, side and back views, a face, armour and a weapon on one numbered sheet. Ronin supplied the sheet to Kling for each take.",
+          "source": "https://x.com/DeRonin_/status/2136177862172410242"
+        },
+        {
+          "label": "Write the shot list",
+          "text": "Each prompt starts with the scene and characters, sets rules such as who stands on each side, then times the shots to half a second.",
+          "source": "https://x.com/DeRonin_/status/2136177870091510104"
+        },
+        {
+          "label": "Review the takes",
+          "text": "Ronin shared three example instructions for Claude with Diko AI Film Director. He asked for a script first, approved the shots, then requested a Kling prompt and a list of times where the action or sound needed attention.",
+          "source": "https://x.com/DeRonin_/status/2136177880187150542"
+        },
+        {
+          "label": "Make each hit readable",
+          "text": "After a first attempt produced 63 cuts in 45 seconds, Ronin aimed for about 20 shots. The fight directions say where each hit lands and bring the camera close for the impact.",
+          "source": "https://x.com/DeRonin_/status/2136177876428886331"
+        },
+        {
+          "label": "Choose the takes",
+          "text": "Ronin reports running 122 takes on Higgsfield, using Claude to review the frames and mix the music, then cutting the selected takes in DaVinci Resolve.",
+          "source": "https://x.com/DeRonin_/status/2136177852798075312"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The Light Duel · 45 seconds",
+          "kind": "full",
+          "text": "=== BLOCK 1: HEADER ===\n\nSung Jinwoo, the Shadow Monarch, vs Antares, the Monarch of Destruction, from Solo Leveling. CHAPTER 7, PART 2: THE LIGHT DUEL. A 45-second anime sequence in the style of the light-trail duel of the Solo Leveling anime Season 2 by A-1 Pictures: crisp clean 2D cel animation, sharp line art, highly detailed drawings, top-tier sakuga. The two monarchs fight so fast that they become streaks of light, icy blue and crimson, tearing across the island, and every streak IS the fight: it carries the fighter at its tip, follows his real moves, and wrecks the island as it passes. Real close-up flashes of the fighters are cut in between. It starts exactly on the start image and ends exactly on the end image. Sound effects and one spoken line only; no music, no subtitles, no text, no on-screen UI.\n\n=== BLOCK 2: CHARACTERS ===\n\nTHE CHARACTERS LOOK EXACTLY AS IN CHAPTER 6, IN EVERY SHOT, FROM THE FIRST FRAME TO THE LAST. Their designs never change, never simplify and never switch to another version.\n\nSUNG JINWOO, IN SHADOW MONARCH ARMOR, all chapter: a lean young man covered in jagged armor of solid black shadow whose edges flicker and tear like black flames, with thick, bright, glowing icy-cyan lightning-shaped cracks running across his chest, shoulders and arms. A black horned helmet with spikes covers the top and one side of his head; the other side of his face is visible: natural pale skin with a warm peach tone, lit by the orange sunset, messy jet-black hair, one eye GLOWING icy blue, a trickle of blood from the corner of his mouth, a calm, cold expression. Clawed black gauntlets. He fights with two black, curved, serrated daggers held in reverse grip; his father's plain worn steel dagger hangs in a brown leather sheath at the small of his back. His shadow can become a black pool he sinks into and travels through as a glowing blue line along the ground, rising as a blue-black wave. He NEVER appears without the armor in this chapter, never in a jacket, never bare-faced.\n\nANTARES, IN HIS HUMAN FORM, all chapter: a tall, broad, powerful man. His HELMET IS ON IN EVERY SHOT: a smooth silver-white knight's helmet with fine vertical ridges up the dome, a narrow pointed nose guard coming down to a sharp V, angled eye slits glowing RED, and two long smooth white horns rising from its sides and curving outward and up. Below the helmet a human lower face with NATURAL warm human skin, lightly tanned, the same natural skin tone as Jinwoo's, lit by the sunset: thin crimson markings down the cheeks, a glowing red crack down one cheek, a crimson moustache and a short pointed crimson goatee, a human mouth that grins savagely. Long crimson hair falls from under the helmet past his shoulders. A thick crimson scarf is wrapped high around his neck and shoulders like a cowl. Polished silver-white plate armor, cracked and scorched: huge rounded layered pauldrons, a chest plate with a gold V-shaped trim, segmented arm plates, armored gauntlets with dark red claws. A crimson aura flickers around him like torn red cloth and flame. NO cape. He is NEVER bare-headed, never without the helmet, never in a circlet, never a dragon, and his face never changes.\n\n=== BLOCK 3: FIXED RULES ===\n\nLOOK AND LOCATION: the huge volcanic island, rocky land, rubble and tall basalt pillars stretching to the horizon, the channel of seawater and the cliffs of the split crack. It starts under the pink sunset. At 4.5s the first collision throws up a huge dome of black smoke and dust that swallows the sun; from then until 41.5s the light is deep violet dusk, but the island is ALWAYS VISIBLE and ALIVE: fires burning on the rocks, glowing lava cracks in the ground, falling debris, rising embers, and the light of the blue and red streaks washing over the rocks and pillars as they pass. At 41.5s a shockwave blows the smoke away and the pink sunset returns.\n\nNATURAL COLORS: the pink sunset light must not tint skin and fire. Antares' visible face is natural warm human skin, exactly as natural as Jinwoo's: never purple, violet, grey, pink, red or dark. All fire is natural fire color: a blinding white-yellow core, bright yellow and orange flames, deep orange edges, dark grey smoke; never red, crimson, pink or magenta. Antares' crimson aura is a thin red glow around his outline, never his fire.\n\nSHARPNESS, NO BLUR: every single frame is crisp and sharp like a frame from a 1080p Blu-ray anime: clean, solid line art, solid colors, faces and armor fully detailed even in the fastest moments. NO motion blur, no smears, no afterimages, no ghosting, no out-of-focus faces. Speed is shown only with crisp poses, sharp speed lines and flying debris, never by blurring the fighters.\n\nTHE LIGHT TRAILS ARE THE FIGHT, NOT DECORATION:\n1. Every streak has its fighter at its tip: a small, sharp, dark figure wrapped in light, with the trail stretching behind him. Never a line without a fighter.\n2. The trails follow real moves: they curve, dive, climb, bounce off pillars where a fighter kicks off them, skim the water, run up cliffs and spiral around each other. Never just two straight lines on an empty background.\n3. Every crossing is a hit: a white starburst with a hit-stop, and right after it a 3 to 6 frame real close-up of that exact clash (claw against blade, a block, a kick), then back to the trails.\n4. The island reacts to every pass: pillars sliced or exploding, rock spraying, the ground cracking into craters, water blasting up in walls, dust rolling. The background is never empty and never still.\n5. Jinwoo's trail moves with precision and agility (zigzags, rebounds off surfaces); Antares' trail moves with brute force (smashes straight through anything in his way).\n\nCAMERA: always moving and always following the action: flying low between pillars after the trails, tracking sideways along the channel, rotating at the center of a dome of trails, tumbling with a thrown body, rushing in on a clash, climbing a cliff with the trails. Never a static shot. No close-up of a face lasts longer than one second, and nobody stands and stares at the other.\n\nPACING: fast and rhythmic: bursts of light-trail shots of one to one and a half seconds, each cut with a quick real close-up of the clash, and short real action shots of one to two seconds. White or black flash frames last two to four frames only; never an empty, fully white, fully pink or fully black frame longer than that.\n\nANIME FIGHT EFFECTS: glowing crescent slash arcs that hang in the air for a few frames after each blade swing; HIT-STOP on every hard contact (the image freezes for two or three frames with a shockwave ring and sparks frozen in mid-air, then snaps back); black-and-white ink impact frames on the biggest blows; screen shake; aura flares bursting outward on contact; dust clouds with bright rim light; flying rock; lens-flare bursts where blue and crimson energy meet; quick close-ups of eyes before each attack.\n\n=== BLOCK 4: SHOT BY SHOT ===\n\n0-0.5s SAME FRAME as the start image, matching it EXACTLY: low angle up the side of a huge leaning basalt pillar against the pink sunset sky; Jinwoo in his black shadow armor runs straight up its face, both curved daggers spread wide, chunks of rock falling. Movement resumes in this same shot.\n\n0.5-1.3s STILL THE SAME SHOT, FAST: in three or four quick strides he sprints to the top of the pillar, stone cracking under his feet, and leaps off it. Pounding steps.\n\n1.3-2.5s The camera rises with him high into the sky, the island far below; he turns in the air to face down. Rushing wind.\n\n2.5-3.3s CRASH ZOOM on his face: his eye IGNITES icy blue, and reflected in it, far below, Antares is running across the rock toward him. Electric whine.\n\n3.3-4s Down on the ground, tracking with Antares as he runs and looks up: his eye slits IGNITE crimson and his red aura flares. Deep hum.\n\n4-4.5s Both turn into light: Jinwoo dives, wrapped in blue light with a comet trail behind him; Antares launches straight up, wrapped in red light. Rising roar.\n\n4.5-5s THE COLLISION in mid-air: two BLACK-AND-WHITE IMPACT FRAMES of their silhouettes meeting, claw against blades. Thunderclap.\n\n5-6.5s Wide: the shockwave ring rips across the sky and the island; the nearest pillars snap and topple, and a huge dome of black smoke and dust rolls outward and swallows the sun. Fires flare up on the rocks. Rolling boom.\n\n6.5-8s INSIDE THE DUSK, the camera flying low between the pillars: a blue streak with Jinwoo's small dark figure at its tip zigzags between the pillars, kicking off each one in a puff of rock; a red streak with Antares at its tip chases him straight through the pillars, and each pillar he hits explodes. Rapid kicks, exploding stone.\n\n8-8.6s Real close-up: Antares' claw meets Jinwoo's dagger in a burst of sparks, the helmet and the glowing blue eye in the same frame. Clang.\n\n8.6-10s TOP-DOWN, the camera rotating: over a crater, the blue and red trails spiral around each other, each crossing a white starburst that blasts a ring of rock up out of the ground below. Rapid clashes.\n\n10-10.5s Real close-up: Jinwoo deflects a claw with the flat of his blade, sparks scraping off his armor. Scrape.\n\n10.5-12s TRACKING SIDEWAYS along the channel: the blue trail skims the water and cuts a long wake of spray; the red trail chases it and boils the water behind it; they cross three times, each crossing blasting up a wall of water. Splashes, clashes.\n\n12-12.5s Real close-up: Antares' claw rakes across Jinwoo's shoulder plate, black shards flying. Tearing metal.\n\n12.5-14s LOW ANGLE up the cliff of the split crack: the two trails race straight up the cliff face, crossing and clashing, and at every crossing a chunk of cliff blasts off and rubble pours down toward the camera. Cascading rock.\n\n14-14.6s Real close-up: Jinwoo's knee drives into Antares' helmet and snaps his head back. Crack.\n\n14.6-16s THE CAGE: above the cliff top, the camera at the center looking up and rotating: the blue and red trails whirl round and round in a dome of light, a white burst at every crossing, glowing debris falling through it. Whirling roar.\n\n16-16.5s BLACK-AND-WHITE IMPACT FRAME: two slashes crossing in an X. Double crack.\n\n16.5-18s The trails crash down into the ground: a crater blasts open in a ring of rock and dust, and in its center the two real fighters are locked together, then rip apart. Explosion.\n\n18-19s EXTREME CLOSE-UP on Antares' eye behind the helmet slit, trembling, a drop of sweat on the natural skin of his cheek. Barely audible: \"How... is this possible?\" Heartbeat.\n\n19-20.5s Antares slams his fist into the ground: a wave of crimson energy (not fire) races out across the rock in a widening red ring, flipping slabs of stone into the air; Jinwoo leaps over it, his blue arc sweeping above the red. Deep boom.\n\n20.5-22s A row of crimson energy spikes bursts up from the ground in Jinwoo's path; he weaves through them, cutting through each spike with his blades so it shatters into red shards. The camera races low alongside him. Shattering crystal.\n\n22-23s The blue and red streaks meet head-on: a blinding white-gold flash, and the shockwave briefly clears the smoke, showing the whole island around them dotted with fires. Explosive clang.\n\n23-24.5s Tumbling with them out of the flash in their real forms: three fast blows in mid-air, block, strike, block, each a burst of sparks. The camera tumbles with them. Rapid clangs.\n\n24.5-26s Antares slams Jinwoo down into the rock; a crater bursts open; Jinwoo instantly sinks down into his own shadow, and a blue line races out across the ground from under Antares' feet. Impact, liquid rush.\n\n26-27s Behind Antares the blue line rises as a curling wave of black shadow with Jinwoo inside it, slashing; Antares spins and blocks; sparks. Clang.\n\n27-28.5s Close quarters, the camera circling tight: block, parry, strike, each with a tiny hit-stop and a burst of sparks. Rapid clangs.\n\n28.5-29.5s Jinwoo's dagger cuts a bright line across Antares' helmet; sparks spray and Antares snarls. Shriek of metal.\n\n29.5-31s Antares' backhand sends Jinwoo flying through two pillars; the camera flies with him and both pillars explode. Crashing stone.\n\n31-32s Jinwoo lands crouched on a pillar stump, wipes blood from his lip with the back of his gauntlet, and his eye flares. Hiss of breath.\n\n32-33.5s Jinwoo launches as a blue streak and Antares as a red one; they race at each other across a field of falling rock, the camera between them. Rushing wind.\n\n33.5-34s BLACK-AND-WHITE SILHOUETTE IMPACT FRAME of their collision. Thunderclap.\n\n34-36s THE STORM: the two trails ricochet around the clash point in a dozen fast angles, each crossing a white starburst, each followed by a two-frame real flash of claw on blade; rocks lift and shatter all around. Machine-gun clashes.\n\n36-37s Real: Jinwoo ducks under a swipe, a few strands of his hair cut, and counters into Antares' ribs; sparks rip off the armor. Whoosh, screech.\n\n37-38.5s Antares grabs his arm and hurls him; Jinwoo flips and lands sliding across the rock; Antares charges after him. Scraping, pounding steps.\n\n38.5-40s They meet in a grapple, claws against blades; Antares bears down, Jinwoo's knees bend and the rock under them cracks; the camera circles. Straining metal.\n\n40-41.5s Jinwoo pushes back up, the cracks of his armor flaring bright; both locked, sparks streaming between them. Rising roar.\n\n41.5-43s The force of the grapple releases a shockwave that BLOWS THE SMOKE AWAY in a ring: the pink sunset floods back over the island. The camera pushes in close on the two of them still locked together. Rushing wind.\n\n43-45s END FRAME, matching the end image EXACTLY: close-up of Jinwoo leaning in toward Antares, filling the left and center of the frame: his black shadow armor with bright white-blue cracks, the black horned helmet over the top of his head, one eye glowing blue, the visible lower half of his face with natural skin and a confident, fierce grin; a dagger with a worn brown handle held low in his fist. On the right edge, Antares' silver-white armored shoulder and arm with his crimson scarf and red aura. Pink sunset sky behind them.",
+          "source": "https://x.com/DeRonin_/status/2136177876428886331",
+          "excerpt": false
+        },
+        {
+          "label": "The Knife · 9 seconds",
+          "kind": "full",
+          "text": "=== BLOCK 1: HEADER ===\nSung Jinwoo, the Shadow Monarch, vs Antares, the Monarch of Destruction, from Solo Leveling. CHAPTER 7, PART 3: THE KNIFE. A 9-second anime sequence in the style of the Solo Leveling anime by A-1 Pictures: crisp clean 2D cel animation, bold sharp line art with varied line weight, hard-edged two-tone cel shading, highly detailed drawings, cinematic film lighting, top-tier sakuga by the best key animators. The last blow of the war: Jinwoo, holding Antares in his shadow chains with one fist, draws his late father's small knife, runs at Antares (shown only close, from the side of his face), closes the last distance with an explosive dash and, body to body, with everything he has left, forces the small knife through the armor of a Monarch and cuts him from hip to shoulder, leaving one glowing red line. It starts exactly on the start image and ends exactly on the end image. Sound effects and Jinwoo's scream only; no music, no subtitles, no text, no captions, no on-screen UI.\n=== BLOCK 2: CHARACTERS ===\nTHE CHARACTERS LOOK EXACTLY AS IN THE START AND END IMAGES, IN EVERY SHOT, WIDE AND CLOSE, FROM THE FIRST FRAME TO THE LAST. Their designs never change, never simplify and never switch to another version.\nSUNG JINWOO, IN SHADOW MONARCH ARMOR:\n- Body: a lean, tall young man, but the armor makes him a heavy, bulky mass of pure flat black shadow, almost no shading inside it, like a silhouette cut out of black paper, with thin white lines tracing the plate edges.\n- Edges: torn and ragged everywhere, like burnt paper or black flames; black flakes and shreds break off his shoulders, arms and back and drift upward. Big jagged shoulders flare outward like broken wings.\n- Light: thick, irregular veins of PALE ICE-BLUE light with white cores, like cracked ice or frozen lightning, across his chest, shoulders, arms and legs; a large irregular patch of glowing ice-blue spreads over his chest like shattered ice. Pale ice-blue, never neon, never purple.\n- Head: a smooth black horned helmet covers his forehead and comes down diagonally over ONE side of his face like a mask, two long black horns sweeping up and back. The other side of his face is visible: natural pale skin with a warm peach tone, sharp jaw, messy jet-black hair, one eye GLOWING white-blue, a cut on his cheek, blood running from his nose and the corner of his mouth.\n- Hands: clawed black gauntlets with pointed fingertips.\n- The knife: his father's small, plain, worn steel dagger, a scratched blade as long as a hand, a worn brown wooden handle, hanging in a scuffed sheath at his RIGHT hip, exactly where it is in the start image, until he draws it at 0.5s.\n- His condition: exhausted, bleeding, breathing hard; every movement costs him.\nANTARES, IN HIS HUMAN FORM:\n- Body: tall and broad, a head taller than Jinwoo, regal even when beaten.\n- Helmet: a smooth polished silver-white knight's helmet with fine vertical ridges up the dome, a narrow pointed nose guard coming down to a sharp V, angled eye slits glowing RED, two long smooth white horns rising from its sides and curving outward and up.\n- THE HELMET IS OPEN-FACED, CONTROL IN EVERY SHOT: it covers ONLY his forehead, eyes and nose. His cheeks, mouth, crimson moustache and short pointed crimson goatee are ALWAYS visible below it: natural warm lightly tanned human skin, thin crimson markings down the cheeks. Never a closed visor, never a mask down to the chin, never bare-headed.\n- Clothes: a thick crimson scarf wrapped high around his neck, one long torn end flying up behind him. Polished silver-white plate armor, cracked and scorched: huge rounded layered pauldrons, a chest plate with a gold V-shaped trim, segmented arm plates, dark red claws. NO cape.\n- His condition: black shadow chains wrapped around his arms, chest and legs hold him in place; he strains against them, his crimson aura flickering like torn red cloth.\n- He is never a dragon, never a different man; his face and proportions never change.\n=== BLOCK 3: FIXED RULES ===\nPOSITIONS, FIXED: Antares is always on the LEFT of the frame, Jinwoo always on the RIGHT. Jinwoo runs and dashes from right to left. The camera stays on Jinwoo's side and never crosses the line between them, so they never swap sides.\nLOOK AND LOCATION: the huge volcanic island at sunset: dark broken rock, basalt pillars, small fires burning on the rocks, a luminous pink, peach and violet sky, the low sun on the horizon. Strong warm rim light from the sunset on hair, armor and blade; cool ice-blue light from Jinwoo's cracks on everything near him.\nNATURAL COLORS: the pink sky must not tint skin and fire. Skin is natural on both of them, never purple, never pink, never grey. Fire is natural: a white-yellow core, yellow and orange flames, dark grey smoke, never red. The only reds are Antares' eye slits, his scarf, his aura and the glowing cut.\nSHARPNESS, NO BLUR: every frame crisp and sharp like a frame from a 1080p Blu-ray anime, faces and armor fully detailed even in the fastest moment. No motion blur, no smears over faces, no ghosting, no out-of-focus characters. Speed is shown with crisp poses, sharp speed lines, flying rock and debris, never by blurring the characters. The slow motion is smooth, every pose clearly drawn.\nNO WIDE SHOTS OF THE RUN: after he draws the knife, the run is NEVER shown from far away or from a third-person wide view; no wide shot of the island with the two of them small in the frame. The run is shown ONLY close, from the side of his face.\nTHE DISTANCE: he never strikes from far away and his arm never stretches. The knife is small, so for the cut Jinwoo is BODY TO BODY with Antares, his shoulder pressed against Antares' chest, both of them filling the frame.\nCAMERA NEVER STOPS: the camera is always moving: racing beside him, whipping, spinning, crash-zooming. Every shot uses a different angle from the shot before it. A close-up is followed by a different angle, never the same one twice in a row.\nRHYTHM AS ONE WAVE: stillness, charge, release, stillness. The trembling fist is the quiet before; the run is the charge; the scream is the held breath; the cut is the release; the ringing silence is the stillness after.\nANIME FIGHT EFFECTS, all drawn as sharp shapes with clean edges: radial speed lines behind the dash; shockwave rings; fountains of yellow-white sparks where steel meets armor; icy-cyan lightning crawling from his arms into the blade; cracks spreading through the silver armor like glass; IMPACT FRAMES (two or three frames of inverted colors, black lines on white) on each hit; one line of blinding crimson light; red energy spraying; flying rock; black shadow fire tearing off his armor.\nTHE FEELING: the cut is NOT easy. The armor of a Monarch fights back. Jinwoo forces the small knife in with his whole body and his scream. Antares is shocked, not afraid.\n=== BLOCK 4: SHOT BY SHOT ===\n0-0.5s SAME FRAME as the start image, matching it EXACTLY.\n- CAMERA: low angle, slightly below his chest, still for the first frame, then a very slow push-in.\n- COMPOSITION: Jinwoo on the right half of the frame against the pink and orange sunset sky; his left arm stretched out to the left edge, fist clenched, holding the shadow binding; the knife handle visible at his right hip.\n- ACTION: movement resumes in this same shot, with no cut and no redraw: his clenched fist trembles; black shadow flakes drift off his shoulders; his chest rises with one heavy breath.\n- SOUND: wind, the creak of straining shadow chains far off, his ragged breath.\n0.5-1.5s THE DRAW.\n- CAMERA: medium close on his right hip and hand, then a CRASH ZOOM onto the knife.\n- ACTION: without letting go of the binding with his left fist, his right hand drops to his hip and draws his father's small knife in one sharp move. Pose before: hand on the handle. Pose after: the knife held low and forward, blade pointing at Antares.\n- DETAIL: in the crash zoom, the old scratched steel blade catches the sunset in one bright line; the worn brown handle is squeezed in his black armored claws; a drop of blood runs down his wrist onto the handle.\n- VFX: a thin ice-blue glow runs along the edge of the blade for a moment.\n- SOUND: a soft scrape of steel leaving leather.\n1.5-2.25s THE RUN, FROM THE SIDE OF HIS FACE.\n- CAMERA: a tight side close-up of his face and shoulders in profile, facing LEFT, the camera racing along right beside him at his speed, slightly below his eye line.\n- ACTION: he launches into a sprint. His glowing eye fixed ahead, teeth gritted, blood from his nose streaming back, his hair and the shadow flames of his helmet whipping backward, his breath ragged.\n- BACKGROUND: the sunset and the fires tear past as sharp horizontal speed lines; rocks burst up at the bottom edge of the frame with every step.\n- SOUND: pounding steps on stone, wind roaring past.\n2.25-3s THE DASH.\n- CAMERA: the same racing side close-up, dropping lower with him.\n- ACTION: he drops low and DASHES: icy-cyan lightning crackles across his face and armor, a shockwave ripples outward behind his head, the speed lines snap even faster. In the last frames, the silver armor of Antares rushes into the left edge of the frame and fills it.\n- VFX: a ring-shaped shockwave; a trail of black shadow fire behind him; flying rock.\n- SOUND: a thunderclap boom.\n3-4s THE SCREAM.\n- CAMERA: CRASH ZOOM into his face, extreme close-up, then a slow push in, time slowing.\n- COMPOSITION: Jinwoo's face on the right two thirds; Antares' silver helmet and one red eye slit right beside him, filling the left edge.\n- ACTION: his eye blazing icy blue, his mouth opening into a SCREAM, drops of blood flying off his lips in slow motion, the cracks on his helmet flaring.\n- SOUND: his scream begins, deep and stretched.\n4-4.5s IMPACT.\n- CAMERA: low angle from below their bodies, looking up.\n- ACTION: the knife tip slams into Antares' gold-trimmed chest plate at his left hip and STOPS dead.\n- VFX: a fountain of yellow-white sparks explodes toward the camera; IMPACT FRAMES on the hit.\n- SOUND: a hard metal clang.\n4.5-5.25s THE PUSH.\n- CAMERA: the camera whips behind Jinwoo's shoulder, over his back, Antares facing us.\n- ACTION: he grips the handle with BOTH hands and drives his shoulder into Antares' chest, throwing his whole weight in, his arms shaking, his feet sliding on the rock. Antares' mouth below the helmet opens in shock; his goatee and natural skin clearly visible.\n- VFX: icy-cyan lightning crawls down Jinwoo's arms into the blade; the blade bends and screams against the armor.\n- SOUND: steel screeching on steel, Jinwoo's scream rising.\n5.25-6s THE BITE.\n- CAMERA: extreme close-up on the blade and the armor around it.\n- ACTION: the armor cracks like glass around the tip; the blade BITES IN.\n- VFX: white cracks race outward through the silver plate; IMPACT FRAMES; a burst of red light from inside the crack.\n- SOUND: a sharp crack, like ice breaking.\n6-7s THE CUT.\n- CAMERA: spinning fast around them on Jinwoo's side and tilting upward with the blade.\n- ACTION: Jinwoo rips the knife upward from Antares' hip to his shoulder in one violent motion, screaming. Pose before: crouched, both hands on the handle at the hip. Pose after: standing tall, the knife high above his shoulder.\n- VFX: a line of blinding crimson light tears open behind the blade; red energy sprays out; a shockwave ring blasts dust, rocks and fire outward around them; Antares' scarf whips in the blast.\n- SOUND: one deep heavy slash, then a boom.\n7-9s THE END FRAME.\n- CAMERA: snaps back from the spin, eases out and settles, still in motion, into the END FRAME.\n- ACTION: Jinwoo's momentum carries him up past Antares' shoulder, his back to the camera, his arm swung up high at the end of the cut. The dust settles.\n- COMPOSITION, matching the end image EXACTLY: Antares on the left, facing the camera, still held by the chains, his scarf flying up behind him, a thin glowing red line running diagonally across his chest from his hip to his shoulder; Jinwoo on the right, from behind, close beside him, his arm raised high; the burning rocky island and the sunset behind them.\n- SOUND: a high ringing, then silence.",
+          "source": "https://x.com/DeRonin_/status/2136177870091510104",
+          "excerpt": false
+        },
+        {
+          "label": "Claude example · request a script",
+          "kind": "full",
+          "text": "Diko, turn this story into a 45-second anime fight. Script first, wait for my OK.",
+          "source": "https://x.com/DeRonin_/status/2136177880187150542",
+          "excerpt": false
+        },
+        {
+          "label": "Claude example · write the Kling prompt",
+          "kind": "full",
+          "text": "Diko, keep the confirmed shots and characters, write the Kling prompt.",
+          "source": "https://x.com/DeRonin_/status/2136177880187150542",
+          "excerpt": false
+        },
+        {
+          "label": "Claude example · check the take",
+          "kind": "full",
+          "text": "Check action continuity and sound. List only the bad timecodes.",
+          "source": "https://x.com/DeRonin_/status/2136177880187150542",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-wukong-waterfall",
+      "title": "Wukong vs Erlang Shen",
+      "creator": "SiJiaFilm",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=FrRHOB612As",
+      "url": "https://amusehall.com/videos/yt-wukong-waterfall/",
+      "cover": "https://amusehall.com/film-previews/yt-wukong-waterfall/f67c08f5cea6b158.webp",
+      "posted": "2026-12-18",
+      "checked": "2026-12-25",
+      "likes": 1488,
+      "duration": "3:42",
+      "description": "A figure drops beside a peach tree. Across the slope, the Monkey King waits with his staff. SiJia shared 45 prompts for this adaptation of Journey to the West. Two versions of the opening confrontation appear below.",
+      "tools": [
+        "Kling 4.5",
+        "Midjourney V9",
+        "GPT",
+        "Suno"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=FrRHOB612As",
+      "steps": [
+        {
+          "label": "Sketch the shots",
+          "text": "SiJia drew storyboard sketches, designed the shots and wrote the first prompts by hand, then asked GPT to refine the wording.",
+          "source": "https://www.youtube.com/watch?v=FrRHOB612As&lc=UgzSf6muZyU2ZwfL0hx4AaABAg"
+        },
+        {
+          "label": "Build the fight",
+          "text": "SiJia credits Midjourney V9 for character design and visual development and Kling 4.5 for animation. Keeping both fighters recognizable took several attempts.",
+          "source": "https://www.youtube.com/watch?v=FrRHOB612As"
+        },
+        {
+          "label": "Compare the two versions",
+          "text": "P028 and P029 put the fighters on the same slope. One uses dry brush strokes to convey speed, while the other stretches the poses. SiJia linked the complete set of 45 in a comment.",
+          "source": "https://www.youtube.com/watch?v=FrRHOB612As&lc=Ugwwp2zfmIJgDbcGA394AaABAg"
+        },
+        {
+          "label": "Edit the score",
+          "text": "SiJia generated music in Suno and edited it by hand. The creator also credits AI for the sound effects.",
+          "source": "https://www.youtube.com/watch?v=FrRHOB612As&lc=UgzSf6muZyU2ZwfL0hx4AaABAg"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "P028 · Under the peach tree, dry brush strokes",
+          "kind": "full",
+          "text": "严格参考首帧和尾帧。\n\n45 seconds, 21:9, 24 fps. Hand-drawn 2D theatrical cel animation. Characters on twos, 12 drawings/sec. Hold each cel unchanged for two frames as the camera moves. Unhurried dialogue, full-speed combat. Open on Mount Huaguo. Wukong leads. At contact preserve identity and screen direction. No transformations. Every exchange is between the golden staff and the three-pointed, double-edged polearm.\n\nPush whole-body poses and perspective. Keep skull, rib cage and pelvis solid, limb lengths consistent. Wukong folds at hips and knees until shoulders nearly touch knees, then unfolds into a long sweeping curve. Yang Jian forms a straight diagonal in motion. When he loses balance, shoulders go first, hips and feet follow late. Exaggerate the nearest shoulder, forearm or knee by foreshortening. For a fast pass keep the leading contour crisp. Extend one dry-brush accent just outside the trailing edge for one drawing. Keep face, hands and joints fully drawn throughout. Fabric reverses a beat after the torso. No optical blur, frame blending, interpolation, slow motion or 3D rendering.\n\nClean tapered ink, opaque flat color, hard-edged two-tone cel shadows. Keep contours, shadow shapes and costume marks registered to the body. In wide shots simplify fine trim into stable color masses. Keep proportions at every scale. Separate cels for each fighter. At crossings, the near silhouette cleanly occludes the far one. Each two-frame flash traces one pose, preserving any contact or gap.\n\nOne dry rock slope. Downhill left at the base of a round peak, uphill right by an old peach tree. A white waterfall across the valley. Keep the camera on the same side of the slope. Foreground rocks rush past, distant peaks drift slowly. Frame faces, contacts and vanishing points off center. Show both characters passing each other before reversing their positions. Side backlight through the clouds. Bright peaks, dark figures. A thin rim separates dark edges from shadowed rock. Brief gold and silver reflections light the expressions under strain. Dust and debris trail behind the action. Retain all cracks and damage.\n\nSpeak only the quoted Mandarin dialogue and vocal reactions. Give each line room to breathe. No overlapping dialogue. Cut breaths short under pressure. Stagger the effort sounds. Voices and location effects only. No music, melodic sound, narration, captions or screen text.\n\n[0–3s] Track right at ground level. The staff scrapes along rock, sparks passing the lens. Wukong steps on an empty helmet, crushing it, and lifts the staff to his shoulder. Rise past his left shoulder and pull far back. Wukong low on the left. A hundred thousand celestial soldiers line the clouds in the upper right. The front rank looks down at him in perfect formation. Wind and waterfall.\n\n[3–7.5s] Off-center close-up on the left. Wukong looks up and slowly smiles. “玉帝老儿…你就这点本事了？” Draw out the first four syllables. Pause for half a second and scan the ranks. Raise one eyebrow, stress 这点, let the voice fall away at the end.\n\n[7.5–11.75s] Cold white light drops from the upper right below the peach tree. The rock caves in slightly. The gust snaps Wukong’s clothing to the left. Look right over his shoulder. Yang Jian starts speaking while still hidden in dust. “妖猴休得无礼，吾来擒你！” Stern first clause. Half-second pause. He steps out of the dust and finishes in a low, clear voice.\n\n[11.75–13.25s] Wukong studies him for half a second, then asks lazily, “你是？” He waits with the staff still on his shoulder.\n\n[13.25–16.25s] Silver lightning forms the polearm beside Yang Jian. He looks directly at Wukong. “灌江口，杨戬。” Calm delivery. Half-second pause between place and name. Cut close on Wukong. His smile fades. He takes a sharp breath. The staff barely leaves his shoulder when a gust from the right snaps his clothing taut.\n\n[16.25–18s] Low wide-angle two-shot. Yang Jian grunts “喝！” and rushes from deep upper right toward the lower-left foreground. In two or three crisp poses he closes from distant full figure to torso filling the right half. Wukong jerks his head aside as silver light passes behind him. The weapons meet on the left. Stop the camera. Wukong’s feet stay planted as his shoulders snap back to the left. Chest up, spine arched backward. On the next beat his knees buckle and hips drop. Shoulders almost touch knees. His crouch halves his visible height. “呃！” Only now does the entire rock bed burst. Keep the body readable. Sparks fly out of frame.\n\n[18–20s] Wukong skids left in a tight crouch. Yang Jian closes from the right. Two grooves in the rock end abruptly. Wukong’s feet stop while his shoulders still travel left. His hips and spine snap open into a long rising arc up and right, chest volume intact. His near shoulder sweeps across the lower edge of frame, trailing foot tiny in perspective. A gold arc travels from the foreground to the upper right. The second contact snaps Yang Jian upright.\n\n[20–22s] Pull back on the same side. Wukong races uphill to the right in the near lane. Yang Jian rushes downhill to the left in the far lane. They cross in two or three clear poses, Wukong in front. Wukong looks back while still sliding right. By the time Yang Jian turns, Wukong is already coming back from the right. Two quick metallic contacts, first low, then high.\n\n[22–24.5s] Tight oblique two-shot, Wukong right, Yang Jian left. A much heavier third impact. Wukong extends left. Yang Jian’s shoulders and head snap left first, hips still under the contact, feet leaving last. His breath catches in a low “唔！” His back bows deeply. Two frames of white dry brush on black show the opposing curves of their bodies. Return to color as Yang Jian crashes into the cliff on the left, less than a quarter second after contact. The wall caves in. Boulders erupt a beat later. Wukong races in after him.\n\n[24.5–27s] Track low along the cliff. As Wukong arrives, Yang Jian bursts out of the crater with a sharp “哈！” Silver meets gold. Both surge right. Wukong slides backward on the right with Yang Jian close on the left. The ground bursts in sequence under them. Behind them, a crack runs up the peak from the crater. Stay with the moving figures.\n\n[27–30s] Continuous oblique medium-wide two-shot. First impact drives Wukong low. The faster second impact folds him so low his chest nearly grazes the slope. Half a beat of rushing air. Yang Jian keeps moving right as Wukong streaks left through the foreground in a low sweeping arc. Keep their silhouettes vertically distinct as they cross. Both find their footing and turn immediately. Wukong laughs “嘿！” on the left and immediately races back right along the ground. Yang Jian has barely turned his shoulders when gold meets silver on the right. The third impact sounds exactly on contact.\n\n[30–33s] Pick up at that contact. Track tight on Wukong through a wide lens. His foreshortened near forearm fills the lower-right corner. Follow his shoulder to his eyes and pull out to both full figures. Yang Jian stumbles right. As soon as he recovers, two clashes follow at full uphill speed. One at waist height, one overhead. Both fold low on the first. On the second Wukong unfolds up and right as Yang Jian arches backward. Layers of rock rise behind them. The peach grove drops with a whole section of the hillside.\n\n[33–36.5s] Yang Jian reaches the tree on the right first and turns into Wukong’s rush. Their weapons lock as they continue sliding right. Tilt up from the rock peeling underfoot to their hips and shoulders. Wukong sinks again, his right knee a hand’s breadth from the ground. This time it stops there. Push in. Wukong looks up with a short laugh, “哈！” Yang Jian tenses. Wukong’s shoulders rise sharply, forcing Yang Jian’s shoulder line up toward the upper right. Gold and silver burst sideways. They separate along the slope.\n\n[36.5–38s] Cut to the opening wide angle. The pressure wave crosses the left peak. The existing crack tears through the summit. The peak splits, the rock faces shift apart and the distant waterfall becomes visible through the gap. Tilt up as the wave lifts the cloud bank under the army.\n\n[38–39.25s] Oblique medium shot along the ranks. A front soldier pitches backward. The soldier behind catches him and loses his own balance. Pull back fast. Dozens of rows tumble in succession, opening a wide gap in the clouds. Gasps and clattering armor. Hear a sudden intake of breath just before the cut.\n\n[39.25–42s] Wide shot from the same side. Two long skid marks lead away from the peach tree. Wukong is already halfway down the slope on the left. Yang Jian has just stopped uphill beyond the tree on the right. Wukong snaps his eyes up and rushes right. Yang Jian charges left to meet him. Two rapid contacts. They recoil half a body length, then several meters. Both tuck tightly in the second recoil and hit the ground in two deep craters.\n\n[42–45s] Ground-level wide lens. Wukong sweeps past the lens from the lower left. Yang Jian rushes toward the lens from the upper right. Wukong cries “呀！” followed by Yang Jian’s low “喝！” Two fully extended diagonals collide on the right third. Drop the sound. The contact stays fixed as shoulders and hips drive forward and both backs reach their deepest arcs, chest volume intact. Their feet heave the rock into two high ridges. Cut closer to their strained expressions. Two frames of black and white brushwork show both backs at maximum bend. Shoulders and hips recoil, feet lift and the weapons separate with their owners. Two frames of black silhouettes on vermilion emphasize the sudden gap between the bodies. Return to color. A gold and silver shock wave throws both ridges out of frame. Cut to black at peak volume. Four silent black frames. Leave the outcome open.",
+          "source": "https://drive.google.com/file/d/1mwySwP9Dk8Yj0wZ56CuoH8U6OU31V0M-/view?usp=drive_link",
+          "excerpt": false
+        },
+        {
+          "label": "P029 · Under the peach tree, exaggerated poses",
+          "kind": "full",
+          "text": "严格参考首帧和尾帧。\n\n45 seconds, 21:9, 24 fps. Hand-drawn 2D theatrical cel animation. Animate the characters on twos, 12 drawings per second, each exposed for two frames. Unhurried dialogue, full-speed combat. Open on Mount Huaguo. Wukong leads. At contact preserve identity and screen direction. Let the torso and limbs distort briefly. No transformations. Every exchange is between the golden staff and the three-pointed, double-edged polearm.\nPrioritize the acting in the whole body. Push the drawings off-model briefly at high speed. Wukong folds until his shoulders nearly touch his knees, then opens into a long sweeping curve. Yang Jian forms a straight diagonal in motion. When he loses balance, his shoulders go first, his hips and feet follow late. Exaggerate perspective on the nearest shoulder, forearm or knee. For a fast pass, stretch one clean contour along the arc of travel, finish the trailing edge with dry brush strokes, then resolve the joints, hands and face on the next pose. Fabric reverses a beat after the torso. Reserve distortion for force and sudden direction changes. Keep solid anatomy elsewhere. No continuous rubbery warping, optical blur, interpolation, slow motion or 3D rendering.\nOne dry rock slope. Downhill left at the base of a round peak, uphill right by an old peach tree. A white waterfall across the valley. Keep the camera on the same side of the slope. Foreground rocks rush past, distant peaks drift slowly. Frame faces, contacts and vanishing points off center. Show both characters passing each other before reversing their positions. Side backlight through the clouds. Bright peaks, dark figures. Brief gold and silver reflections light the expressions under strain. Dust and debris trail behind the action. Retain all cracks and damage.\nSpeak only the quoted Mandarin dialogue and vocal reactions. Give each line room to breathe. No overlapping dialogue. Cut breaths short under pressure. Stagger the effort sounds. Voices and location effects only. No music, melodic sound, narration, captions or screen text.\n[0–3s] Track right at ground level. The staff scrapes along rock, sparks passing the lens. Wukong steps on an empty helmet, crushing it, and lifts the staff to his shoulder. Rise past his left shoulder and pull far back. Wukong low on the left. A hundred thousand celestial soldiers line the clouds in the upper right. The front rank looks down at him in perfect formation. Wind and waterfall.\n[3–7.5s] Off-center close-up on the left. Wukong looks up and slowly smiles. “玉帝老儿…你就这点本事了？” Draw out the first four syllables. Pause for half a second and scan the ranks. Raise one eyebrow, stress 这点, let the voice fall away at the end.\n[7.5–11.75s] Cold white light drops from the upper right below the peach tree. The rock caves in slightly. The gust snaps Wukong’s clothing to the left. Look right over his shoulder. Yang Jian starts speaking while still hidden in dust. “妖猴休得无礼，吾来擒你！” Stern first clause. Half-second pause. He steps out of the dust and finishes in a low, clear voice.\n[11.75–13.25s] Wukong studies him for half a second, then asks lazily, “你是？” He waits with the staff still on his shoulder.\n[13.25–16.25s] Silver lightning forms the polearm beside Yang Jian. He looks directly at Wukong. “灌江口，杨戬。” Calm delivery. Half-second pause between place and name. Cut close on Wukong. His smile fades. He takes a sharp breath. The staff barely leaves his shoulder when a gust from the right snaps his clothing taut.\n[16.25–18s] Low wide-angle two-shot. Yang Jian grunts “喝！” and rushes from deep upper right toward the lower-left foreground. In two or three poses he grows from a distant full figure to a torso filling the right half. Wukong jerks his head aside as silver light passes behind him. The weapons meet on the left. Stop the camera. Wukong’s feet stay planted as his shoulders snap back to the left. Chest up, spine arched backward. On the next beat his knees buckle. Shoulders almost touch knees. His silhouette drops to half its height. “呃！” Only now does the entire rock bed burst. Keep the body readable. Sparks fly out of frame.\n[18–20s] Wukong skids left in a tight crouch. Yang Jian closes from the right. Two grooves in the rock end abruptly. Wukong’s feet stop while his shoulders still travel left. His back snaps open, stretching the entire silhouette up and right. His near shoulder sweeps across the lower edge of frame, trailing foot tiny in perspective. A gold arc travels from the foreground to the upper right. The second contact snaps Yang Jian upright.\n[20–22s] Pull back on the same side. Wukong races uphill to the right in the near lane. Yang Jian rushes downhill to the left in the far lane. They cross in two or three poses. Wukong looks back while still sliding right. By the time Yang Jian turns, Wukong is already coming back from the right. Two quick metallic contacts, first low, then high.\n[22–24.5s] Tight oblique two-shot, Wukong right, Yang Jian left. A much heavier third impact. Wukong extends left. Yang Jian’s shoulders and head snap left first, hips still under the contact, feet leaving last. His breath catches in a low “唔！” His back bows deeply. Two frames of white dry brush on black show the opposing curves of their bodies. Return to color as Yang Jian crashes into the cliff on the left, less than a quarter second after contact. The wall caves in. Boulders erupt a beat later. Wukong races in after him.\n[24.5–27s] Track low along the cliff. As Wukong arrives, Yang Jian bursts out of the crater with a sharp “哈！” Silver meets gold. Both surge right. Wukong slides backward on the right with Yang Jian close on the left. The ground bursts in sequence under them. Behind them, a crack runs up the peak from the crater. Stay with the moving figures.\n[27–30s] Continuous oblique medium-wide two-shot. First impact drives Wukong low. The faster second impact almost flattens him against the slope. Half a beat of rushing air. Yang Jian keeps moving right as Wukong streaks left through the foreground in a low elongated curve. Keep their silhouettes vertically distinct as they cross. Both find their footing and turn immediately. Wukong laughs “嘿！” on the left and immediately races back right along the ground. Yang Jian has barely turned his shoulders when gold meets silver on the right. The third impact sounds exactly on contact.\n[30–33s] Pick up at that contact. Track tight on Wukong through a wide lens. His near forearm grows across the lower-right corner. Follow his shoulder to his eyes and pull out to both full figures. Yang Jian stumbles right. As soon as he recovers, two clashes follow at full uphill speed. One at waist height, one overhead. Both fold low on the first. On the second Wukong stretches up and right as Yang Jian arches backward. Layers of rock rise behind them. The peach grove drops with a whole section of the hillside.\n[33–36.5s] Yang Jian reaches the tree on the right first and turns into Wukong’s rush. Their weapons lock as they continue sliding right. Tilt up from the rock peeling underfoot to their hips and shoulders. Wukong sinks again, his right knee a hand’s breadth from the ground. This time it stops there. Push in. Wukong looks up with a short laugh, “哈！” Yang Jian tenses. Wukong’s shoulders rise sharply, forcing Yang Jian’s shoulder line up toward the upper right. Gold and silver burst sideways. They separate along the slope.\n[36.5–38s] Cut to the opening wide angle. The pressure wave crosses the left peak. The existing crack tears through the summit. The peak splits, the rock faces shift apart and the distant waterfall becomes visible through the gap. Tilt up as the wave lifts the cloud bank under the army.\n[38–39.25s] Oblique medium shot along the ranks. A front soldier pitches backward. The soldier behind catches him and loses his own balance. Pull back fast. Dozens of rows tumble in succession, opening a wide gap in the clouds. Gasps and clattering armor. Hear a sudden intake of breath just before the cut.\n[39.25–42s] Wide shot from the same side. Two long skid marks lead away from the peach tree. Wukong is already halfway down the slope on the left. Yang Jian has just stopped uphill beyond the tree on the right. Wukong snaps his eyes up and rushes right. Yang Jian charges left to meet him. Two rapid contacts. They recoil half a body length, then several meters. Both tuck tightly in the second recoil and hit the ground in two deep craters.\n[42–45s] Ground-level wide lens. Wukong sweeps past the lens from the lower left. Yang Jian enlarges rapidly from the upper right. Wukong cries “呀！” followed by Yang Jian’s low “喝！” Two fully extended diagonals collide on the right third. Drop the sound. The contact stays fixed as shoulders and hips drive forward and both backs bend to the limit. Their feet heave the rock into two high ridges. Cut closer to their strained expressions. Two frames of black and white brushwork show both backs at maximum bend. Shoulders and hips recoil, feet lift and the weapons separate with their owners. Two frames of black silhouettes on vermilion emphasize the sudden gap between the bodies. Return to color. A gold and silver shock wave throws both ridges out of frame. Cut to black at peak volume. Four silent black frames. Leave the outcome open.",
+          "source": "https://drive.google.com/file/d/1mwySwP9Dk8Yj0wZ56CuoH8U6OU31V0M-/view?usp=drive_link",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "rd-five-looks",
       "title": "Five ways to light a scene",
       "creator": "Arturo Pola (u/a-ijoe)",
@@ -2801,6 +2999,200 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "x-santa-cam",
+      "title": "Santa on the living room camera",
+      "creator": "Chase (@chaseshake)",
+      "platform": "X",
+      "post": "https://x.com/chaseshake/status/2136297378508374315",
+      "url": "https://amusehall.com/videos/x-santa-cam/",
+      "cover": "https://amusehall.com/film-previews/x-santa-cam/0e099f7e3594bb99.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-25",
+      "likes": 461,
+      "duration": "1:02",
+      "description": "In a blue-lit living room, Santa stoops beside the fireplace and crosses to the Christmas tree. Chase made this surprise for a three-year-old.",
+      "tools": [
+        "Astra 6.3",
+        "Runway"
+      ],
+      "aiSource": "https://x.com/chaseshake/status/2136297378508374315",
+      "steps": [
+        {
+          "label": "Keep the security camera view",
+          "text": "Chase describes making the scene as home security footage with Astra 6.3 and Runway. The post does not specify which tool handled each part.",
+          "source": "https://x.com/chaseshake/status/2136297378508374315"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-ridge-jump",
+      "title": "Over the ridge",
+      "creator": "Eian (@EianLu)",
+      "platform": "X",
+      "post": "https://x.com/EianLu/status/2136077582173102343",
+      "url": "https://amusehall.com/videos/x-ridge-jump/",
+      "cover": "https://amusehall.com/film-previews/x-ridge-jump/75e4f1b565becd30.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-25",
+      "likes": 1414,
+      "duration": "0:15",
+      "description": "From just behind the handlebars, a second rider watches the cyclist ahead launch over a ridge and spin above a city.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/EianLu/status/2136077582173102343",
+      "steps": [
+        {
+          "label": "Start with a single image",
+          "text": "Eian says one reference picture and a text prompt produced the downhill ride and the airborne turn in a single generation.",
+          "source": "https://x.com/EianLu/status/2136077582173102343"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-ornament-match",
+      "title": "Two takes on a Christmas ornament",
+      "creator": "Ben Mildenhall (@BenMildenhall)",
+      "platform": "X",
+      "post": "https://x.com/BenMildenhall/status/2136197002346263020",
+      "url": "https://amusehall.com/videos/x-ornament-match/",
+      "cover": "https://amusehall.com/film-previews/x-ornament-match/90dbd18375174ab4.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-25",
+      "likes": 1612,
+      "duration": "0:20",
+      "description": "A woman inspects a Christmas ornament in two stacked pictures. The top shows the original ten-second shot. The bottom shows a 3D reconstruction and then reveals its surfaces. The comparison is silent.",
+      "tools": [
+        "Muse Video 2",
+        "Codex"
+      ],
+      "aiSource": "https://x.com/BenMildenhall/status/2136197002346263020",
+      "steps": [
+        {
+          "label": "Choose a difficult reference",
+          "text": "Ben Mildenhall chose a Muse Video 2 shot with hair, changing expressions, motion blur and objects slipping out of focus.",
+          "source": "https://x.com/BenMildenhall/status/2136197002346263020"
+        },
+        {
+          "label": "Test the scene from another angle",
+          "text": "Mildenhall asked Codex to match the shot overnight and hold up from other angles. He reports that Codex borrowed textures from the original pixels and that new views exposed problems in the fingers and face.",
+          "source": "https://x.com/BenMildenhall/status/2136197002346263020"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-gundam-wing",
+      "title": "Gundam Wing on city streets",
+      "creator": "阿硕讲AI",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=pmDFR7dpOdU",
+      "url": "https://amusehall.com/videos/yt-gundam-wing/",
+      "cover": "https://amusehall.com/film-previews/yt-gundam-wing/ddb0c6b494849419.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-25",
+      "likes": 8412,
+      "duration": "5:15",
+      "description": "A child in a yellow coat loses a teddy bear as people flee down a city street. A giant creature looms over the crossing in this live-action take on Gundam Wing.",
+      "tools": [
+        "Kling 4.5",
+        "SHUO Canvas"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=pmDFR7dpOdU",
+      "steps": [
+        {
+          "label": "Build the scene on a canvas",
+          "text": "阿硕讲AI credits Kling 4.5 and a custom canvas for the remake. The description links the creator’s canvas project.",
+          "source": "https://www.youtube.com/watch?v=pmDFR7dpOdU"
+        },
+        {
+          "label": "Explore the workspace",
+          "text": "The creator shares SHUO Canvas on GitHub. The linked project explains the workspace used to make the film.",
+          "source": "https://github.com/ashuoAI/SHUO-Canvas"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-evo-moment",
+      "title": "EVO Moment 38",
+      "creator": "MaiChemical",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=trPO8_KnxCg",
+      "url": "https://amusehall.com/videos/yt-evo-moment/",
+      "cover": "https://amusehall.com/film-previews/yt-evo-moment/61c3f12b4a61f4d4.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-25",
+      "likes": 1968,
+      "duration": "0:29",
+      "description": "A fighter swings his opponent through a courtyard. A small red car rolls into the action in MaiChemical’s animated take on a Street Fighter tournament moment.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=trPO8_KnxCg",
+      "steps": [
+        {
+          "label": "Recreate a match",
+          "text": "MaiChemical credits Kling 4.5 and identifies Hayao and EVO 2024 as the inspiration for this Street Fighter III scene.",
+          "source": "https://www.youtube.com/watch?v=trPO8_KnxCg"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-study-hard",
+      "title": "Study hard",
+      "creator": "AI邪修Q",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1aKUbzrEfQ/",
+      "url": "https://amusehall.com/videos/bili-study-hard/",
+      "posted": "2026-12-18",
+      "checked": "2026-12-25",
+      "likes": 1673,
+      "duration": "1:06",
+      "description": "A boy looks up from his bowl at a crowded dinner table. The adults lean in, and the conversation turns to his future.",
+      "tools": [
+        "奇想AI"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1aKUbzrEfQ/",
+      "steps": [
+        {
+          "label": "Generate the scene",
+          "text": "AI邪修Q credits 奇想AI for this short family drama in the video description.",
+          "source": "https://www.bilibili.com/video/BV1aKUbzrEfQ/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-makima-reze",
+      "title": "Makima vs Reze",
+      "creator": "IMA animation",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=MLIJKKFgqQI",
+      "url": "https://amusehall.com/videos/yt-makima-reze/",
+      "cover": "https://amusehall.com/film-previews/yt-makima-reze/802656dc3dd9c768.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-25",
+      "likes": 458,
+      "duration": "1:19",
+      "description": "A flock of black birds sweeps through a sunlit courtyard as the two fighters close in. IMA animation describes the challenge of keeping their faces consistent.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=MLIJKKFgqQI",
+      "steps": [
+        {
+          "label": "Keep the same character design",
+          "text": "IMA animation used Kling and says the version of Kling 4.5 they tried on its website lacked image references, making it difficult to maintain the same designs across shots.",
+          "source": "https://www.youtube.com/watch?v=MLIJKKFgqQI"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-silent-night",
@@ -7779,6 +8171,77 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-mochi-christmas",
+      "title": "Mochi and Pochi on Christmas Eve",
+      "creator": "Mochi_Pochi",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1C1SszpEXZ/",
+      "url": "https://amusehall.com/videos/bili-mochi-christmas/",
+      "posted": "2026-12-24",
+      "checked": "2026-12-25",
+      "likes": 1299,
+      "duration": "0:42",
+      "description": "Two little animals in winter hats make their way home through the snow. A Christmas tree and a warm room await them.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1C1SszpEXZ/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "yt-snowball-duty",
+      "title": "A Terminator Christmas",
+      "creator": "ESTASWOOD",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=H-k6aQOqN20",
+      "url": "https://amusehall.com/videos/yt-snowball-duty/",
+      "cover": "https://amusehall.com/film-previews/yt-snowball-duty/2abbc57bf3c42542.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-25",
+      "likes": 28702,
+      "duration": "2:12",
+      "description": "A quiet Christmas with Sarah and John Connor turns into a snowball fight. Even the family’s protector gets a holiday sweater.",
+      "tools": [
+        "Dreamina"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=H-k6aQOqN20",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "bili-teacher-witness",
+      "title": "A witness at the wedding",
+      "creator": "吾不易",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1qrUJzdE5U/",
+      "url": "https://amusehall.com/videos/bili-teacher-witness/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-25",
+      "likes": 9604,
+      "duration": "5:42",
+      "description": "Two pupils steal a glance in class. Years later, the teacher who used to keep an eye on them comes to witness their wedding.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1qrUJzdE5U/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "bili-donkey-cart",
+      "title": "A donkey cart on the zombie highway",
+      "creator": "无定义姿态",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1mwUnzGEen/",
+      "url": "https://amusehall.com/videos/bili-donkey-cart/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-25",
+      "likes": 4991,
+      "duration": "18:44",
+      "description": "An old man takes a donkey cart onto a highway full of zombies. Surviving the trip means finding ways to upgrade his ride.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1mwUnzGEen/",
+      "steps": [],
       "prompts": []
     },
     {
