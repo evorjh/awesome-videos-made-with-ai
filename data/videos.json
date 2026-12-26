@@ -1,6 +1,108 @@
 {
   "videos": [
     {
+      "slug": "x-dresser-turn",
+      "title": "The turn by the dresser",
+      "creator": "Kevin (@heyitskevinai)",
+      "platform": "X",
+      "post": "https://x.com/heyitskevinai/status/2136467505615159736",
+      "url": "https://amusehall.com/videos/x-dresser-turn/",
+      "cover": "https://amusehall.com/film-previews/x-dresser-turn/f3f2e01142468b9e.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26",
+      "likes": 546,
+      "duration": "0:12",
+      "description": "A woman in sunglasses backs away from a phone, turns by a dresser and walks back to the beat. Kevin’s prompt times the steps, the turn and even the moment her hair settles.",
+      "tools": [
+        "Muse Image 2",
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/heyitskevinai/status/2136467505615159736",
+      "steps": [
+        {
+          "label": "Separate the person from the room",
+          "text": "Kevin credits Muse Image 2 and Muse Video 2. The prompt assigns the reference photo to the performer’s appearance and spells out the room and opening pose separately.",
+          "source": "https://x.com/heyitskevinai/status/2136467505615159736"
+        },
+        {
+          "label": "Give the turn a deadline",
+          "text": "The prompt asks for a planted foot at the dresser, a turn back toward the lens by 4.65 seconds and a brief hold. The camera stays fixed while the performer changes how much of the frame she fills.",
+          "source": "https://x.com/heyitskevinai/status/2136467505615159736"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "A turn in front of the dresser · 12 seconds",
+          "kind": "full",
+          "text": "Create one continuous 12-second vertical 9:16 UGC fashion video, 24 fps, 720 x 1280. She steps away from a fixed phone, turns by the dresser and walks back to the beat. Left and right refer to the screen.\n\nONE CHARACTER REFERENCE\n\nUse @ Image1 as the only visual input. Cast the same adult woman throughout. Keep her facial proportions, nose, lips, jawline, skin tone, natural build, hairline, hair color, length and texture. Use the photo for identity only. Follow the opening pose and room below. Keep her face consistent after each turn.\n\nSTYLE\n\nFitted black short-sleeve crewneck tee ending just above the navel, opaque black side-tie swim bottoms, slim black oval sunglasses, silver bangles and bare feet. Keep every item consistent.\n\nWear her hair loose, with most of it falling forward on screen right at the start if long enough. Keep its real length and weight. For short hair, use a quick head turn with a small hair flick.\n\nPHONE AND ROOM\n\nPhone already propped up at chest height, locked 1x lens. Direct view, hands free. Only her movement changes the framing.\n\nWhite built-in wardrobes with long handles on the left, daylight through sheer ivory curtains at the back, a low oak dresser just right of center with perfume bottles and dried stems, a darker open doorway on the far right.\n\nClear warm wood floor in front of the dresser. Keep all furniture and floor lines fixed. No bed in frame.\n\nCONTINUOUS ACTION\n\n[0.00-0.75s] THE RECORDING STARTS\n\nStart close, centered, with both forearms reaching toward the lower corners as if she just tapped record. Look into the lens through the shades, lips softly pursed. Lower both arms naturally.\n\n[0.75-1.75s] STEP BACK\n\nTake short steps backward, still facing the lens. Relax the shoulders. Let the framing open naturally from upper body to upper thighs.\n\n[1.75-2.85s] FIRST TURN\n\nTurn toward screen left. Let the hips and shoulders turn first while the face lingers toward the camera for a brief glance.\n\nFinish with her back to us. Hair follows a fraction later.\n\n[2.85-4.25s] WALK AWAY\n\nWalk away on a slight diagonal from left of center toward screen right.\n\nTake relaxed crossing steps, arms swinging. Both bare feet come into view. Stop on the open floor just in front of the dresser.\n\n[4.25-5.55s] THE HAIR-FLIP PIVOT\n\nPlant one foot. Pivot briskly through a screen-left profile to face the lens by 4.65s.\n\nHair fans out, sweeps toward screen left and settles.\n\nHold a relaxed full-body pose slightly right of center, one foot ahead of the other.\n\n[5.55-7.85s] WALK TOWARD THE CAMERA\n\nWalk back toward the phone, drifting to center.\n\nEach step lands heel to toe with a small weight shift. Dip the chin around 7.1s, glance at the floor for one step, then lift the gaze.\n\n[7.85-8.85s] RECONNECT WITH THE LENS\n\nMeet the lens again and keep approaching.\n\nFeet leave the bottom of the frame naturally. Keep a calm, playful expression.\n\n[8.85-10.65s] RHYTHMIC BODY MOVEMENT\n\nAs she comes close, make small alternating bent-elbow pulses with relaxed hands.\n\nScreen-right hand rises first around 9.0s, screen-left at 9.35s, then alternate again at 9.7s, 10.0s and 10.35s.\n\nAdd a subtle shoulder bounce and drift slightly toward screen left. Let the hands drop.\n\n[10.65-12.00s] FINAL TURN AND OVER-THE-SHOULDER LOOK\n\nTurn the other way, toward screen right.\n\nPass through profile around 11.0s, briefly show her back at 11.3s, then look back over the near shoulder by 11.65s.\n\nHair sweeps across her back toward screen right.\n\nEnd with her body still angled away, face clearly visible, shades in place, hair settling. Hold the look to the last frame.\n\nSOUND AND TEXTURE\n\nOriginal music around 92 BPM, a rolling hip-hop and R&B groove with warm bass, crisp claps and a short repeating vocal hook.\n\nThe vocal comes from the music only. No dialogue or deliberate lip-sync.\n\nKeep real skin texture, soft daylight, slight phone compression, visible room detail and brief natural motion blur on the two hair swings.\n\nNEGATIVE PROMPT\n\nNo cuts, zooms, tracking, room drift, speed ramps, slow motion, beauty filters, artificial background blur, changing outfits, sliding feet, extra people, visible phone, mirror duplicate, text, logos or watermarks.",
+          "source": "https://x.com/heyitskevinai/status/2136467505615159736",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-earbud-mic",
+      "title": "The earbud microphone",
+      "creator": "Simone Canc (@simonecanciello)",
+      "platform": "X",
+      "post": "https://x.com/simonecanciello/status/2136525564202684815",
+      "url": "https://amusehall.com/videos/x-earbud-mic/",
+      "cover": "https://amusehall.com/film-previews/x-earbud-mic/2960728dcbd8b586.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26",
+      "likes": 347,
+      "duration": "0:12",
+      "description": "A woman holds an earbud microphone up to her mouth as she speaks. Simone Canc shares three instructions for building a character and planning the performance. The final video prompt is not included.",
+      "tools": [
+        "Muse Image 2",
+        "GPT Image 2.6",
+        "GPT 6.3 Astra",
+        "Claude Opus 5.6",
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/simonecanciello/status/2136525564202684815",
+      "steps": [
+        {
+          "label": "Build the character sheet",
+          "text": "Simone starts with a written description of a reference photo and makes a character in Muse Image 2. The second instruction asks GPT Image 2.6 for front, side and back views at two distances.",
+          "source": "https://x.com/simonecanciello/status/2136525564202684815"
+        },
+        {
+          "label": "Map the performance",
+          "text": "Simone suggests giving the third instruction and a reference video to GPT 6.3 Astra or Opus 5.6. It asks for a timeline of gestures, camera movement and dialogue, with a new voice.",
+          "source": "https://x.com/simonecanciello/status/2136525564202684815"
+        },
+        {
+          "label": "Make the shot",
+          "text": "Simone sends the character sheet and the resulting shot prompt to Muse Video 2.",
+          "source": "https://x.com/simonecanciello/status/2136525564202684815"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Describe the reference photo",
+          "kind": "full",
+          "text": "Send me a prompt to recreate this photo 1:1, describe every single detail of the environment and the person as precisely as possible. The final prompt must be under 20,000 characters.",
+          "source": "https://x.com/simonecanciello/status/2136525564202684815",
+          "excerpt": false
+        },
+        {
+          "label": "Make a six-view character sheet",
+          "kind": "full",
+          "text": "Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + super close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details from the reference. Clean gray background, consistent and natural lighting.",
+          "source": "https://x.com/simonecanciello/status/2136525564202684815",
+          "excerpt": false
+        },
+        {
+          "label": "Turn a reference video into a shot prompt",
+          "kind": "full",
+          "text": "Analyze this reference video frame by frame and generate a detailed, ready-to-use prompt to recreate it as closely as possible (1:1) using a provided character sheet.\n\nCustom script: {script}\n\nInclude:\n- Output & references: format, duration, character identity and consistency.\n- Scene & background: environment, objects, colors, textures, depth and positioning.\n- Acting & expression map: gestures, posture, facial expressions, eye movements and micro-expressions.\n- Timeline: timestamped breakdown of movements, dialogue, expressions and camera changes, adapted to the custom script.\n- Camera rules: framing, angles, handheld motion, shake, focus and perspective.\n- Lighting & realism: shadows, exposure, skin texture and authentic smartphone quality.\n- Dialogue & voice: use the custom script EXACTLY, word for word, with natural pacing, accurate lip sync and a new voice (never clone the original).\n- Audio mix: ambience, background noise and microphone characteristics.\n- Negatives: no AI artifacts, identity drift, unnatural movements or unwanted text.\n\nPreserve the original video's timing, composition, acting and imperfections while adapting speech and lip movements to the custom script. Be extremely specific, avoid assumptions, and output ONLY the final copy-paste-ready generation prompt.",
+          "source": "https://x.com/simonecanciello/status/2136525564202684815",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "x-silver-spin",
       "title": "The purple flash",
       "creator": "AI Dance Paradise (@LoveUolanda)",
@@ -2999,6 +3101,260 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "x-harbour-giants",
+      "title": "Giants at the harbour",
+      "creator": "努力赚钱的菜狗 (@jiroucaigou)",
+      "platform": "X",
+      "post": "https://x.com/jiroucaigou/status/2136391244385337603",
+      "url": "https://amusehall.com/videos/x-harbour-giants/",
+      "cover": "https://amusehall.com/film-previews/x-harbour-giants/b1cc308dbaaf0617.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26",
+      "likes": 2154,
+      "duration": "3:41",
+      "description": "A monster towers over the port. A giant machine charges through the cranes and containers to meet it. The creator made this Pacific Rim fan film in two days.",
+      "tools": [
+        "GPT 6.3",
+        "Kling 4.5",
+        "Claude Opus 5.6"
+      ],
+      "aiSource": "https://x.com/jiroucaigou/status/2136391244385337603",
+      "steps": [
+        {
+          "label": "Plan the fight",
+          "text": "The creator used AI to outline the script and timing, made reference pictures in GPT 6.3 and asked GPT for a storyboard specifying what each shot would show and which video to reference.",
+          "source": "https://x.com/jiroucaigou/status/2136391244385337603"
+        },
+        {
+          "label": "Check the draft before increasing quality",
+          "text": "The creator supplied the shot prompts and reference pictures to Kling, using first and last frames to anchor the action. Only after reviewing the drafts did the creator raise the resolution and frame rate.",
+          "source": "https://x.com/jiroucaigou/status/2136391244385337603"
+        },
+        {
+          "label": "Finish the sequence",
+          "text": "The creator credits Opus 5.6 for editing and adding music.",
+          "source": "https://x.com/jiroucaigou/status/2136391244385337603"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-red-sea-descent",
+      "title": "Over a red sea",
+      "creator": "Adil Alimzhanov (@adilinthewild)",
+      "platform": "X",
+      "post": "https://x.com/adilinthewild/status/2136590317595869476",
+      "url": "https://amusehall.com/videos/x-red-sea-descent/",
+      "cover": "https://amusehall.com/film-previews/x-red-sea-descent/04ea8bcdefa0a9eb.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26",
+      "likes": 1428,
+      "duration": "0:49",
+      "description": "A dark point hangs over a red sea. A pale creature rises through the spray, and a squad waits inside a cavernous aircraft. Adil Alimzhanov explains which tool handled each stage.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Higgsfield",
+        "Soul Cinema",
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://x.com/adilinthewild/status/2136590317595869476",
+      "steps": [
+        {
+          "label": "Plan the shots",
+          "text": "Adil connected the tools through Higgsfield MCP and used Claude Opus 5.6 for shot planning and prompt writing.",
+          "source": "https://x.com/adilinthewild/status/2136590317595869476"
+        },
+        {
+          "label": "Make the assets and footage",
+          "text": "Adil credits Higgsfield Soul Cinema for the assets and Kling 4.5 Preview on Higgsfield for the moving shots.",
+          "source": "https://x.com/adilinthewild/status/2136590317595869476"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-factory-skylight",
+      "title": "Through the skylight",
+      "creator": "Issa Sissoko",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=olCeQWep3fU",
+      "url": "https://amusehall.com/videos/yt-factory-skylight/",
+      "cover": "https://amusehall.com/film-previews/yt-factory-skylight/98fa7eee065044d4.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-26",
+      "likes": 1361,
+      "duration": "0:43",
+      "description": "Lightning reveals a figure on a factory roof. The camera follows Spawn through the skylight and down to the guards below in one continuous shot.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=olCeQWep3fU",
+      "steps": [
+        {
+          "label": "Keep the camera with the fall",
+          "text": "Issa Sissoko made the entire concept shot in Kling 4.5 Preview and describes it as a single take from the roof down to the factory floor.",
+          "source": "https://www.youtube.com/watch?v=olCeQWep3fU"
+        },
+        {
+          "label": "Let the guards set the viewpoint",
+          "text": "Issa wanted the scene to feel like horror. He kept the framing handheld and most of the picture dark, letting the guards glimpse a silhouette in flashes of lightning.",
+          "source": "https://www.youtube.com/watch?v=olCeQWep3fU"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-jacked",
+      "title": "JACKED",
+      "creator": "Joma Tech",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+      "url": "https://amusehall.com/videos/yt-jacked/",
+      "cover": "https://amusehall.com/film-previews/yt-jacked/a4f5f3e3d90bc6be.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-26",
+      "likes": 30235,
+      "duration": "15:33",
+      "description": "Alex hands his life over to an AI in the hope of getting stronger. Director Joma Tech opens his making-of video with a challenge. Can you spot how he made the shot of Alex on the gym floor?",
+      "tools": [
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+      "steps": [
+        {
+          "label": "Film a body double",
+          "text": "In the first example, Joma explains that a body double performed the shot on the gym floor. He shows the original take alongside the altered version.",
+          "source": "https://www.youtube.com/watch?v=_3Bp-RSSc7c&t=9s"
+        },
+        {
+          "label": "Match the face",
+          "text": "Joma shows the face references he supplied for the AI replacement. The finished shot keeps the body double’s performance.",
+          "source": "https://www.youtube.com/watch?v=_3Bp-RSSc7c&t=16s"
+        },
+        {
+          "label": "Edit the film",
+          "text": "Joma credits Higgsfield for production support and AI credits. He directed and edited the film himself.",
+          "source": "https://www.youtube.com/watch?v=_DrNFrrr_vk"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-tavari",
+      "title": "Tavari, part one",
+      "creator": "Figment Films",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=JDiYcwXa1Zc",
+      "url": "https://amusehall.com/videos/yt-tavari/",
+      "cover": "https://amusehall.com/film-previews/yt-tavari/b9b28a053fd4f556.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-26",
+      "likes": 1408,
+      "duration": "5:27",
+      "description": "A ship descends toward a scrap world where a scavenger wants to leave the old wars behind. Figment Films changed video tools partway through this Star Wars fan film.",
+      "tools": [
+        "Magi-2",
+        "HappyWan",
+        "Higgsfield",
+        "Seedream 5.5",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=JDiYcwXa1Zc",
+      "steps": [
+        {
+          "label": "Start with the dialogue",
+          "text": "Figment Films used Magi-2 for most of the opening conversations.",
+          "source": "https://www.youtube.com/watch?v=JDiYcwXa1Zc"
+        },
+        {
+          "label": "Change tools at the fight",
+          "text": "HappyWan became available during production. The filmmaker used it from the fight onward and points out the resulting change in style.",
+          "source": "https://www.youtube.com/watch?v=JDiYcwXa1Zc"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-seven-nine",
+      "title": "Seven vs Nine",
+      "creator": "太士七",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV19PSczAEg8/",
+      "url": "https://amusehall.com/videos/bili-seven-nine/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-26",
+      "likes": 1688,
+      "duration": "2:08",
+      "description": "A glowing purple blade cuts across a rocky arena as two fighters face off. The creator reports spending thirteen hours on the sequence.",
+      "tools": [
+        "Kling 4.5",
+        "GPT 6.3 Astra"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV19PSczAEg8/",
+      "steps": [
+        {
+          "label": "Make the duel",
+          "text": "太士七 credits Kling 4.5 and GPT 6.3 for generation and names Astra in the title. The post does not separate the two tools’ roles.",
+          "source": "https://www.bilibili.com/video/BV19PSczAEg8/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-pluto-saturn",
+      "title": "Sailor Pluto vs Sailor Saturn",
+      "creator": "Choybokk",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=LLsLh8vKcTA",
+      "url": "https://amusehall.com/videos/yt-pluto-saturn/",
+      "cover": "https://amusehall.com/film-previews/yt-pluto-saturn/1392dddf49029ef2.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-26",
+      "likes": 1795,
+      "duration": "1:17",
+      "description": "A red jewel and a dark crystal take turns filling the screen before the two fighters cross weapons.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "ChatGPT"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=LLsLh8vKcTA",
+      "steps": [
+        {
+          "label": "Create the battle",
+          "text": "Choybokk credits Kling 4.5 Preview in the title and tags ChatGPT in the description without specifying its role.",
+          "source": "https://www.youtube.com/watch?v=LLsLh8vKcTA"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-yui-toji",
+      "title": "Yui and Toji on the court",
+      "creator": "VIXION",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=YR8KpZkrQ2A",
+      "url": "https://amusehall.com/videos/yt-yui-toji/",
+      "cover": "https://amusehall.com/film-previews/yt-yui-toji/958da0e029ef1019.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-26",
+      "likes": 2195,
+      "duration": "0:48",
+      "description": "A guitar case lies on a painted court. Yui and Toji close the distance, trading blows faster than the dust can settle.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=YR8KpZkrQ2A",
+      "steps": [
+        {
+          "label": "Animate the crossover",
+          "text": "VIXION credits Kling 4.5 for this imagined fight between Hirasawa Yui and Toji Fushiguro.",
+          "source": "https://www.youtube.com/watch?v=YR8KpZkrQ2A"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-santa-cam",
@@ -8171,6 +8527,93 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-one-coat",
+      "title": "One coat, two shoppers",
+      "creator": "Sylvana",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=W9XCNUZydpQ",
+      "url": "https://amusehall.com/videos/yt-one-coat/",
+      "cover": "https://amusehall.com/film-previews/yt-one-coat/9ddb65ddbe09bd50.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-26",
+      "likes": 1138,
+      "duration": "0:28",
+      "description": "Two shoppers reach for the same coat. When Christmas gifts are opened, they discover where they have seen each other before.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=W9XCNUZydpQ",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "bili-island-mission",
+      "title": "The island assignment",
+      "creator": "大坏蛋大好蛋",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1DZSxzAEtB/",
+      "url": "https://amusehall.com/videos/bili-island-mission/",
+      "posted": "2026-12-24",
+      "checked": "2026-12-26",
+      "likes": 625,
+      "duration": "9:47",
+      "description": "A black-and-white meeting opens the fourth season of 我是地狱. Two men sent to track down a fugitive get caught in a fight within a gang.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1DZSxzAEtB/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "bili-small-bag",
+      "title": "A bag on the shelf",
+      "creator": "小驰和小叙",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1jaUszMEXT/",
+      "url": "https://amusehall.com/videos/bili-small-bag/",
+      "posted": "2026-12-21",
+      "checked": "2026-12-26",
+      "likes": 712,
+      "duration": "7:06",
+      "description": "A man crouches to inspect a small bag on a low shelf. Someone is standing just behind him. This is episode 25 of 小驰和小叙.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1jaUszMEXT/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "yt-name-at-christmas",
+      "title": "The Name She Never Forgot",
+      "creator": "Nicollusion",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=04E44ZObcNs",
+      "url": "https://amusehall.com/videos/yt-name-at-christmas/",
+      "cover": "https://amusehall.com/film-previews/yt-name-at-christmas/440f9bd62821ebfa.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-26",
+      "likes": 3696,
+      "duration": "0:32",
+      "description": "Seven years after their last meeting, two people recognize each other beside a Christmas tree. One name brings back the whole story.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=04E44ZObcNs",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "bili-lingshan",
+      "title": "The challenge at Lingshan",
+      "creator": "阿墩的AI小剧场",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1djUxzTERy/",
+      "url": "https://amusehall.com/videos/bili-lingshan/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-26",
+      "likes": 9310,
+      "duration": "7:38",
+      "description": "A challenge rings out in a hall of gold. As the struggle over Lingshan spreads outside, reinforcements arrive with drawn swords. This is episode 14 of the second season.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1djUxzTERy/",
+      "steps": [],
       "prompts": []
     },
     {

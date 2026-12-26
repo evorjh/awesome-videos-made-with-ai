@@ -2,13 +2,20 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**260 videos** · **226 with making-of notes** · **64 with creator prompts or excerpts**
+**275 videos** · **236 with making-of notes** · **66 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-dresser-turn/"><img src="https://amusehall.com/film-previews/x-dresser-turn/f3f2e01142468b9e.webp" alt="The turn by the dresser by Kevin (&#64;heyitskevinai)" width="100%"></a><br><b><a href="videos/x-dresser-turn.md">The turn by the dresser</a></b><br><sub>Kevin (&#64;heyitskevinai)<br>Muse Image 2 · Muse Video 2</sub><br><sub><a href="https://x.com/heyitskevinai/status/2136467505615159736">▶ X</a> · <a href="videos/x-dresser-turn.md#prompts">Full prompt</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-earbud-mic/"><img src="https://amusehall.com/film-previews/x-earbud-mic/2960728dcbd8b586.webp" alt="The earbud microphone by Simone Canc (&#64;simonecanciello)" width="100%"></a><br><b><a href="videos/x-earbud-mic.md">The earbud microphone</a></b><br><sub>Simone Canc (&#64;simonecanciello)<br>Muse Image 2 · GPT Image 2.6 · GPT 6.3 Astra · Claude Opus 5.6 · Muse Video 2</sub><br><sub><a href="https://x.com/simonecanciello/status/2136525564202684815">▶ X</a> · <a href="videos/x-earbud-mic.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -58,14 +65,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (17)
+- [Full prompts](#full-prompts) (19)
 - [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (162)
-  - [YouTube](#youtube) (67)
-  - [Bilibili](#bilibili) (36)
+- [How it was made](#how-it-was-made) (170)
+  - [YouTube](#youtube) (72)
+  - [Bilibili](#bilibili) (37)
   - [Reddit](#reddit) (29)
-  - [X](#x) (30)
-- [AI credits](#ai-credits) (34)
+  - [X](#x) (32)
+- [AI credits](#ai-credits) (39)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
 
@@ -163,6 +170,21 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-factory-skylight/"><img src="https://amusehall.com/film-previews/yt-factory-skylight/98fa7eee065044d4.webp" alt="Through the skylight by Issa Sissoko" width="100%"></a><br><b><a href="videos/yt-factory-skylight.md">Through the skylight</a></b><br><sub>Issa Sissoko<br>Kling 4.5 Preview</sub><br>Keep the camera with the fall<br><sub><a href="https://www.youtube.com/watch?v=olCeQWep3fU">▶ YouTube</a> · <a href="videos/yt-factory-skylight.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-jacked/"><img src="https://amusehall.com/film-previews/yt-jacked/a4f5f3e3d90bc6be.webp" alt="JACKED by Joma Tech" width="100%"></a><br><b><a href="videos/yt-jacked.md">JACKED</a></b><br><sub>Joma Tech<br>Higgsfield</sub><br>Film a body double<br><sub><a href="https://www.youtube.com/watch?v=_DrNFrrr_vk">▶ YouTube</a> · <a href="videos/yt-jacked.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-tavari/"><img src="https://amusehall.com/film-previews/yt-tavari/b9b28a053fd4f556.webp" alt="Tavari, part one by Figment Films" width="100%"></a><br><b><a href="videos/yt-tavari.md">Tavari, part one</a></b><br><sub>Figment Films<br>Magi-2 · HappyWan · Higgsfield · Seedream 5.5 · ElevenLabs · Suno</sub><br>Start with the dialogue<br><sub><a href="https://www.youtube.com/watch?v=JDiYcwXa1Zc">▶ YouTube</a> · <a href="videos/yt-tavari.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-pluto-saturn/"><img src="https://amusehall.com/film-previews/yt-pluto-saturn/1392dddf49029ef2.webp" alt="Sailor Pluto vs Sailor Saturn by Choybokk" width="100%"></a><br><b><a href="videos/yt-pluto-saturn.md">Sailor Pluto vs Sailor Saturn</a></b><br><sub>Choybokk<br>Kling 4.5 Preview · ChatGPT</sub><br>Create the battle<br><sub><a href="https://www.youtube.com/watch?v=LLsLh8vKcTA">▶ YouTube</a> · <a href="videos/yt-pluto-saturn.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-yui-toji/"><img src="https://amusehall.com/film-previews/yt-yui-toji/958da0e029ef1019.webp" alt="Yui and Toji on the court by VIXION" width="100%"></a><br><b><a href="videos/yt-yui-toji.md">Yui and Toji on the court</a></b><br><sub>VIXION<br>Kling 4.5</sub><br>Animate the crossover<br><sub><a href="https://www.youtube.com/watch?v=YR8KpZkrQ2A">▶ YouTube</a> · <a href="videos/yt-yui-toji.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -279,6 +301,8 @@ These creators shared details of their process. Each entry links the steps to th
 [Back to contents](#contents)
 
 ### Bilibili
+
+- **[Seven vs Nine](videos/bili-seven-nine.md)** · 太士七 · Kling 4.5 · GPT 6.3 Astra · [▶ Bilibili](https://www.bilibili.com/video/BV19PSczAEg8/) · [How it was made](videos/bili-seven-nine.md#how-it-was-made)
 
 - **[Study hard](videos/bili-study-hard.md)** · AI邪修Q · 奇想AI · [▶ Bilibili](https://www.bilibili.com/video/BV1aKUbzrEfQ/) · [How it was made](videos/bili-study-hard.md#how-it-was-made)
 
@@ -401,6 +425,13 @@ These creators shared details of their process. Each entry links the steps to th
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-harbour-giants/"><img src="https://amusehall.com/film-previews/x-harbour-giants/b1cc308dbaaf0617.webp" alt="Giants at the harbour by 努力赚钱的菜狗 (&#64;jiroucaigou)" width="100%"></a><br><b><a href="videos/x-harbour-giants.md">Giants at the harbour</a></b><br><sub>努力赚钱的菜狗 (&#64;jiroucaigou)<br>GPT 6.3 · Kling 4.5 · Claude Opus 5.6</sub><br>Plan the fight<br><sub><a href="https://x.com/jiroucaigou/status/2136391244385337603">▶ X</a> · <a href="videos/x-harbour-giants.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-red-sea-descent/"><img src="https://amusehall.com/film-previews/x-red-sea-descent/04ea8bcdefa0a9eb.webp" alt="Over a red sea by Adil Alimzhanov (&#64;adilinthewild)" width="100%"></a><br><b><a href="videos/x-red-sea-descent.md">Over a red sea</a></b><br><sub>Adil Alimzhanov (&#64;adilinthewild)<br>Claude Opus 5.6 · Higgsfield · Soul Cinema · Kling 4.5 Preview</sub><br>Plan the shots<br><sub><a href="https://x.com/adilinthewild/status/2136590317595869476">▶ X</a> · <a href="videos/x-red-sea-descent.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-santa-cam/"><img src="https://amusehall.com/film-previews/x-santa-cam/0e099f7e3594bb99.webp" alt="Santa on the living room camera by Chase (&#64;chaseshake)" width="100%"></a><br><b><a href="videos/x-santa-cam.md">Santa on the living room camera</a></b><br><sub>Chase (&#64;chaseshake)<br>Astra 6.3 · Runway</sub><br>Keep the security camera view<br><sub><a href="https://x.com/chaseshake/status/2136297378508374315">▶ X</a> · <a href="videos/x-santa-cam.md#how-it-was-made">How it was made</a></sub></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ridge-jump/"><img src="https://amusehall.com/film-previews/x-ridge-jump/75e4f1b565becd30.webp" alt="Over the ridge by Eian (&#64;EianLu)" width="100%"></a><br><b><a href="videos/x-ridge-jump.md">Over the ridge</a></b><br><sub>Eian (&#64;EianLu)<br>Kling 4.5</sub><br>Start with a single image<br><sub><a href="https://x.com/EianLu/status/2136077582173102343">▶ X</a> · <a href="videos/x-ridge-jump.md#how-it-was-made">How it was made</a></sub></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ornament-match/"><img src="https://amusehall.com/film-previews/x-ornament-match/90dbd18375174ab4.webp" alt="Two takes on a Christmas ornament by Ben Mildenhall (&#64;BenMildenhall)" width="100%"></a><br><b><a href="videos/x-ornament-match.md">Two takes on a Christmas ornament</a></b><br><sub>Ben Mildenhall (&#64;BenMildenhall)<br>Muse Video 2 · Codex</sub><br>Choose a difficult reference<br><sub><a href="https://x.com/BenMildenhall/status/2136197002346263020">▶ X</a> · <a href="videos/x-ornament-match.md#how-it-was-made">How it was made</a></sub></td>
@@ -469,6 +500,17 @@ These creators shared details of their process. Each entry links the steps to th
 ## AI credits
 
 These creators confirmed they used AI. Each entry links to the original credit. If you know of a breakdown, please [send the source](https://github.com/evorjh/awesome-videos-made-with-ai/issues/new?template=change-or-removal.yml).
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-one-coat/"><img src="https://amusehall.com/film-previews/yt-one-coat/9ddb65ddbe09bd50.webp" alt="One coat, two shoppers by Sylvana" width="100%"></a><br><b><a href="videos/yt-one-coat.md">One coat, two shoppers</a></b><br><sub>Sylvana</sub><br><sub><a href="https://www.youtube.com/watch?v=W9XCNUZydpQ">▶ YouTube</a> · <a href="videos/yt-one-coat.md#ai-credit">AI credit</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-name-at-christmas/"><img src="https://amusehall.com/film-previews/yt-name-at-christmas/440f9bd62821ebfa.webp" alt="The Name She Never Forgot by Nicollusion" width="100%"></a><br><b><a href="videos/yt-name-at-christmas.md">The Name She Never Forgot</a></b><br><sub>Nicollusion</sub><br><sub><a href="https://www.youtube.com/watch?v=04E44ZObcNs">▶ YouTube</a> · <a href="videos/yt-name-at-christmas.md#ai-credit">AI credit</a></sub></td>
+</tr>
+</table>
+
+- **[The island assignment](videos/bili-island-mission.md)** · 大坏蛋大好蛋 · [▶ Bilibili](https://www.bilibili.com/video/BV1DZSxzAEtB/) · [AI credit](videos/bili-island-mission.md#ai-credit)
+- **[A bag on the shelf](videos/bili-small-bag.md)** · 小驰和小叙 · [▶ Bilibili](https://www.bilibili.com/video/BV1jaUszMEXT/) · [AI credit](videos/bili-small-bag.md#ai-credit)
+- **[The challenge at Lingshan](videos/bili-lingshan.md)** · 阿墩的AI小剧场 · [▶ Bilibili](https://www.bilibili.com/video/BV1djUxzTERy/) · [AI credit](videos/bili-lingshan.md#ai-credit)
 
 <table>
 <tr>
