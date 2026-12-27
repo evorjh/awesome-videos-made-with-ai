@@ -2,13 +2,20 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**275 videos** · **236 with making-of notes** · **66 with creator prompts or excerpts**
+**294 videos** · **254 with making-of notes** · **68 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-mage-duel/"><img src="https://amusehall.com/film-previews/yt-mage-duel/832af329357ffc23.webp" alt="Gold against water by Higgsfield Animation" width="100%"></a><br><b><a href="videos/yt-mage-duel.md">Gold against water</a></b><br><sub>Higgsfield Animation<br>Claude · Soul 2.0 · Kling 4.5 · Higgsfield</sub><br><sub><a href="https://www.youtube.com/watch?v=vcQRGKdq1wE">▶ YouTube</a> · <a href="videos/yt-mage-duel.md#prompts">Multiple prompts</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-falling-dominoes/"><img src="https://amusehall.com/film-previews/yt-falling-dominoes/52b898b70f9582f5.webp" alt="One step ahead of the dominoes by CyberJungle" width="100%"></a><br><b><a href="videos/yt-falling-dominoes.md">One step ahead of the dominoes</a></b><br><sub>CyberJungle<br>Claude Opus 5.6 · Blender · Seedance 2.6 · Seedream 5.5</sub><br><sub><a href="https://www.youtube.com/watch?v=I1s7ronhLZQ">▶ YouTube</a> · <a href="videos/yt-falling-dominoes.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -65,14 +72,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (19)
+- [Full prompts](#full-prompts) (21)
 - [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (170)
-  - [YouTube](#youtube) (72)
+- [How it was made](#how-it-was-made) (186)
+  - [YouTube](#youtube) (80)
   - [Bilibili](#bilibili) (37)
   - [Reddit](#reddit) (29)
-  - [X](#x) (32)
-- [AI credits](#ai-credits) (39)
+  - [X](#x) (40)
+- [AI credits](#ai-credits) (40)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
 
@@ -170,6 +177,29 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-one-dragon-ball/"><img src="https://amusehall.com/film-previews/yt-one-dragon-ball/b732b1aeaaf4e804.webp" alt="One Dragon Ball by The Blue Horizon" width="100%"></a><br><b><a href="videos/yt-one-dragon-ball.md">One Dragon Ball</a></b><br><sub>The Blue Horizon<br>Kling 4.5 · Higgsfield</sub><br>Stage a crossover<br><sub><a href="https://www.youtube.com/watch?v=Zr23as1I7AA">▶ YouTube</a> · <a href="videos/yt-one-dragon-ball.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-last-lightkeeper/"><img src="https://amusehall.com/film-previews/yt-last-lightkeeper/313eca976a0a8031.webp" alt="The Last Lightkeeper by Rikxu Ai" width="100%"></a><br><b><a href="videos/yt-last-lightkeeper.md">The Last Lightkeeper</a></b><br><sub>Rikxu Ai<br>Seedance 2.6 · Seedance 2.6 Flash · CapCut Web</sub><br>Build the storm<br><sub><a href="https://www.youtube.com/watch?v=KMbL4QZvJ5g">▶ YouTube</a> · <a href="videos/yt-last-lightkeeper.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-duel-above-clouds/"><img src="https://amusehall.com/film-previews/yt-duel-above-clouds/b2bf7bdb4706965f.webp" alt="A duel above the clouds by Jack Roberts" width="100%"></a><br><b><a href="videos/yt-duel-above-clouds.md">A duel above the clouds</a></b><br><sub>Jack Roberts<br>Claude Code · Kling 4.5</sub><br>Draft the fight<br><sub><a href="https://www.youtube.com/watch?v=GsHo_hkB6qI">▶ YouTube</a> · <a href="videos/yt-duel-above-clouds.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-christmas-tray/"><img src="https://amusehall.com/film-previews/yt-christmas-tray/348a78e3bf19920c.webp" alt="The woman with the tray by Drama Hearts" width="100%"></a><br><b><a href="videos/yt-christmas-tray.md">The woman with the tray</a></b><br><sub>Drama Hearts</sub><br>Tell a fictional story<br><sub><a href="https://www.youtube.com/watch?v=fu70UXULR4U">▶ YouTube</a> · <a href="videos/yt-christmas-tray.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-yellow-lunchbox/"><img src="https://amusehall.com/film-previews/yt-yellow-lunchbox/a19d6e95941f1aba.webp" alt="The yellow lunchbox by The AI Plug" width="100%"></a><br><b><a href="videos/yt-yellow-lunchbox.md">The yellow lunchbox</a></b><br><sub>The AI Plug<br>Dreamina Canvas · Seedance 2.6 · Codex</sub><br>Try three endings<br><sub><a href="https://www.youtube.com/watch?v=RP3luW0iMi8">▶ YouTube</a> · <a href="videos/yt-yellow-lunchbox.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-proxypunk/"><img src="https://amusehall.com/film-previews/yt-proxypunk/65c638abdbcca39e.webp" alt="PROXYPUNK by Flick" width="100%"></a><br><b><a href="videos/yt-proxypunk.md">PROXYPUNK</a></b><br><sub>Flick<br>Flick</sub><br>Plan the world<br><sub><a href="https://www.youtube.com/watch?v=K4h4V1EXCt0">▶ YouTube</a> · <a href="videos/yt-proxypunk.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-last-prayer/"><img src="https://amusehall.com/film-previews/yt-last-prayer/0bd6122a6232f05e.webp" alt="The Last Prayer by NORTHFIELD PICTURES" width="100%"></a><br><b><a href="videos/yt-last-prayer.md">The Last Prayer</a></b><br><sub>NORTHFIELD PICTURES<br>Claude · ChatGPT · Seedance · Higgsfield · ElevenLabs</sub><br>Production credits<br><sub><a href="https://www.youtube.com/watch?v=qWR-rj7v48c">▶ YouTube</a> · <a href="videos/yt-last-prayer.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-sound-hunters/"><img src="https://amusehall.com/film-previews/yt-sound-hunters/4935545e5e8e660b.webp" alt="They hunt by sound by NARRYXFILM" width="100%"></a><br><b><a href="videos/yt-sound-hunters.md">They hunt by sound</a></b><br><sub>NARRYXFILM</sub><br>Build the city<br><sub><a href="https://www.youtube.com/watch?v=moz22El6NhY">▶ YouTube</a> · <a href="videos/yt-sound-hunters.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -425,6 +455,29 @@ These creators shared details of their process. Each entry links the steps to th
 
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-sunrise-countdown/"><img src="https://amusehall.com/film-previews/x-sunrise-countdown/05f1ac21463103f9.webp" alt="Sunrise Countdown by Ezjie (&#64;Ezjie2)" width="100%"></a><br><b><a href="videos/x-sunrise-countdown.md">Sunrise Countdown</a></b><br><sub>Ezjie (&#64;Ezjie2)<br>Kling 4.5 · Antigravity · Claude · Suno</sub><br>Assemble the film<br><sub><a href="https://x.com/Ezjie2/status/2136947595197214846">▶ X</a> · <a href="videos/x-sunrise-countdown.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-lantern-in-the-dark/"><img src="https://amusehall.com/film-previews/x-lantern-in-the-dark/56bf3002bfdf387f.webp" alt="A lantern in the dark by Adil Alimzhanov (&#64;adilinthewild)" width="100%"></a><br><b><a href="videos/x-lantern-in-the-dark.md">A lantern in the dark</a></b><br><sub>Adil Alimzhanov (&#64;adilinthewild)<br>Claude Opus 5.6 · Higgsfield Anime Studio · Muse Image 2 · Epidemic Sound</sub><br>Build the scenes<br><sub><a href="https://x.com/adilinthewild/status/2136964441287884948">▶ X</a> · <a href="videos/x-lantern-in-the-dark.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-tea-impact/"><img src="https://amusehall.com/film-previews/x-tea-impact/8dd58aaa9efea467.webp" alt="Tea for two by 🤍Hafuma🩵 (&#64;hafuma)" width="100%"></a><br><b><a href="videos/x-tea-impact.md">Tea for two</a></b><br><sub>🤍Hafuma🩵 (&#64;hafuma)<br>Kling</sub><br>Direct the impact<br><sub><a href="https://x.com/hafuma/status/2137023824373948690">▶ X</a> · <a href="videos/x-tea-impact.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-moonlit-stairway/"><img src="https://amusehall.com/film-previews/x-moonlit-stairway/debe9ec6168df3f3.webp" alt="Eight on the stairs by Issa Sissoko (&#64;IssaCheckmate)" width="100%"></a><br><b><a href="videos/x-moonlit-stairway.md">Eight on the stairs</a></b><br><sub>Issa Sissoko (&#64;IssaCheckmate)<br>Kling 4.5 Preview</sub><br>Follow one fighter<br><sub><a href="https://x.com/IssaCheckmate/status/2136936964691800143">▶ X</a> · <a href="videos/x-moonlit-stairway.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-runner-footfall/"><img src="https://amusehall.com/film-previews/x-runner-footfall/740334d05214856f.webp" alt="The runner’s feet by Max (&#64;maxt3chno)" width="100%"></a><br><b><a href="videos/x-runner-footfall.md">The runner’s feet</a></b><br><sub>Max (&#64;maxt3chno)</sub><br>Plan the stride<br><sub><a href="https://x.com/maxt3chno/status/2137178032917930148">▶ X</a> · <a href="videos/x-runner-footfall.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-trees-and-sap/"><img src="https://amusehall.com/film-previews/x-trees-and-sap/81acd810ab105a0f.webp" alt="A rustle above the trees by Muscular female and GTS Studies and Observations G (&#64;muscular_gts)" width="100%"></a><br><b><a href="videos/x-trees-and-sap.md">A rustle above the trees</a></b><br><sub>Muscular female and GTS Studies and Observations G (&#64;muscular_gts)<br>Kling 4.5</sub><br>Watch the foliage<br><sub><a href="https://x.com/muscular_gts/status/2136986521819631721">▶ X</a> · <a href="videos/x-trees-and-sap.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-crest-transformation/"><img src="https://amusehall.com/film-previews/x-crest-transformation/575a77d7f6edfa45.webp" alt="The crest on his chest by IVAN | IA (&#64;ivnways)" width="100%"></a><br><b><a href="videos/x-crest-transformation.md">The crest on his chest</a></b><br><sub>IVAN | IA (&#64;ivnways)<br>Dreamina · Seed3D 3.0 · Seedance 2.6</sub><br>Make the emblem first<br><sub><a href="https://x.com/ivnways/status/2136904053695357218">▶ X</a> · <a href="videos/x-crest-transformation.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-trunks-panels/"><img src="https://amusehall.com/film-previews/x-trunks-panels/a958e5c8931a7fc7.webp" alt="The fight above the panels by 菠萝崽崽学Ai | Pineapple Cub Learns AI (&#64;blzz05)" width="100%"></a><br><b><a href="videos/x-trunks-panels.md">The fight above the panels</a></b><br><sub>菠萝崽崽学Ai | Pineapple Cub Learns AI (&#64;blzz05)<br>Kling 4.5</sub><br>Start from one image<br><sub><a href="https://x.com/blzz05/status/2136980774847172620">▶ X</a> · <a href="videos/x-trunks-panels.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top"><a href="https://amusehall.com/videos/x-harbour-giants/"><img src="https://amusehall.com/film-previews/x-harbour-giants/b1cc308dbaaf0617.webp" alt="Giants at the harbour by 努力赚钱的菜狗 (&#64;jiroucaigou)" width="100%"></a><br><b><a href="videos/x-harbour-giants.md">Giants at the harbour</a></b><br><sub>努力赚钱的菜狗 (&#64;jiroucaigou)<br>GPT 6.3 · Kling 4.5 · Claude Opus 5.6</sub><br>Plan the fight<br><sub><a href="https://x.com/jiroucaigou/status/2136391244385337603">▶ X</a> · <a href="videos/x-harbour-giants.md#how-it-was-made">How it was made</a></sub></td>
 <td width="50%" valign="top"><a href="https://amusehall.com/videos/x-red-sea-descent/"><img src="https://amusehall.com/film-previews/x-red-sea-descent/04ea8bcdefa0a9eb.webp" alt="Over a red sea by Adil Alimzhanov (&#64;adilinthewild)" width="100%"></a><br><b><a href="videos/x-red-sea-descent.md">Over a red sea</a></b><br><sub>Adil Alimzhanov (&#64;adilinthewild)<br>Claude Opus 5.6 · Higgsfield · Soul Cinema · Kling 4.5 Preview</sub><br>Plan the shots<br><sub><a href="https://x.com/adilinthewild/status/2136590317595869476">▶ X</a> · <a href="videos/x-red-sea-descent.md#how-it-was-made">How it was made</a></sub></td>
 </tr>
@@ -500,6 +553,8 @@ These creators shared details of their process. Each entry links the steps to th
 ## AI credits
 
 These creators confirmed they used AI. Each entry links to the original credit. If you know of a breakdown, please [send the source](https://github.com/evorjh/awesome-videos-made-with-ai/issues/new?template=change-or-removal.yml).
+
+- **[Two thousand years, the Northern Song](videos/bili-northern-song.md)** · 大师姐姜颜 · [▶ Bilibili](https://www.bilibili.com/video/BV1hBURz1EWh/) · [AI credit](videos/bili-northern-song.md#ai-credit)
 
 <table>
 <tr>

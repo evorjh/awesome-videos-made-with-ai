@@ -1,6 +1,163 @@
 {
   "videos": [
     {
+      "slug": "yt-mage-duel",
+      "title": "Gold against water",
+      "creator": "Higgsfield Animation",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=vcQRGKdq1wE",
+      "url": "https://amusehall.com/videos/yt-mage-duel/",
+      "cover": "https://amusehall.com/film-previews/yt-mage-duel/832af329357ffc23.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-27",
+      "likes": 2648,
+      "duration": "19:30",
+      "description": "Nami pulls the water from a fountain into a shield. Iori sends a volley of gold arrows straight at her. The duel begins just after the seven-minute mark.",
+      "tools": [
+        "Claude",
+        "Soul 2.0",
+        "Kling 4.5",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=vcQRGKdq1wE",
+      "steps": [
+        {
+          "label": "Design two opponents",
+          "text": "Higgsfield Animation asked Claude for two contrasting character sheets. Nami has loose trousers and bare feet. Iori wears a long, buttoned coat and hardly moves.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts"
+        },
+        {
+          "label": "Leave the square empty",
+          "text": "The studio used Soul 2.0 to make a town square with a central fountain, wet cobblestones and no people or spells. The two character sheets and this location became the three references for Kling.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts"
+        },
+        {
+          "label": "Give each spell a different motion",
+          "text": "The 30-second Kling direction calls for rigid gold shapes that crack apart and water that flows around obstacles. The studio specified how the camera would react to the collision.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Claude · Nami’s reference sheet",
+          "kind": "full",
+          "text": "Make an anime character sheet in Soul 2.0 for a water mage: a young woman with dark tan skin and a short teal bob that covers her eyes.\nWhite sleeveless top tied in a knot at the waist, baggy teal trousers, bare feet, silver anklets and a silver bangle on one wrist.\nShow front, side and back views and two head close-ups: one with the fringe over her eyes, one with an eye visible. Flat colours, clean black outline, white background.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Soul 2.0 · Nami",
+          "kind": "full",
+          "text": "Japanese 2D anime character model sheet. Clean black outline of even weight, completely flat colour fills with one flat shadow tone, minimal angular face with a small simple nose and mouth, long slender limbs. Layout on a plain flat white background: full-body front view, full-body side view facing left, full-body back view, all standing straight with arms down, then two head close-ups on the right, one from the front with the fringe covering both eyes and one three-quarter with one teal eye visible. Her design: a young woman with dark tan skin; short teal-green bob shaped like a smooth rounded cap, thick straight fringe over the eyes, two longer straight strands in front of the ears to the jaw. White sleeveless high-neck top, loose, tied in a knot at the front of the waist with two short hanging ends, bare midriff. Wide baggy teal trousers gathered at the ankles. Barefoot. One thick plain silver ring anklet on each ankle and a plain silver bangle on the right wrist. Dry, clean, neutral even light, no water, no magic, no scenery. No text, no labels, no numbers, no logos, no watermark, no 3D shading, no gradients, no western cartoon style.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Claude · Iori’s reference sheet",
+          "kind": "full",
+          "text": "Make a matching sheet for her opponent: a very tall, pale man with straight silver hair down to his hips and black glasses with yellow lenses that hide his eyes.\nLong black coat with a tall collar and gold buttons, white gloves, black shoes.\nShow front, three-quarter and back views and one large head close-up, in the same flat anime style.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Soul 2.0 · Iori",
+          "kind": "full",
+          "text": "Japanese 2D anime character model sheet. Clean thin black outline of even weight, completely flat colour fills with one flat shadow tone, minimal angular face, very tall narrow figure. Layout on a plain flat light grey background: full-body front view, full-body three-quarter view, full-body back view, standing straight with arms at his sides, and a larger head-and-shoulders close-up on the right. His design: a man with pale skin and a long narrow face; perfectly straight silver-white hair falling as one smooth flat curtain to his hips, swept back from the forehead, with a few thin loose strands in front of the ears. Black half-rim glasses with a thick black upper bar and flat opaque yellow lenses that completely hide his eyes; no eyes are drawn. A long plain black coat to the ankles with a tall stiff stand-up collar that covers his neck and chin up to the mouth, one row of small gold buttons down the front, two gold buttons on each cuff; white gloves; black trousers; black shoes. Dry, clean, neutral even light, no rain, no magic, no scenery. No text, no labels, no numbers, no logos, no watermark, no 3D shading, no gradients, no western cartoon style.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Claude · The town square",
+          "kind": "full",
+          "text": "Make an empty anime background for their duel: an old European town square at night in light rain.\nPut a round stone fountain in the middle, with wet cobblestones, warm street lamps, cafés around the edge and a clock tower behind the roofs.\nPainted anime background style. No people and no magic.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Soul 2.0 · The empty square",
+          "kind": "full",
+          "text": "Painted Japanese anime background art, completely empty: no people, no characters, no magic, no glowing shapes, no smoke. A wide old European town square at night in light rain, seen from eye level at one edge of the square. In the middle distance stands a round stone fountain on two low circular steps, with a wide upper basin on a carved pedestal and thin sheets of water falling from its rim. The ground is large wet cobblestones with shallow puddles that mirror the lights. The square is closed in by four- and five-storey townhouses with mansard roofs, dormer windows, chimneys, tall shuttered windows and small iron balconies, some windows lit warm yellow; cafes with dark red awnings and empty chairs run along the ground floors. Black cast-iron street lamps with warm amber lanterns stand around the square, and a slim stone clock tower with a pale round clock face rises behind the roofs on the right, beside dark trees. Deep blue-green night sky with heavy cloud, cool teal shadows against warm amber lamp light, thin rain streaks, soft painted textures with fine line work on the architecture. No text, no signs with letters, no logos, no watermark, no 3D render look, no photo realism.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Claude · Plan the duel",
+          "kind": "full",
+          "text": "30-second anime mage duel in a night city square: golden geometry magic versus water magic, pure ranged spellcasting that escalates to one giant clash, with a hook in the first second and a lively handheld camera.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        },
+        {
+          "label": "Kling 4.5 · The 30-second duel",
+          "kind": "full",
+          "text": "SCENE CONTEXT\n30-second hand-drawn 2D anime duel of pure magic in a night city square: flat golden geometry against living water, fought entirely at range. Exactly two characters: IORI and NAMI. Tone: elegant, bright, escalating.\n\nCHARACTERS\nIORI: mage, man about 27, long straight white hair, narrow black glasses, black high-collared long coat with gold buttons, white gloves; with finger gestures he casts flat golden panels: hexagon shields and thin spears of light. NAMI: mage, woman about 26, brown skin, short wet-look teal hair, sleeveless white wrap top, wide teal trousers, bare feet, silver anklets; she commands water as ropes, whips, discs and spheres.\n\nLOCATION MAP\nA paved city square at night. A large round fountain in the middle, wet paving stones, eight lamp posts, a clock tower with a face of plain marks, stacked café chairs.\n\nFIRST FRAME\nCOMPOSITION: the message is that the first shot was a warning. Camera on the paving at 0.1 m, 100° FOV, tilted 15°. A golden spear of light is planted in the stone on the right third a hand from the lens, chips flying as the big mass; down the diagonal of the spear's path, small on the upper left third, IORI stands with two fingers still extended; the fountain glitters behind him. Lit pocket: the spear. Contrast pair: angular vs curved.\n\nOPTICS\nGround shots at 100°. Over-shoulder shots at 63°. Spear-ride at 84°. Final pull-back widens from 63° to 107°.\n\nCAMERA LIFE\nThe camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters. Impact frames are the one moment it holds perfectly still.\n\nSHOTS\n0:00–0:02 Camera on the paving, handheld. A golden spear of light hits the stone a hand from the lens and the paving erupts; far behind, IORI's two fingers are still pointing.\n0:02–0:06 Camera sweeps low around NAMI, getting sprayed. She spins once, anklets flashing; the whole fountain lifts into a spiral ribbon around her and lashes out as three water whips.\n0:06–0:10 Camera behind IORI's shoulder, shaking. He snaps his fingers and hexagon shields tile into a wall; the whips burst against it into mist; he flicks his wrist and twenty spears form in the air and launch.\n0:10–0:14 Camera flies with the spears, then whip-pans to NAMI. She pulls a sphere of water around herself; the spears slow inside it as if in gel and split the lamp light into rainbows; she turns her hands and the sphere breaks into a dozen spinning discs that slice lamp posts in half on their way back.\n0:14–0:18 A burst of five micro-shots, each from a new tilted position: a water disc cutting a hexagon in two; IORI sliding backward on a floating shield like a board; a stack of café chairs falling in neat halves; golden rings turning in the lenses of his glasses; her heel stamping and paving stones lifting on jets of water.\n0:18–0:20 Camera low and wide, held still, total silence. Above IORI a golden ring of geometry 20 m across finishes assembling; above NAMI all the water of the square gathers into one giant hand.\n0:20–0:26 Camera pulls back and up fast, shaking. The water hand comes down as the golden ring fires a pillar of light. Four impact frames with a still camera: gold screen with black silhouettes, teal screen with black silhouettes, white negative, black screen with gold cracks. A ring of steam rolls across the square, every lamp bursts and the hands of the clock spin.\n0:26–0:30 Camera at ground level in a drizzle of falling water, a fallen chair blurred in the foreground. Both stand soaked on opposite thirds; NAMI flicks one drop that taps his glasses and says in Japanese: 「引き分け？」 IORI answers in Japanese: 「まだだ。」\n\nPHYSICS\nGolden panels are rigid and weightless: they hold, crack and break into sharp flat pieces. Water is heavy: it coils, stretches into ropes and crashes down. Where light meets water, steam flashes and rainbows appear.\n\nLIGHTING\nLock: deep blue night with warm lamp pools, IORI's magic as hard gold light, NAMI's water glowing teal from inside; after the lamps burst, the two magics are the only light.\n\nAUDIO\nThe only music is a pipe organ arpeggio that climbs one step with every exchange, cuts to total silence at 0:18–0:20 and returns as one full chord on the collision. Glassy chimes for the golden panels, rushing and cracking water, a roar of steam, falling rain.\n\nSTYLE\nHand-drawn 2D anime action with clean confident line art, cel shading in two tones and painted backgrounds with real depth. Fight animation with bold smears, after-images, hand-drawn debris, dust and effects, strong poses and clear silhouettes. Animated on twos at 12 drawings per second with snappy timing. Every action is fast and decisive.\n\nQUALITY\n4K, crisp lines, stable faces, hair and outfits from the first frame to the last, well-drawn hands and feet, consistent colours, consistent screen direction, every hit readable.\n\nPOSITIVE CONSTRAINTS\nEvery frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-anime-3-scenes-breakdown-with-full-prompts",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-falling-dominoes",
+      "title": "One step ahead of the dominoes",
+      "creator": "CyberJungle",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=I1s7ronhLZQ",
+      "url": "https://amusehall.com/videos/yt-falling-dominoes/",
+      "cover": "https://amusehall.com/film-previews/yt-falling-dominoes/52b898b70f9582f5.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-27",
+      "likes": 322,
+      "duration": "8:38",
+      "description": "Mira runs through a hangar with a yellow clipboard. Behind her, a row of giant dominoes begins to fall. CyberJungle shows the rough shapes alongside the finished shot.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Blender",
+        "Seedance 2.6",
+        "Seedream 5.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=I1s7ronhLZQ",
+      "steps": [
+        {
+          "label": "Plan the camera in Blender",
+          "text": "CyberJungle had Claude build the scene with simple shapes in Blender. The first camera felt too static. The next moved too much. Two short notes show what the creator changed.",
+          "source": "https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing"
+        },
+        {
+          "label": "Keep the other inputs fixed",
+          "text": "For all three tests, CyberJungle used the same Seedance prompt and the same two reference sheets. Only the rough video guiding the camera changed.",
+          "source": "https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing"
+        },
+        {
+          "label": "Turn blocks into objects",
+          "text": "The instructions assign a person or object to each shape. The yellow box becomes a clipboard, the slabs become dominoes and the block in Cihan’s hand becomes a stamp.",
+          "source": "https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Claude · First camera revision",
+          "kind": "full",
+          "text": "boring and monotone - no dynamism in movement - no flyins",
+          "source": "https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing",
+          "excerpt": false
+        },
+        {
+          "label": "Claude · Second camera revision",
+          "kind": "full",
+          "text": "way too dynamic - lost cinematic charm - slightly less movement please",
+          "source": "https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing",
+          "excerpt": false
+        },
+        {
+          "label": "Seedance 2.6 · All three camera tests",
+          "kind": "full",
+          "text": "Generate a new cinematic film whose camera, framing and motion follow @Video1 exactly.\n@Video1 is a coarse blockout. It gives only camera movement, timing and where each subject is.\nIgnore its flat colours, grey surfaces and box shapes: nothing in the final shot is a box.\nCAST MAP\n- Block with the cyan-topped head = MIRA, exactly as in @Image1. The red face of the block is the side MIRA faces. MIRA runs fast.\n- Yellow box at MIRA's chest = a yellow clipboard, held in both hands.\n- Block with the orange-topped head, seated behind the desk = CIHAN, exactly as in @Image2. CIHAN wears a dark navy blazer with a small gold judge badge.\n- Small white box in front of CIHAN = a wooden rubber stamp in CIHAN's right hand.\n- Twelve tall grey slabs in one row = twelve giant black dominoes with white dots. The giant dominoes fall one after another, each one knocks down the next.\n- Brown box = a wooden judge's desk with one paper certificate on it.\n- Grey hall = a huge empty aircraft hangar with a polished concrete floor, tall windows and daylight beams through dust.\nSCALE: MIRA 1.70 m; CIHAN 1.80 m; each giant domino 5 m tall, 6 m wide, 0.8 m thick; hangar 70 m long, 14 m high.\nCAMERA: one continuous take. The camera path, height, speed and framing come only from @Video1.\nTIMELINE\n0.0-1.5 s: MIRA starts to run. The first giant domino tips.\n1.5-10.0 s: MIRA runs along the row. Behind MIRA the giant dominoes crash down one after another. Dust rolls across the floor. The last giant domino slams flat on the floor at 10.0 s. A ring of dust bursts out.\n10.0-12.0 s: CIHAN lifts the rubber stamp with the right hand and slams the rubber stamp down on the certificate at 11.5 s. CIHAN looks up, calm.\nLOOK: photorealistic, shot on ARRI Alexa, wide lens, daylight beams and floating dust, Arrival-style muted grade, fine film grain, natural motion blur.\nAUDIO: deep heavy slams of the giant dominoes getting closer, running footsteps, hangar echo, one hard stamp hit at the end. No music. No speech.\nKEEP: natural arms and hands, real faces, no visible blocks, no cuts, no camera moves beyond @Video1.",
+          "source": "https://docs.google.com/document/d/1-O9WEVygTRo0oIxhhI8m1FpyhuO6N2AQbxJMQqqInXc/edit?usp=sharing",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "x-dresser-turn",
       "title": "The turn by the dresser",
       "creator": "Kevin (@heyitskevinai)",
@@ -3101,6 +3258,474 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "x-sunrise-countdown",
+      "title": "Sunrise Countdown",
+      "creator": "Ezjie (@Ezjie2)",
+      "platform": "X",
+      "post": "https://x.com/Ezjie2/status/2136947595197214846",
+      "url": "https://amusehall.com/videos/x-sunrise-countdown/",
+      "cover": "https://amusehall.com/film-previews/x-sunrise-countdown/05f1ac21463103f9.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 13546,
+      "duration": "103:24",
+      "description": "In Ezjie’s feature-length Demon Slayer fan animation, the fighters inside Infinity Castle have one goal. They have to last until sunrise.",
+      "tools": [
+        "Kling 4.5",
+        "Antigravity",
+        "Claude",
+        "Suno"
+      ],
+      "aiSource": "https://x.com/Ezjie2/status/2136947595197214846",
+      "steps": [
+        {
+          "label": "Assemble the film",
+          "text": "Ezjie reports making 1,519 clips over about five days, with Kling 4.5, Antigravity and Claude. The creator generated the footage at 480p and enlarged it to 4K.",
+          "source": "https://x.com/Ezjie2/status/2136947595197214846"
+        },
+        {
+          "label": "Compose the score",
+          "text": "Ezjie credits Suno for the original music and included a Japanese voice track and English and Japanese subtitles.",
+          "source": "https://www.youtube.com/watch?v=ikMgY-C4MdA"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-lantern-in-the-dark",
+      "title": "A lantern in the dark",
+      "creator": "Adil Alimzhanov (@adilinthewild)",
+      "platform": "X",
+      "post": "https://x.com/adilinthewild/status/2136964441287884948",
+      "url": "https://amusehall.com/videos/x-lantern-in-the-dark/",
+      "cover": "https://amusehall.com/film-previews/x-lantern-in-the-dark/56bf3002bfdf387f.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 1308,
+      "duration": "2:30",
+      "description": "A girl with a lantern enters a dark building. A grin appears in the shadows.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Higgsfield Anime Studio",
+        "Muse Image 2",
+        "Epidemic Sound"
+      ],
+      "aiSource": "https://x.com/adilinthewild/status/2136964441287884948",
+      "steps": [
+        {
+          "label": "Build the scenes",
+          "text": "Adil connected Claude to Higgsfield Anime Studio, gave it the story idea and revised the character designs and scenes as he went.",
+          "source": "https://x.com/adilinthewild/status/2136964441287884948"
+        },
+        {
+          "label": "Repair individual frames",
+          "text": "Adil asked Claude to look for visual changes from frame to frame and use Muse Image 2 for corrections.",
+          "source": "https://x.com/adilinthewild/status/2136964441287884948"
+        },
+        {
+          "label": "Add sound",
+          "text": "The creator used the /sfx command to place effects from Epidemic Sound on an editable timeline.",
+          "source": "https://x.com/adilinthewild/status/2136964441287884948"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-one-dragon-ball",
+      "title": "One Dragon Ball",
+      "creator": "The Blue Horizon",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Zr23as1I7AA",
+      "url": "https://amusehall.com/videos/yt-one-dragon-ball/",
+      "cover": "https://amusehall.com/film-previews/yt-one-dragon-ball/b732b1aeaaf4e804.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-27",
+      "likes": 2844,
+      "duration": "2:57",
+      "description": "Saitama asks a question. The answer sets off a scramble as fifty anime characters chase a single Dragon Ball.",
+      "tools": [
+        "Kling 4.5",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=Zr23as1I7AA",
+      "steps": [
+        {
+          "label": "Stage a crossover",
+          "text": "The Blue Horizon made this unofficial fan film with Kling 4.5 on Higgsfield.",
+          "source": "https://www.youtube.com/watch?v=Zr23as1I7AA"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-tea-impact",
+      "title": "Tea for two",
+      "creator": "🤍Hafuma🩵 (@hafuma)",
+      "platform": "X",
+      "post": "https://x.com/hafuma/status/2137023824373948690",
+      "url": "https://amusehall.com/videos/x-tea-impact/",
+      "cover": "https://amusehall.com/film-previews/x-tea-impact/8dd58aaa9efea467.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 920,
+      "duration": "0:45",
+      "description": "A blue-haired guest arrives with a teapot. Across the table, an elf waits for her cup. The quiet pace surprised the animator.",
+      "tools": [
+        "Kling"
+      ],
+      "aiSource": "https://x.com/hafuma/status/2137023824373948690",
+      "steps": [
+        {
+          "label": "Direct the impact",
+          "text": "Hafuma says the request to Kling called for 45 impact frames. The creator describes how the result differed from that request without quoting the complete prompt.",
+          "source": "https://x.com/hafuma/status/2137023824373948690"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-moonlit-stairway",
+      "title": "Eight on the stairs",
+      "creator": "Issa Sissoko (@IssaCheckmate)",
+      "platform": "X",
+      "post": "https://x.com/IssaCheckmate/status/2136936964691800143",
+      "url": "https://amusehall.com/videos/x-moonlit-stairway/",
+      "cover": "https://amusehall.com/film-previews/x-moonlit-stairway/debe9ec6168df3f3.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 850,
+      "duration": "0:43",
+      "description": "Eight assassins stand between a swordsman and the figure waiting at the top of a moonlit staircase.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://x.com/IssaCheckmate/status/2136936964691800143",
+      "steps": [
+        {
+          "label": "Follow one fighter",
+          "text": "Issa Sissoko staged this live-action interpretation of Afro Samurai as a single moving shot in Kling 4.5 Preview.",
+          "source": "https://x.com/IssaCheckmate/status/2136936964691800143"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-last-lightkeeper",
+      "title": "The Last Lightkeeper",
+      "creator": "Rikxu Ai",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=KMbL4QZvJ5g",
+      "url": "https://amusehall.com/videos/yt-last-lightkeeper/",
+      "cover": "https://amusehall.com/film-previews/yt-last-lightkeeper/313eca976a0a8031.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-27",
+      "likes": 2067,
+      "duration": "5:37",
+      "description": "A lighthouse keeper watches the storm from a round window. Offshore, a ship is fighting its way through the waves. The finished sequence follows the demonstration at 4:21.",
+      "tools": [
+        "Seedance 2.6",
+        "Seedance 2.6 Flash",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=KMbL4QZvJ5g",
+      "steps": [
+        {
+          "label": "Build the storm",
+          "text": "Rikxu Ai used Seedance 2.6 and its Flash version on CapCut Web to create the keeper, the lighthouse and the ship.",
+          "source": "https://www.youtube.com/watch?v=KMbL4QZvJ5g"
+        },
+        {
+          "label": "Assemble the shots",
+          "text": "The creator brought the clips into the CapCut timeline to add transitions and finish the film.",
+          "source": "https://www.youtube.com/watch?v=KMbL4QZvJ5g"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-duel-above-clouds",
+      "title": "A duel above the clouds",
+      "creator": "Jack Roberts",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=GsHo_hkB6qI",
+      "url": "https://amusehall.com/videos/yt-duel-above-clouds/",
+      "cover": "https://amusehall.com/film-previews/yt-duel-above-clouds/b2bf7bdb4706965f.webp",
+      "posted": "2026-12-19",
+      "checked": "2026-12-27",
+      "likes": 966,
+      "duration": "11:02",
+      "description": "Two rivals square off in an underground garage. Their fight takes them through the ceiling and into the moonlight above the clouds.",
+      "tools": [
+        "Claude Code",
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=GsHo_hkB6qI",
+      "steps": [
+        {
+          "label": "Draft the fight",
+          "text": "Jack Roberts used Claude Code to plan the story, create character sheets and write directions for individual shots.",
+          "source": "https://www.youtube.com/watch?v=GsHo_hkB6qI"
+        },
+        {
+          "label": "Test the cut",
+          "text": "Roberts describes making a lower-cost draft at 480p before rendering the final version with Kling 4.5 at 1080p.",
+          "source": "https://www.youtube.com/watch?v=GsHo_hkB6qI"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-christmas-tray",
+      "title": "The woman with the tray",
+      "creator": "Drama Hearts",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=fu70UXULR4U",
+      "url": "https://amusehall.com/videos/yt-christmas-tray/",
+      "cover": "https://amusehall.com/film-previews/yt-christmas-tray/348a78e3bf19920c.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-27",
+      "likes": 656,
+      "duration": "18:28",
+      "description": "At a Christmas party, a man introduces the woman carrying a tray as the maid. She owns the place.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=fu70UXULR4U",
+      "steps": [
+        {
+          "label": "Tell a fictional story",
+          "text": "Drama Hearts describes the characters and events as fictional and credits AI assistance without naming a model.",
+          "source": "https://www.youtube.com/watch?v=fu70UXULR4U"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-runner-footfall",
+      "title": "The runner’s feet",
+      "creator": "Max (@maxt3chno)",
+      "platform": "X",
+      "post": "https://x.com/maxt3chno/status/2137178032917930148",
+      "url": "https://amusehall.com/videos/x-runner-footfall/",
+      "cover": "https://amusehall.com/film-previews/x-runner-footfall/740334d05214856f.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-27",
+      "likes": 431,
+      "duration": "0:20",
+      "description": "Two hooded figures run side by side. Watch the boots as each foot meets the ground. Max compares two ways of directing the same movement.",
+      "tools": [],
+      "aiSource": "https://x.com/maxt3chno/status/2137178032917930148",
+      "steps": [
+        {
+          "label": "Plan the stride",
+          "text": "Max describes giving the AI the cadence, stride length and angle of the torso, then setting limits on how far each joint can turn.",
+          "source": "https://x.com/maxt3chno/status/2137178032917930148"
+        },
+        {
+          "label": "Keep the planted foot still",
+          "text": "Max uses inverse kinematics to hold a foot on the ground. The hips drive the other leg forward. He checks for sliding feet and sudden jumps at the joints.",
+          "source": "https://x.com/maxt3chno/status/2137178032917930148"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-yellow-lunchbox",
+      "title": "The yellow lunchbox",
+      "creator": "The AI Plug",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=RP3luW0iMi8",
+      "url": "https://amusehall.com/videos/yt-yellow-lunchbox/",
+      "cover": "https://amusehall.com/film-previews/yt-yellow-lunchbox/a19d6e95941f1aba.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-27",
+      "likes": 1361,
+      "duration": "6:53",
+      "description": "A boy packs an apple into a bright yellow box. When his mother lifts the lid, she finds something else inside.",
+      "tools": [
+        "Dreamina Canvas",
+        "Seedance 2.6",
+        "Codex"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=RP3luW0iMi8",
+      "steps": [
+        {
+          "label": "Try three endings",
+          "text": "The AI Plug opens with a short family scene, then shows how to make alternative endings in Dreamina Canvas. The tutorial uses Seedance and connects Dreamina’s command line to Codex.",
+          "source": "https://www.youtube.com/watch?v=RP3luW0iMi8"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-proxypunk",
+      "title": "PROXYPUNK",
+      "creator": "Flick",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=K4h4V1EXCt0",
+      "url": "https://amusehall.com/videos/yt-proxypunk/",
+      "cover": "https://amusehall.com/film-previews/yt-proxypunk/65c638abdbcca39e.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-27",
+      "likes": 858,
+      "duration": "11:28",
+      "description": "Armored figures move through the ruins of a city in Alan Xiao’s science fiction film.",
+      "tools": [
+        "Flick"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=K4h4V1EXCt0",
+      "steps": [
+        {
+          "label": "Plan the world",
+          "text": "Alan Xiao’s public workspace shows separate references for armor, vehicles, rooms and the battlefield.",
+          "source": "https://flick.art/film/proxypunk-747fcd/"
+        },
+        {
+          "label": "Make the film",
+          "text": "Flick credits Xiao as the creator and says he made the entire film on its platform.",
+          "source": "https://www.youtube.com/watch?v=K4h4V1EXCt0"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-trees-and-sap",
+      "title": "A rustle above the trees",
+      "creator": "Muscular female and GTS Studies and Observations G (@muscular_gts)",
+      "platform": "X",
+      "post": "https://x.com/muscular_gts/status/2136986521819631721",
+      "url": "https://amusehall.com/videos/x-trees-and-sap/",
+      "cover": "https://amusehall.com/film-previews/x-trees-and-sap/81acd810ab105a0f.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 384,
+      "duration": "1:01",
+      "description": "A giant searches the forest for sap. The treetops give away where she is long before she steps into view.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/muscular_gts/status/2136986521819631721",
+      "steps": [
+        {
+          "label": "Watch the foliage",
+          "text": "The animator tested how Kling 4.5 moved leaves and branches in a cartoon forest, then tried a conversion to 1080p.",
+          "source": "https://x.com/muscular_gts/status/2136986521819631721"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-last-prayer",
+      "title": "The Last Prayer",
+      "creator": "NORTHFIELD PICTURES",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=qWR-rj7v48c",
+      "url": "https://amusehall.com/videos/yt-last-prayer/",
+      "cover": "https://amusehall.com/film-previews/yt-last-prayer/0bd6122a6232f05e.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-27",
+      "likes": 761,
+      "duration": "10:17",
+      "description": "Aion is the god of memory. Only one young man remembers him, and the god’s life depends on it.",
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "Seedance",
+        "Higgsfield",
+        "ElevenLabs"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=qWR-rj7v48c",
+      "steps": [
+        {
+          "label": "Production credits",
+          "text": "Northfield Pictures lists Claude, ChatGPT, Seedance on Higgsfield and ElevenLabs. The studio does not assign individual scenes to the tools.",
+          "source": "https://www.youtube.com/watch?v=qWR-rj7v48c"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-sound-hunters",
+      "title": "They hunt by sound",
+      "creator": "NARRYXFILM",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=moz22El6NhY",
+      "url": "https://amusehall.com/videos/yt-sound-hunters/",
+      "cover": "https://amusehall.com/film-previews/yt-sound-hunters/4935545e5e8e660b.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-27",
+      "likes": 467,
+      "duration": "9:37",
+      "description": "Troops enter a city where the creatures can hear a heartbeat. The soldiers brought machine guns.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=moz22El6NhY",
+      "steps": [
+        {
+          "label": "Build the city",
+          "text": "NARRYXFILM credits AI-generated footage and cinematic post-production for this original film. The studio does not name the models.",
+          "source": "https://www.youtube.com/watch?v=moz22El6NhY"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-crest-transformation",
+      "title": "The crest on his chest",
+      "creator": "IVAN | IA (@ivnways)",
+      "platform": "X",
+      "post": "https://x.com/ivnways/status/2136904053695357218",
+      "url": "https://amusehall.com/videos/x-crest-transformation/",
+      "cover": "https://amusehall.com/film-previews/x-crest-transformation/575a77d7f6edfa45.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 351,
+      "duration": "0:55",
+      "description": "A boy raises an emblem. Light winds around his body and the same winged crest appears on his new suit of armor.",
+      "tools": [
+        "Dreamina",
+        "Seed3D 3.0",
+        "Seedance 2.6"
+      ],
+      "aiSource": "https://x.com/ivnways/status/2136904053695357218",
+      "steps": [
+        {
+          "label": "Make the emblem first",
+          "text": "Ivan built a 3D crest with Seed3D 3.0 in Dreamina so that he could adjust one detail and keep the emblem consistent across poses.",
+          "source": "https://x.com/ivnways/status/2136904053695357218"
+        },
+        {
+          "label": "Animate the transformation",
+          "text": "He brought the design into Dreamina Canvas and used Seedance 2.6 for the change into armor.",
+          "source": "https://x.com/ivnways/status/2136904053695357218"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-trunks-panels",
+      "title": "The fight above the panels",
+      "creator": "菠萝崽崽学Ai | Pineapple Cub Learns AI (@blzz05)",
+      "platform": "X",
+      "post": "https://x.com/blzz05/status/2136980774847172620",
+      "url": "https://amusehall.com/videos/x-trunks-panels/",
+      "cover": "https://amusehall.com/film-previews/x-trunks-panels/a958e5c8931a7fc7.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-27",
+      "likes": 348,
+      "duration": "0:29",
+      "description": "Goku and Trunks trade blows above the black-and-white panels that inspired the sequence.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/blzz05/status/2136980774847172620",
+      "steps": [
+        {
+          "label": "Start from one image",
+          "text": "Pineapple Cub says the first step was to gather the reference material in one image. The animator uploaded it to Kling 4.5 and added written directions.",
+          "source": "https://x.com/blzz05/status/2136980774847172620"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-harbour-giants",
@@ -8527,6 +9152,23 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-northern-song",
+      "title": "Two thousand years, the Northern Song",
+      "creator": "大师姐姜颜",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1hBURz1EWh/",
+      "url": "https://amusehall.com/videos/bili-northern-song/",
+      "posted": "2026-12-20",
+      "checked": "2026-12-27",
+      "likes": 6015,
+      "duration": "9:58",
+      "description": "The gates of the imperial city open on a new dynasty. This episode follows the traveler into the Northern Song.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1hBURz1EWh/",
+      "steps": [],
       "prompts": []
     },
     {
