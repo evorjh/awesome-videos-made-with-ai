@@ -2,13 +2,44 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**294 videos** · **254 with making-of notes** · **68 with creator prompts or excerpts**
+**319 videos** · **277 with making-of notes** · **79 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-the-red-package/"><img src="https://amusehall.com/film-previews/x-the-red-package/c9a224b1531fb9cf.webp" alt="The red package by 𝗧𝗶𝗿𝘁𝗮 (&#64;tirtaVEX)" width="100%"></a><br><b><a href="videos/x-the-red-package.md">The red package</a></b><br><sub>𝗧𝗶𝗿𝘁𝗮 (&#64;tirtaVEX)<br>PixVerse V7</sub><br><sub><a href="https://x.com/tirtaVEX/status/2135649154852409727">▶ X</a> · <a href="videos/x-the-red-package.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-a-change-of-colour/"><img src="https://amusehall.com/film-previews/x-a-change-of-colour/ac2778ffe79dc05b.webp" alt="A change of colour by 𝗧𝗶𝗿𝘁𝗮 (&#64;tirtaVEX)" width="100%"></a><br><b><a href="videos/x-a-change-of-colour.md">A change of colour</a></b><br><sub>𝗧𝗶𝗿𝘁𝗮 (&#64;tirtaVEX)<br>Newtake · WAN 3.0 Prime</sub><br><sub><a href="https://x.com/tirtaVEX/status/2135570188628287609">▶ X</a> · <a href="videos/x-a-change-of-colour.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-dark-butterfly/"><img src="https://amusehall.com/film-previews/yt-dark-butterfly/51503612954c4542.webp" alt="Dark Butterfly by JOEY" width="100%"></a><br><b><a href="videos/yt-dark-butterfly.md">Dark Butterfly</a></b><br><sub>JOEY<br>Claude · Higgsfield · Muse Video 2 · DaVinci Resolve</sub><br><sub><a href="https://www.youtube.com/watch?v=Fvzu8J3IniE">▶ YouTube</a> · <a href="videos/yt-dark-butterfly.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-cake-at-the-door/"><img src="https://amusehall.com/film-previews/x-cake-at-the-door/6cbfec38d554a0ce.webp" alt="Cake at the door by Trixi (&#64;TrixiHQ)" width="100%"></a><br><b><a href="videos/x-cake-at-the-door.md">Cake at the door</a></b><br><sub>Trixi (&#64;TrixiHQ)<br>HappyWan · MakeUGC</sub><br><sub><a href="https://x.com/TrixiHQ/status/2137258462635835699">▶ X</a> · <a href="videos/x-cake-at-the-door.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-less-mean-more-light/"><img src="https://amusehall.com/film-previews/x-less-mean-more-light/235fe5597a4d5074.webp" alt="Less Mean, More Light by 星星AI (&#64;XinWEN2001)" width="100%"></a><br><b><a href="videos/x-less-mean-more-light.md">Less Mean, More Light</a></b><br><sub>星星AI (&#64;XinWEN2001)<br>Midjourney · Kling 4.5 Preview</sub><br><sub><a href="https://x.com/XinWEN2001/status/2136444926254563384">▶ X</a> · <a href="videos/x-less-mean-more-light.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-a-new-speaker/"><img src="https://amusehall.com/film-previews/x-a-new-speaker/2b231f6aa004a698.webp" alt="A new speaker by Simone Canc (&#64;simonecanciello)" width="100%"></a><br><b><a href="videos/x-a-new-speaker.md">A new speaker</a></b><br><sub>Simone Canc (&#64;simonecanciello)<br>Muse Video 2</sub><br><sub><a href="https://x.com/simonecanciello/status/2135472070762942931">▶ X</a> · <a href="videos/x-a-new-speaker.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-no-vacancy/"><img src="https://amusehall.com/film-previews/x-no-vacancy/99e91aed6aef51cc.webp" alt="2 AM by Hayden Bleasel (&#64;haydenbleasel)" width="100%"></a><br><b><a href="videos/x-no-vacancy.md">2 AM</a></b><br><sub>Hayden Bleasel (&#64;haydenbleasel)<br>GPT-6.3 Astra · C++ · Metal</sub><br><sub><a href="https://x.com/haydenbleasel/status/2136885292489679076">▶ X</a> · <a href="videos/x-no-vacancy.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-signal-peak-frames/"><img src="https://amusehall.com/film-previews/yt-signal-peak-frames/b122e2deb5cc74a3.webp" alt="Signal by Peak Frames" width="100%"></a><br><b><a href="videos/yt-signal-peak-frames.md">Signal</a></b><br><sub>Peak Frames<br>Nano Banana 3 · HappyWan · CapCut Web</sub><br><sub><a href="https://www.youtube.com/watch?v=Hvgdfnoe4zw">▶ YouTube</a> · <a href="videos/yt-signal-peak-frames.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-gatotkaca-charge/"><img src="https://amusehall.com/film-previews/yt-gatotkaca-charge/9e46392182291ebb.webp" alt="Gatotkaca’s charge by NickStick" width="100%"></a><br><b><a href="videos/yt-gatotkaca-charge.md">Gatotkaca’s charge</a></b><br><sub>NickStick<br>Claude · ChatGPT · GPT 6.3 Astra · Kling 4.5 · Higgsfield</sub><br><sub><a href="https://www.youtube.com/watch?v=Bta5D3D4jcY">▶ YouTube</a> · <a href="videos/yt-gatotkaca-charge.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-one-take-host/"><img src="https://amusehall.com/film-previews/x-one-take-host/dbc88a9c6d4a086f.webp" alt="Closer to the camera by Lonely (&#64;Lonely__MH)" width="100%"></a><br><b><a href="videos/x-one-take-host.md">Closer to the camera</a></b><br><sub>Lonely (&#64;Lonely__MH)<br>HappyWan</sub><br><sub><a href="https://x.com/Lonely__MH/status/2135986361538887834">▶ X</a> · <a href="videos/x-one-take-host.md#prompts">Full prompt</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-pizza-by-air/"><img src="https://amusehall.com/film-previews/x-pizza-by-air/0162e24cec6c194a.webp" alt="Pizza by air by K (&#64;ChillaiKalan__)" width="100%"></a><br><b><a href="videos/x-pizza-by-air.md">Pizza by air</a></b><br><sub>K (&#64;ChillaiKalan__)<br>Seedance 2.6 · Higgsfield</sub><br><sub><a href="https://x.com/ChillaiKalan__/status/2137088787801133057">▶ X</a> · <a href="videos/x-pizza-by-air.md#prompts">Full prompt</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -72,14 +103,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (21)
+- [Full prompts](#full-prompts) (32)
 - [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (186)
-  - [YouTube](#youtube) (80)
-  - [Bilibili](#bilibili) (37)
+- [How it was made](#how-it-was-made) (198)
+  - [YouTube](#youtube) (84)
+  - [Bilibili](#bilibili) (38)
   - [Reddit](#reddit) (29)
-  - [X](#x) (40)
-- [AI credits](#ai-credits) (40)
+  - [X](#x) (47)
+- [AI credits](#ai-credits) (42)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
 
@@ -177,6 +208,20 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-before-the-cell-games/"><img src="https://amusehall.com/film-previews/yt-before-the-cell-games/fe8a5f153303b35d.webp" alt="Before the Cell Games by LemART" width="100%"></a><br><b><a href="videos/yt-before-the-cell-games.md">Before the Cell Games</a></b><br><sub>LemART<br>Kling 4.5 Preview · CapCut · Real-ESRGAN · FL Studio · FFmpeg · OpenCV</sub><br>Choose the takes<br><sub><a href="https://www.youtube.com/watch?v=I_Yf-epAa8w">▶ YouTube</a> · <a href="videos/yt-before-the-cell-games.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-the-lantern-keeper/"><img src="https://amusehall.com/film-previews/yt-the-lantern-keeper/93295b888e5f9c90.webp" alt="The Lantern Keeper by AI Vision" width="100%"></a><br><b><a href="videos/yt-the-lantern-keeper.md">The Lantern Keeper</a></b><br><sub>AI Vision<br>Nano Banana 3 · Kling 4.5 Preview · CapCut Web</sub><br>Prepare the characters<br><sub><a href="https://www.youtube.com/watch?v=MdJGq0wXDQY">▶ YouTube</a> · <a href="videos/yt-the-lantern-keeper.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-venus-saturn/"><img src="https://amusehall.com/film-previews/yt-venus-saturn/8dfce63a220edc33.webp" alt="Sailor Venus vs Sailor Saturn by Choybokk" width="100%"></a><br><b><a href="videos/yt-venus-saturn.md">Sailor Venus vs Sailor Saturn</a></b><br><sub>Choybokk<br>Kling 4.5 Preview</sub><br>Animate the duel<br><sub><a href="https://www.youtube.com/watch?v=lE0vKMn3zOI">▶ YouTube</a> · <a href="videos/yt-venus-saturn.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%" valign="top"><a href="https://amusehall.com/videos/yt-teeth-of-gold/"><img src="https://amusehall.com/film-previews/yt-teeth-of-gold/356c5ec1641a6569.webp" alt="Teeth of Gold by Mey Basman" width="100%"></a><br><b><a href="videos/yt-teeth-of-gold.md">Teeth of Gold</a></b><br><sub>Mey Basman<br>Midjourney · Seedance · Dreamina · Suno</sub><br>Build the hotel<br><sub><a href="https://www.youtube.com/watch?v=5RPTrrLOFTc">▶ YouTube</a> · <a href="videos/yt-teeth-of-gold.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -332,6 +377,8 @@ These creators shared details of their process. Each entry links the steps to th
 
 ### Bilibili
 
+- **[Seven faces Seven](videos/bili-two-sevens.md)** · 太士七 · GPT · Kling 4.5 · [▶ Bilibili](https://www.bilibili.com/video/BV1ofUDzCEjT/) · [How it was made](videos/bili-two-sevens.md#how-it-was-made)
+
 - **[Seven vs Nine](videos/bili-seven-nine.md)** · 太士七 · Kling 4.5 · GPT 6.3 Astra · [▶ Bilibili](https://www.bilibili.com/video/BV19PSczAEg8/) · [How it was made](videos/bili-seven-nine.md#how-it-was-made)
 
 - **[Study hard](videos/bili-study-hard.md)** · AI邪修Q · 奇想AI · [▶ Bilibili](https://www.bilibili.com/video/BV1aKUbzrEfQ/) · [How it was made](videos/bili-study-hard.md#how-it-was-made)
@@ -455,6 +502,28 @@ These creators shared details of their process. Each entry links the steps to th
 
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-lets-dance/"><img src="https://amusehall.com/film-previews/x-lets-dance/de5d0b0e4412c817.webp" alt="Let’s dance by 三木真黒 (&#64;highighig)" width="100%"></a><br><b><a href="videos/x-lets-dance.md">Let’s dance</a></b><br><sub>三木真黒 (&#64;highighig)<br>Grok Imagine</sub><br>Create the dance<br><sub><a href="https://x.com/highighig/status/2135337357603983507">▶ X</a> · <a href="videos/x-lets-dance.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-the-haircut/"><img src="https://amusehall.com/film-previews/x-the-haircut/407bcd4d6ba2203f.webp" alt="The haircut by Buzzcut Seiyuu (&#64;Buzzcut_seiyuu)" width="100%"></a><br><b><a href="videos/x-the-haircut.md">The haircut</a></b><br><sub>Buzzcut Seiyuu (&#64;Buzzcut_seiyuu)<br>Kling 4.5 Preview</sub><br>Revisit the scene<br><sub><a href="https://x.com/Buzzcut_seiyuu/status/2136272781360894419">▶ X</a> · <a href="videos/x-the-haircut.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-mint-tea-on-mars/"><img src="https://amusehall.com/film-previews/x-mint-tea-on-mars/3d54878490ac8bf1.webp" alt="Mint tea on Mars by Dripz 🍃 (&#64;0xDripz)" width="100%"></a><br><b><a href="videos/x-mint-tea-on-mars.md">Mint tea on Mars</a></b><br><sub>Dripz 🍃 (&#64;0xDripz)<br>Claude · ElevenCreative · Seedance 2.6 Flash</sub><br>Work from text<br><sub><a href="https://x.com/0xDripz/status/2137110809335538133">▶ X</a> · <a href="videos/x-mint-tea-on-mars.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-beside-the-phone-box/"><img src="https://amusehall.com/film-previews/x-beside-the-phone-box/2d86fd8f2e2672e5.webp" alt="Beside the phone box by Zarah (&#64;Ho_Neyy_)" width="100%"></a><br><b><a href="videos/x-beside-the-phone-box.md">Beside the phone box</a></b><br><sub>Zarah (&#64;Ho_Neyy_)<br>Seedance 2.6 · CapCut</sub><br>Plan the outfit<br><sub><a href="https://x.com/Ho_Neyy_/status/2137120585289490498">▶ X</a> · <a href="videos/x-beside-the-phone-box.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-tango-in-venice/"><img src="https://amusehall.com/film-previews/x-tango-in-venice/95bc1044dc58c6ff.webp" alt="A fight in plain sight by Rosey Watson (&#64;Rosey_watson)" width="100%"></a><br><b><a href="videos/x-tango-in-venice.md">A fight in plain sight</a></b><br><sub>Rosey Watson (&#64;Rosey_watson)<br>Nano Banana 3 · Seedance 2.6 · Seed Audio 1.5 · CapCut</sub><br>Prepare the props<br><sub><a href="https://x.com/Rosey_watson/status/2137198917083128096">▶ X</a> · <a href="videos/x-tango-in-venice.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-the-crossbody-bag/"><img src="https://amusehall.com/film-previews/x-the-crossbody-bag/6c55ef6b8fe89d29.webp" alt="One bag, two ads by Daily AI Tracker (&#64;DailyAITracker)" width="100%"></a><br><b><a href="videos/x-the-crossbody-bag.md">One bag, two ads</a></b><br><sub>Daily AI Tracker (&#64;DailyAITracker)<br>Dreamina · Seedance 2.6</sub><br>Make a product reference<br><sub><a href="https://x.com/DailyAITracker/status/2137182298093322731">▶ X</a> · <a href="videos/x-the-crossbody-bag.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%" valign="top"><a href="https://amusehall.com/videos/x-the-late-call/"><img src="https://amusehall.com/film-previews/x-the-late-call/4a3abafed2398465.webp" alt="The late call by Ai Arainz (&#64;iam_mian7)" width="100%"></a><br><b><a href="videos/x-the-late-call.md">The late call</a></b><br><sub>Ai Arainz (&#64;iam_mian7)<br>Nano Banana 3 · Seedance 2.6 · CapCut</sub><br>Design the shop<br><sub><a href="https://x.com/iam_mian7/status/2137194340652810378">▶ X</a> · <a href="videos/x-the-late-call.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-sunrise-countdown/"><img src="https://amusehall.com/film-previews/x-sunrise-countdown/05f1ac21463103f9.webp" alt="Sunrise Countdown by Ezjie (&#64;Ezjie2)" width="100%"></a><br><b><a href="videos/x-sunrise-countdown.md">Sunrise Countdown</a></b><br><sub>Ezjie (&#64;Ezjie2)<br>Kling 4.5 · Antigravity · Claude · Suno</sub><br>Assemble the film<br><sub><a href="https://x.com/Ezjie2/status/2136947595197214846">▶ X</a> · <a href="videos/x-sunrise-countdown.md#how-it-was-made">How it was made</a></sub></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-lantern-in-the-dark/"><img src="https://amusehall.com/film-previews/x-lantern-in-the-dark/56bf3002bfdf387f.webp" alt="A lantern in the dark by Adil Alimzhanov (&#64;adilinthewild)" width="100%"></a><br><b><a href="videos/x-lantern-in-the-dark.md">A lantern in the dark</a></b><br><sub>Adil Alimzhanov (&#64;adilinthewild)<br>Claude Opus 5.6 · Higgsfield Anime Studio · Muse Image 2 · Epidemic Sound</sub><br>Build the scenes<br><sub><a href="https://x.com/adilinthewild/status/2136964441287884948">▶ X</a> · <a href="videos/x-lantern-in-the-dark.md#how-it-was-made">How it was made</a></sub></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/x-tea-impact/"><img src="https://amusehall.com/film-previews/x-tea-impact/8dd58aaa9efea467.webp" alt="Tea for two by 🤍Hafuma🩵 (&#64;hafuma)" width="100%"></a><br><b><a href="videos/x-tea-impact.md">Tea for two</a></b><br><sub>🤍Hafuma🩵 (&#64;hafuma)<br>Kling</sub><br>Direct the impact<br><sub><a href="https://x.com/hafuma/status/2137023824373948690">▶ X</a> · <a href="videos/x-tea-impact.md#how-it-was-made">How it was made</a></sub></td>
@@ -553,6 +622,9 @@ These creators shared details of their process. Each entry links the steps to th
 ## AI credits
 
 These creators confirmed they used AI. Each entry links to the original credit. If you know of a breakdown, please [send the source](https://github.com/evorjh/awesome-videos-made-with-ai/issues/new?template=change-or-removal.yml).
+
+- **[My Two Cats, season 2, episode 8](videos/bili-two-cats-s2-08.md)** · 珊瑚海AIGC\_ · [▶ Bilibili](https://www.bilibili.com/video/BV12dUSzZEam/) · [AI credit](videos/bili-two-cats-s2-08.md#ai-credit)
+- **[My Two Cats, season 2, episode 9](videos/bili-two-cats-s2-09.md)** · 珊瑚海AIGC\_ · [▶ Bilibili](https://www.bilibili.com/video/BV1LcS5zkEB6/) · [AI credit](videos/bili-two-cats-s2-09.md#ai-credit)
 
 - **[Two thousand years, the Northern Song](videos/bili-northern-song.md)** · 大师姐姜颜 · [▶ Bilibili](https://www.bilibili.com/video/BV1hBURz1EWh/) · [AI credit](videos/bili-northern-song.md#ai-credit)
 

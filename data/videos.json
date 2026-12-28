@@ -1,6 +1,501 @@
 {
   "videos": [
     {
+      "slug": "x-the-red-package",
+      "title": "The red package",
+      "creator": "𝗧𝗶𝗿𝘁𝗮 (@tirtaVEX)",
+      "platform": "X",
+      "post": "https://x.com/tirtaVEX/status/2135649154852409727",
+      "url": "https://amusehall.com/videos/x-the-red-package/",
+      "cover": "https://amusehall.com/film-previews/x-the-red-package/c9a224b1531fb9cf.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-28",
+      "likes": 5360,
+      "duration": "0:36",
+      "description": "A performer opens a red parcel and changes outfits in a flash. Tirta uses a glove, a red nose and a series of close-ups to keep the Christmas theme moving.",
+      "tools": [
+        "PixVerse V7"
+      ],
+      "aiSource": "https://x.com/tirtaVEX/status/2135649154852409727",
+      "steps": [
+        {
+          "label": "Hide the change",
+          "text": "Tirta’s PixVerse prompt calls for a sharp cut as the camera zooms in on the wrapping. The written timeline runs to a minute. The posted edit lasts 36 seconds.",
+          "source": "https://x.com/tirtaVEX/status/2135649154852409727"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Christmas music video",
+          "kind": "full",
+          "text": "60 seconds, vertical 9:16, 24fps. Live-action high-fashion film cut like an avant-garde Christmas music video. Fearless, provocative, playful.\n\nCOLOR LOCK: one chromatic color only, vivid crimson red #D90429. Everything else is pure black, crisp white, neutral grey, and metallic silver. Skin stays natural and untinted. No green or extra hues in wardrobe, set, light, or graphics.\n\nCHARACTER: the adult woman from . Identical face, hairstyle, eyes, and body proportions across all 60 seconds. Natural skin texture retaining real fine pores, natural hands with five fingers, and a small metallic silver navel piercing visible on her bare midriff in both outfits.\n\nWARDROBE — TWO PHASES + UNBOXING DETAIL:\n- Phase 1 (0.0-21.0s): crimson red and black graphic Christmas thong bikini with thin straps, white faux-fur trim edges, and metallic silver lines; crimson Santa hat with white faux-fur cuff and pom-pom; thigh-high crimson-and-white striped knit Christmas stockings; silver navel piercing; bare hands.\n- Gift Unboxing (21.0-31.5s): same Phase 1 outfit plus crisp fitted white gloves (clean five-finger anatomy) on both hands while touching and opening the gift box.\n- Phase 2 (31.5-60.0s): crimson red long-sleeve Christmas crop top with white faux-fur collar and cuffs (leaving her midriff and silver navel piercing bare), matching crimson-and-black pleated mini skirt, same thigh-high Christmas stockings, reindeer antlers headband, bright crimson Rudolph nose, and bare hands.\n\nSET & LIGHTING: seamless studio alternating between crimson red, metallic silver graphic backdrop, and pure black. Glossy black floor with subtle liquid reflections. Hard white key light from camera left, thin white rim light on hair and shoulders. Graphic overlays (warped grid, torn-print texture, halftone, chromatic aberration, negative-positive inversion) appear on backgrounds and beat-synced cutaways only, never distorting her face or skin.\n\nMUSIC & PACING: instrumental, 160 BPM, avant-garde Christmas hyperpop and glitch-hop remix — heavy distorted bass, metallic sleigh-bell and chime glitches, aggressive breakbeat drums. No vocals, no dialogue, no subtitles. Every hard cut and gesture lands on a beat across 40 exact 4/4 bars.\n\n0.0-6.0s [Hook — Confrontation | Phase 1]: (Sparse sub-bass pulse and crisp sleigh-bell ticks, no full drums yet) Crimson red background. Extreme close-up, fisheye lens, eye level. Wearing the Santa hat, she snaps her face close to the lens, glares straight into it, raises one eyebrow, flicks her tongue out slightly, and points index and middle fingers at the glass. Fingertip contact triggers a crimson graphic flash-cut.\n\n6.0-13.5s [Full-Body & Body Close-Ups | Phase 1]: (Heavy distorted synth bass and breakbeat drums drop in; sharp chime accents on cuts) Metallic silver graphic backdrop. Full body filling the frame, 14mm low angle. She twists her torso sharply and kicks one Christmas-stocking leg high past the lens as the camera rolls into a 25-degree Dutch tilt and stops. Hard cut to an over-the-shoulder close-up: defiant smirk. Beat-synced graphic flash-cuts isolate her Christmas thong bikini back, silver navel piercing, collarbone, and knit stockings.\n\n13.5-21.0s [Floor Pressure | Phase 1]: (Drums strip down to sub-bass, snappy rimshots, and rapid sleigh-bell hi-hats) Extreme fisheye from floor level. Looking down at the lens, she stomps forward toward the camera in alternating steps until her stockinged foot covers the glass: hard cut to black. Immediate extreme face close-up: she curls one finger in a \"come here\" gesture and winks as the camera pushes in fast and stops on her eyes, accented by dark crimson-and-silver graphic flash-cuts.\n\n21.0-27.0s [Gift Drop & White Gloves | Transition Trigger]: (Beat drops out into a pitched-down glitch riser; <crisp wrapping-paper rustle and bright chime sting>) Medium shot, 24mm, glossy black floor. A glossy crimson-and-silver wrapped Christmas gift box drops suddenly onto the floor in front of her. Wearing crisp white gloves on both hands, she crouches down with a surprised smirk, grips the ribbon and lid with her white-gloved hands, and rips the lid open toward the lens, revealing folded crimson-and-fur clothes inside.\n\n27.0-31.5s [Glitch-Zoom Transformation | Phase 1 to Phase 2]: (Rapid glitch-stutter snare roll and warped synth sweep slamming into a heavy bass drop) Her white-gloved hands hold the open gift box wide as a rapid optical glitch-zoom dives straight into the clothes inside with heavy chromatic aberration and torn-print flash frames, slamming into a hard beat-synced glitch cut — emerging instantly in Phase 2 outfit (Christmas crop top, mini skirt, bare midriff with silver navel piercing, reindeer antlers, bright red Rudolph nose, Christmas stockings, bare hands). Prohibit awkward cloth morphing; execute as a crisp glitch-zoom match cut.\n\n31.5-40.5s [Reindeer Persona | Phase 2]: (Full 160 BPM hyperpop synth lead, aggressive glitch-hop drums, and off-beat sleigh bells enter at full energy) Four rapid beat-synced hard cuts from sharply shifted angles (fast half-orbit, snap-zoom, crisp Dutch tilts, hair and pleated skirt whipping with motion): finger heart snapped apart; pointing at the lens and snapping fingers; both hands framing her red nose and antlers; tongue flicking out and pulling right back with one eyebrow raised and an untamed grin.\n\n40.5-48.0s [Tactile Escalation | Phase 2]: (Synth lead drops out, leaving distorted industrial bass and rapid glitch percussion building tension) Fast 180-degree orbit cutting into tight detail inserts: camera sweeps from her reindeer antlers and red nose down to her bare midriff and silver navel piercing, the faux-fur hem of her crop top, swaying pleated skirt, and Christmas stockings reflected on the black floor, locking back onto a tight close-up of her eyes.\n\n48.0-54.0s [Climax Montage | Phase 1 & 2]: (Maximum audio density: layered distorted bass, breakbeat fills, screeching glitch chimes) Ultra-fast beat-synced montage, one image per beat, cycling through crisp black-and-white print look, crimson silhouette on white, crimson halftone, and vivid full-color close-ups: red reindeer nose and eyes, fingertips, white-gloved hands on the gift box, silver navel piercing, Christmas thong and skirt hip line, skin highlights, Christmas stockings, and liquid metallic gift-wrap reflections.\n\n54.0-60.0s [Dead Stop & Blackout | Phase 2]: (All music, drums, and chimes cut dead at 54.0s into tense studio quiet, ending on <one massive sleigh-bell and sub-bass impact> at 60.0s) All graphic overlays and camera motion stop dead. Pure black background, static 50mm close-up, soft white key light. Wearing the reindeer antlers, red nose, and Christmas crop top, she holds steady eye contact, tilts her head slightly, gives a calm, arrogant smile, then extends her open palm slowly toward the lens until it covers the entire frame. Hard cut to black on the final impact.\n\nAVOID: green or extra colors, color tint on skin, CGI or doll-like skin, face drift, unintended wardrobe morphing, warped limbs, extra fingers, continuous strobing, text, subtitles, logos, watermark, vocals or lyrics.",
+          "source": "https://x.com/tirtaVEX/status/2135649154852409727",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-a-change-of-colour",
+      "title": "A change of colour",
+      "creator": "𝗧𝗶𝗿𝘁𝗮 (@tirtaVEX)",
+      "platform": "X",
+      "post": "https://x.com/tirtaVEX/status/2135570188628287609",
+      "url": "https://amusehall.com/videos/x-a-change-of-colour/",
+      "cover": "https://amusehall.com/film-previews/x-a-change-of-colour/ac2778ffe79dc05b.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-28",
+      "likes": 3875,
+      "duration": "0:30",
+      "description": "The camera darts from a dancer to an extreme close-up of her eye. A spray of colour takes over the frame.",
+      "tools": [
+        "Newtake",
+        "WAN 3.0 Prime"
+      ],
+      "aiSource": "https://x.com/tirtaVEX/status/2135570188628287609",
+      "steps": [
+        {
+          "label": "Cut to the beat",
+          "text": "Tirta tested WAN 3.0 Prime on Newtake. The shared direction describes 15 seconds of camera movements, changes of colour and instrumental beats. The upload runs for 30 seconds.",
+          "source": "https://x.com/tirtaVEX/status/2135570188628287609"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The fashion sequence",
+          "kind": "full",
+          "text": "15秒，9:16。\n高端寫實時尚影片 × 超高速前衛音樂錄影帶。\n進一步加速TRIGGER式緊張感的、高密度、高速剪輯的電影級影像。\n無所畏懼的表情、挑釁的目光、充滿攻擊性又帶點玩味的肢體動作、極端的透視效果、超近距離鏡頭運鏡、超高速閃切。\n\n【角色】\n以參考圖 @Image1 的女性為角色基準。\n五官、髮型、眼眸與體型均須與 @Image1 保持完全一致。\n換穿多色撞色 thong 比基尼泳裝（霓虹黃×霓虹綠×熾熱紅×電光藍×黑色的圖形比基尼，設計上帶有細肩帶與金屬色線條）。\n在所有鏡頭中均須維持一致的外貌特徵、比例與比基尼造型。\n嚴禁呈現CG人偶般的質感、形變效果或更換服裝。\n\n【視覺風格】\n以霓虹黃、螢光綠、熾熱紅、電光藍、金屬銀為基調的圖形化實拍空間。\n將大膽的黃、綠、紅、藍單色與撞色背景、扭曲的網格、液態般的反射、破損的印刷紋理、銳利的高光、強烈的色差、正負片反轉以及故障藝術剪影疊加於實拍畫面之上。\n背景與圖形會隨著音樂節拍，幾乎每拍在黃、綠、紅、藍之間切換一次。\n人物的面部與身體須始終保持自然且真實。\n\n【攝影技巧】\n超廣角魚眼鏡頭、極端透視法、劇烈的荷蘭角、急加速推鏡、連續快拍變焦、高速環繞運鏡、連續鞭式搖攝。\n透過窺視鏡頭、用手指彈擊鏡頭、抓握相機等互動式演出手法。\n以臉部特寫為主。\n即使是全身鏡頭，也必須填滿畫面。\n絕不採用靜態拍攝、單調動作或遠距離拍攝。\n\n【閃切】\n配合音樂的重音，大量運用1至3格的超短閃切。\n眼眸特寫、伸出舌頭的瞬間、指尖、比基尼線、肌膚的高光、雙腳、反射光。\n瞬間切換黑白、霓虹黃／綠／紅／藍二值化、多色螢光剪影、負片正片反轉。\n適時穿插鮮明的常規拍攝臉部畫面。\n並非連續閃爍，而是作為銳利的影像強調手法使用。\n\n【0～2秒】\n螢光黃背景。人物保持全彩。\n突然將臉部貼近鏡頭至極近距離。\n透過魚眼鏡頭呈現極端的透視效果。\n一邊瞪視鏡頭，一邊挑起單邊眉毛，輕輕伸出舌頭。\n將食指和中指直指鏡頭。\n手指觸及鏡頭的瞬間，切換為熾熱紅與電光藍的閃切鏡頭。\n\n【2～5秒】\n霓虹綠與金屬銀色的圖形背景。\n大幅扭轉身體，將單腳高高抬起。\n用手指彈擊鏡頭的同時，攝影機劇烈傾斜。\n越過肩膀回頭，露出挑釁般的笑容。\n以超高速閃切穿插比基尼背部、鎖骨與眼眸的畫面。\n\n【5～8秒】\n極度魚眼鏡頭。\n俯視鏡頭的同時，雙腳交替向前踏至鏡頭前。\n當雙腳遮蔽畫面的一瞬間，進行硬切。\n緊接著是臉部的超近距離特寫。\n彎曲手指邊比出「來啊」的手勢邊眨眼。\n鏡頭急速逼近臉部。\n電光藍、熾熱紅與螢光黃的閃切畫面。\n\n【8～11秒】\n配合節拍進行超高速手勢連發。\n用手指比出愛心→立刻拆散。\n指著鏡頭並彈指。\n雙手做出大膽的手勢。\n伸出舌頭又立刻收回去。\n挑起單邊眉毛，露出不羈的笑容。\n每個動作的拍攝角度都劇烈變化，背景在黃、綠、紅、藍之間高速切換。\n高速環繞拍攝、連續快拍變焦、荷蘭角連發。\n頭髮與身體劇烈搖晃。\n\n【11～13秒】\n音樂達到高潮。\n以超高速蒙太奇切換臉龐、眼眸、指尖、比基尼線、雙腿及反射光。\n黑白印刷品風格的畫面。\n黃、綠、紅、藍多色霓虹剪影。\n四色交替的螢光半色調。\n鮮明的全彩臉部特寫。\n節拍與畫面切換幾乎每拍都同步。\n\n【13～15秒】\n視覺特效突然停止。\n黑色背景上呈現鮮明的臉部特寫。\n她凝視鏡頭，微微傾斜頭部。\n流露從容而倨傲的微笑。\n將手掌伸向鏡頭，遮蔽畫面。\n隨著最後的強音，畫面轉暗。\n\n【拍攝・剪輯】\n高端實拍電影風格。\n大膽的透視、張弛有度的動作、細膩的表情變化。\n靜與動的極端對比。\n硬切、匹配剪輯、超高速閃切、高速蒙太奇。\n所有鏡頭中均維持與 {{Mixed 1}} 同一人物的五官、體型及黃綠紅藍多色比基尼裝扮。\n\n【音樂】\nBPM160。\n實驗電子樂、Hyperpop、Glitch Hop、工業貝斯、Breakbeat。\n扭曲的重低音、尖銳的電子音、侵略性的合成器貝斯、銳利有力的鼓點、Glitch音效。\n手勢、鏡頭移動、剪接與視覺特效均與節拍精準同步。\n純器樂。\n無歌唱、對白、旁白或字幕。",
+          "source": "https://x.com/tirtaVEX/status/2135570188628287609",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-dark-butterfly",
+      "title": "Dark Butterfly",
+      "creator": "JOEY",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Fvzu8J3IniE",
+      "url": "https://amusehall.com/videos/yt-dark-butterfly/",
+      "cover": "https://amusehall.com/film-previews/yt-dark-butterfly/51503612954c4542.webp",
+      "posted": "2026-12-17",
+      "checked": "2026-12-28",
+      "likes": 5045,
+      "duration": "10:38",
+      "description": "A young woman arrives in Tokyo to become a model. JOEY and Higgsfield made a trailer for an imaginary film set in 1997. The story includes a fatal fall.",
+      "tools": [
+        "Claude",
+        "Higgsfield",
+        "Muse Video 2",
+        "DaVinci Resolve"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=Fvzu8J3IniE",
+      "steps": [
+        {
+          "label": "Plan the look",
+          "text": "Higgsfield describes giving Claude a set of rules for the camera, light and acting. The first prompt is the template the team used for character cards.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/projects/dark-butterfly"
+        },
+        {
+          "label": "Direct a glance",
+          "text": "In the shortened phone-booth example, the girl tries to sound cheerful for her mother. The third prompt is a casting test. It gives the agency owner a reason to look bored and tells her when to hold the girl’s gaze.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/projects/dark-butterfly"
+        },
+        {
+          "label": "Compare the takes",
+          "text": "The team generated multiple takes in Muse Video 2 and finished the edit in DaVinci Resolve. Higgsfield shows the edit and the sound work at 13:46.",
+          "source": "https://www.youtube.com/watch?v=s2-LIwEI2cQ"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Character card template",
+          "kind": "full",
+          "text": "Model comp card, real photograph: two frames side by side on a seamless white background with soft even studio light. Left frame: head-and-shoulders portrait, <expression>. Right frame: full-length standing pose, head to toe. Same person in both frames with identical face, hair and outfit. <Nationality> <man/woman>, <age>, <build>, <hair>, <facial anatomy>. Wearing <clothes from top to bottom, including shoes>. 1990s modeling agency test shoot on 35mm film, natural skin texture, fine grain. No text, no logos.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/projects/dark-butterfly",
+          "excerpt": false
+        },
+        {
+          "label": "The telephone booth",
+          "kind": "excerpt",
+          "text": "A multi-shot sequence from a 1997 Tokyo night film, the opening of its trailer: a poor girl from the countryside calmly calls her mother from a street phone booth.\n\nLight: only the practical light that is really there: the single cold white-green fluorescent tube in the booth ceiling, red and pink neon from the street smeared by rain on the glass, one orange sodium street lamp; no soft beauty light.\n\nEvery shot is filmed from the shadow side: the camera always stands on the dark side of each face, and the light comes from behind and across the person, so the cheek nearest the lens falls into shadow and only the far cheek, the bridge of the nose and the rim of the eye catch the light; never a flat front-lit face.\n\nLens and camera: a 9.8mm ultra-wide lens held a hand's width from faces; handheld, restless, slightly tilted off level. Film: fast tungsten stock pushed two stops, coarse grain, soft halation around every light.\n\nActing: raw, unperformed naturalism. The cause of her feeling: she is alone and almost broke in Tokyo, and her mother must not worry. How she hides it: a calm, bright voice and a small smile for the phone, while her free hand clutches her last coins. Feelings come out of the body: breath, swallowing, hands, jaw.\n\nThe heroine is the woman in @Image 1: take her face, hair and body, never her clothes. Thick round glasses, uneven bangs, no make-up; a faded denim jacket over a grey sweater.\n\nThe place is a street telephone booth like @Image 2. Use @Image 2 only for the booth's materials, colours and light.\n\nShot 1, 0-2 s. Still macro: her open palm holding three worn coins on a crumpled train ticket, green light falling from beyond her hand.\n\nShot 2, 2-7 s. Inside the booth, close, from her shadow side: her face fills the left of the frame. She holds the receiver with both hands and says calmly, making her voice brighter than she feels: 「お母さん、私は大丈夫。…仕事も、すぐ見つかるから。」 The smile does not reach her eyes; she swallows.\n\nRules. No music, only live sound: rain on the booth roof, the fluorescent hum, her breathing. Every line is spoken on screen, lips moving. No subtitles and no readable text. Nobody looks into the lens. Tokyo, 1997: no mobile phones, no flat screens.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/projects/dark-butterfly",
+          "excerpt": true
+        },
+        {
+          "label": "The casting test",
+          "kind": "full",
+          "text": "A multi-shot sequence from a 1997 Tokyo night film: the owner of a model agency looks the heroine over and tells her she is ordinary.\n\nLight: only the practical light that is really there: a cold green fluorescent tube over the desk, red neon from the street through the window behind her; no soft beauty light.\n\nEvery shot is filmed from the shadow side: the camera stands on the dark side of each face, and the light comes from behind and across the person; never a flat front-lit face.\n\nLens and camera: a 9.8mm ultra-wide lens a hand's width from faces; handheld, restless, slightly tilted off level. Film: fast tungsten stock pushed two stops, coarse grain, soft halation around every light.\n\nActing: raw, unperformed naturalism. The cause of her feeling: she has seen a hundred girls like this one today. How she hides it: a polite, bored half-smile. Feelings come out of the body: smoke, a slow blink, the hand with the cigarette.\n\nThe agency owner is the woman in @Image 1: take her face, hair and body, never her clothes. A silver bob, dark red lipstick, a black high-neck sweater.\n\nShot 1, 0-5 s. Close, from her shadow side: she draws on the cigarette and studies the girl off screen; smoke drifts through the green light. Her eyes stay on the girl.\n\nShot 2, 5-10 s. She points at the girl with the cigarette and says flatly: 「あなたは普通よ。」 She holds the girl's eyes while she speaks and after.\n\nRules. No music, only live sound: the fluorescent hum, traffic outside, the cigarette paper burning. Every line is spoken on screen, lips moving. No subtitles and no readable text. Nobody looks into the lens.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/projects/dark-butterfly",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-cake-at-the-door",
+      "title": "Cake at the door",
+      "creator": "Trixi (@TrixiHQ)",
+      "platform": "X",
+      "post": "https://x.com/TrixiHQ/status/2137258462635835699",
+      "url": "https://amusehall.com/videos/x-cake-at-the-door/",
+      "cover": "https://amusehall.com/film-previews/x-cake-at-the-door/6cbfec38d554a0ce.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 955,
+      "duration": "0:15",
+      "description": "Someone walks in carrying a cake. The couple on the sofa have a few seconds to come up with an explanation, and the cat gets dragged into it.",
+      "tools": [
+        "HappyWan",
+        "MakeUGC"
+      ],
+      "aiSource": "https://x.com/TrixiHQ/status/2137258462635835699",
+      "steps": [
+        {
+          "label": "Plan the reactions",
+          "text": "Trixi used HappyWan on MakeUGC. The instructions pair a reference video with character images and specify the timing of the mother’s reaction, the falling cake and the cat’s final close-up.",
+          "source": "https://x.com/TrixiHQ/status/2137258462635835699"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The surprise visit",
+          "kind": "full",
+          "text": "A 16-second vertical (9:16) stylized 3D animated comedy scene in the look of a high-end family animated feature film: soft rounded volumetric shapes, big expressive eyes, exaggerated cartoon facial acting, detailed fabric and fur textures, warm cinematic lighting, shallow depth of field. Wholesome slapstick family comedy, nothing explicit. Use the REFERENCE VIDEO as the exact template for every movement, gesture, facial expression timing, camera angle, shot order, cut timing and sound. Replace ONLY the young couple (with the characters from Image 1 and Image 2) and the interior. A young couple fakes a dramatic home birth in front of the boyfriend's mother, and the \"newborn\" turns out to be a fat ginger cat; the mother cries with joy, and the cat stays completely unimpressed.\n\nMAIN SUBJECTS\n- Girlfriend (from Image 1): young woman, long wavy lilac-purple hair in a high voluminous ponytail, green eyes, light freckles, warm skin tone. Pink heart-print pajama set: spaghetti-strap crop top with a small bow and drawstring shorts with darker pink trim, thick opaque cotton that stays in place. Fluffy pale-pink slippers. Same appearance in every shot.\n- Boyfriend (from Image 2): young man, dark curly hair, thick dark eyebrows, brown eyes, light stubble. Short-sleeve light-blue striped open-collar shirt, beige chino shorts, tan espadrilles. In the birth scene he wears bright PINK rubber dishwashing gloves.\n- Mother: keep EXACTLY as in the reference video: dark plum-purple bob haircut, green eyes, gold hoop earrings, leopard-print coat, green turtleneck.\n- The cat: keep EXACTLY as in the reference video: fat ginger cat with a flat round face, half-closed sleepy green eyes, permanently bored expression.\n\nLOCATION\nBright Mediterranean-style summer living room in a seaside apartment. Foreground: round woven jute rug on terracotta tile floor. Midground: a cream linen three-seat sofa with sage-green cushions, a soft lilac knitted blanket, a potted olive tree in a clay pot beside it. Background: a large arched window with open wooden shutters showing a calm evening sea and horizon, and an arched doorway on the right leading into a hallway. Window, olive tree and doorway stay readable in every wide shot.\n\nCAMERA AND LOOK\nCopy the reference framing and editing exactly: about 12 quick cuts, each 1-2 seconds, alternating wide shots, medium shots and tight facial close-ups. ONE light source for the whole video: warm golden sunset light through the arched window, soft shadows, gentle warm bounce on faces; the hallway is just a dimmer area in the same warm sunset tone, no second colored light. No harsh contrast, no neon, no heavy color grading. Camera and crew never appear in frame.\n\nCONTINUOUS STORY\n00:00-00:03 | Fake labor, wide shot, static camera. The girlfriend half-lies on the linen sofa, eyes squeezed shut, mouth wide open in a dramatic comedic scream, hugging a sage-green cushion on her belly. The lilac blanket fully covers her from waist to feet like a tent, only her fluffy pink slippers poke out at the end. The boyfriend kneels on the jute rug at the end of the sofa with his head and shoulders hidden under the blanket, playing a doctor delivering a baby. Same repeated motion as the reference.\n00:03-00:04.5 | The mother appears in the arched doorway, eyes closed, dreamy smile, holding a round cake with pink icing and sprinkles on a white plate. She opens her eyes.\n00:04.5-00:05 | Close-up: her eyes go huge, mouth drops open in shock, the plate tilts and the cake slides off and falls to the floor.\n00:05-00:06.5 | Close-up of the girlfriend: wide frightened eyes, she slowly turns her gaze toward the mother and awkwardly pulls the blanket higher over herself.\n00:06.5-00:07.5 | The boyfriend pops up from under the blanket (motion blur as in the reference), curls messy, and raises both hands in PINK rubber gloves palms-forward like a surgeon, frowning, teeth clenched, very serious.\n00:07.5-00:09 | Wide shot: he dives back under the blanket, the girlfriend screams at peak volume; the mother, now a few steps inside the room near the doorway, covers her mouth with both hands; the dropped cake and plate lie on the floor.\n00:09-00:10 | He swings a white swaddled bundle up from under the blanket (fast motion blur), sits on the sofa and tenderly rocks it with eyes closed; ginger fur peeks out of the swaddle.\n00:10-00:10.5 | Reveal: the fat ginger cat is tightly swaddled in white cloth, bored half-closed eyes; the boyfriend beams with a huge proud smile.\n00:10.5-00:12.5 | Close-up of the mother: shock turns into trembling lips, tears roll down, then a crying happy smile; she pulls out a small white knitted baby bonnet with a ribbon.\n00:12.5-00:14 | Medium shot: the mother holds the swaddled cat now wearing the white bonnet, laughing through tears, gazing at it lovingly. Behind her on the sofa: the girlfriend looks confused, the boyfriend smiles.\n00:14-00:15 | She closes her eyes and plants a big kiss on the cat's cheek; the cat squints.\n00:15-00:16 | Final close-up of the cat in the bonnet: half-closed green eyes, flat deadpan \"why me\" face. Blurred in the background, the boyfriend's pink-gloved hand high-fives the girlfriend's hand and they exchange satisfied smirks. Cut on the cat's face.\n\nSOUND\nReproduce the reference video's audio exactly: same sounds, same timing, same voices and reactions, synced to the same actions (the screams, the cake falling, the reveal, the crying laugh, the kiss, the high-five).\n\nESSENTIAL CONTINUITY\nShot order, actions, gestures and timing match the reference video 1:1. The girlfriend stays on the sofa, covered by the lilac blanket from waist to feet, the whole time. The boyfriend wears the pink rubber gloves from his first pop-up to the end. The cat appears ONLY at the reveal and is the same cat in every shot. The cake falls once and stays on the floor. The mother's outfit and the couple's outfits never change. Same sunset light, same room in every shot. Preserve the faces, hair, outfits and footwear of all characters throughout.\n\nNo extra characters, duplicated people, changing outfits, real human baby, teleportation, slow motion, captions, subtitles, watermarks, logos, text on screen, recording interface.",
+          "source": "https://x.com/TrixiHQ/status/2137258462635835699",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-less-mean-more-light",
+      "title": "Less Mean, More Light",
+      "creator": "星星AI (@XinWEN2001)",
+      "platform": "X",
+      "post": "https://x.com/XinWEN2001/status/2136444926254563384",
+      "url": "https://amusehall.com/videos/x-less-mean-more-light/",
+      "cover": "https://amusehall.com/film-previews/x-less-mean-more-light/235fe5597a4d5074.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-28",
+      "likes": 879,
+      "duration": "0:46",
+      "description": "A woman brushing her teeth plunges through a blue void. By the time she reaches the train, other people’s words have taken on a weight of their own.",
+      "tools": [
+        "Midjourney",
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://x.com/XinWEN2001/status/2136444926254563384",
+      "steps": [
+        {
+          "label": "Paint the morning",
+          "text": "星星AI made the stills in Midjourney and animated them in Kling 4.5 Preview.",
+          "source": "https://x.com/XinWEN2001/status/2136444926254563384"
+        },
+        {
+          "label": "Outline the figure",
+          "text": "The creator’s reference prompt places a bright orange-red edge along her shoulder and hair against a blue background. It describes one still.",
+          "source": "https://x.com/XinWEN2001/status/2136654527680192800"
+        },
+        {
+          "label": "Read the breakdown",
+          "text": "The creator links a longer account of the idea, reference art and animation.",
+          "source": "https://x.com/XinWEN2001/status/2136802299020472450"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The morning still",
+          "kind": "full",
+          "text": "Stylized 2.5D painterly 3D animation film still, extreme wide-angle dynamic close-up of a 22-year-old East Asian young woman in a loose cream-white shirt brushing her teeth energetically with white toothpaste foam around her mouth, eyes wide and bright with morning determination, leaning slightly toward the right, standing at a floating partial tiled bathroom wall and ceramic sink suspended inside a vast deep hazy teal-blue surreal void with faint drifting silhouettes of city furniture in the background, dramatic vivid crimson-orange rim light on her shoulder and messy dark hair, rough oil and gouache impasto brushstrokes, expressive hand-painted texture",
+          "source": "https://x.com/XinWEN2001/status/2136654527680192800",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-a-new-speaker",
+      "title": "A new speaker",
+      "creator": "Simone Canc (@simonecanciello)",
+      "platform": "X",
+      "post": "https://x.com/simonecanciello/status/2135472070762942931",
+      "url": "https://amusehall.com/videos/x-a-new-speaker/",
+      "cover": "https://amusehall.com/film-previews/x-a-new-speaker/2b231f6aa004a698.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-28",
+      "likes": 812,
+      "duration": "0:20",
+      "description": "A woman in blue looks into the camera and taps her chest as she speaks. Simone Canc shows how to transfer the gestures of a reference performance to a new speaker.",
+      "tools": [
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/simonecanciello/status/2135472070762942931",
+      "steps": [
+        {
+          "label": "Make six views",
+          "text": "The first instruction asks for front, side and back views at two distances.",
+          "source": "https://x.com/simonecanciello/status/2135472070762942931"
+        },
+        {
+          "label": "Keep the rhythm",
+          "text": "The Muse Video 2 template asks for the original pauses, room sound and gestures to survive a change of speaker. The creator leaves a placeholder for the new script.",
+          "source": "https://x.com/simonecanciello/status/2135472070762942931"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Character sheet",
+          "kind": "full",
+          "text": "Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + super close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details trom the reterence.\nClean gray background, consistent and natural lighting.",
+          "source": "https://x.com/simonecanciello/status/2135472070762942931",
+          "excerpt": false
+        },
+        {
+          "label": "Performance template",
+          "kind": "full",
+          "text": "Replace the person in {video} with the person in {image}. Strictly preserve their facial features, body proportions, hairstyle, clothing, and hands throughout the entire video.\n\nKeep the same movements, camera quality, lighting, background, facial expressions, and hand gestures.\n\nMatch the original speaker’s vocal tone, accent, energy, and conversational rhythm. Make the voice extremely realistic with natural breathing, subtle pitch variations, spontaneous pauses, emotional emphasis, and human imperfections. Avoid robotic delivery or overly polished speech.\n\nPreserve authentic iPhone microphone quality, background sounds, environmental ambience, subtle mouth sounds, clothing rustles, and realistic microphone imperfections.\n\nMake the person expressive and spontaneous, with natural blinking, eyebrow movements, subtle changes in eye contact, and hand gestures synchronized with speech.\n\nRemove ALL on-screen text. NO subtitles, NO captions, NO text overlays at any point.\n\nReplace the original speech with this EXACT script, word for word. Pronounce every word clearly with natural conversational pacing and precise lip sync. Do not skip, change, rush, or cut off any words. Make sure the entire script is spoken.\n\n{script}.",
+          "source": "https://x.com/simonecanciello/status/2135472070762942931",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-no-vacancy",
+      "title": "2 AM",
+      "creator": "Hayden Bleasel (@haydenbleasel)",
+      "platform": "X",
+      "post": "https://x.com/haydenbleasel/status/2136885292489679076",
+      "url": "https://amusehall.com/videos/x-no-vacancy/",
+      "cover": "https://amusehall.com/film-previews/x-no-vacancy/99e91aed6aef51cc.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-28",
+      "likes": 574,
+      "duration": "0:20",
+      "description": "Through the rain, the motel sign is a red blur. A single sweep of the wipers gives the driver just enough time to read it.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "C++",
+        "Metal"
+      ],
+      "aiSource": "https://x.com/haydenbleasel/status/2136885292489679076",
+      "steps": [
+        {
+          "label": "Begin with a wet windshield",
+          "text": "Hayden Bleasel says Astra wrote a renderer in C++ and Metal and simulated six seconds of rain before the first frame.",
+          "source": "https://x.com/haydenbleasel/status/2136885292489679076"
+        },
+        {
+          "label": "Set a reading window",
+          "text": "The prompt asks for the sign to be legible for just a second. Bleasel says the neon stays on the whole time.",
+          "source": "https://x.com/haydenbleasel/status/2136885304602837250"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Rain on the windshield",
+          "kind": "full",
+          "text": "Can you render a 20-second film from the driver’s seat of a car parked outside a motel at 2am in a downpour? The neon sign is just a red blur through the windshield. The wipers sweep once and for a second I can read NO VACANCY. Then the letters melt back into the rain.\n\nBuild your own GPU renderer in C++ or Rust. Spend six hours making the water and light look as real as possible. Give me the finished film as an MP4 with sound.",
+          "source": "https://x.com/haydenbleasel/status/2136885304602837250",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-signal-peak-frames",
+      "title": "Signal",
+      "creator": "Peak Frames",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+      "url": "https://amusehall.com/videos/yt-signal-peak-frames/",
+      "cover": "https://amusehall.com/film-previews/yt-signal-peak-frames/b122e2deb5cc74a3.webp",
+      "posted": "2026-12-20",
+      "checked": "2026-12-28",
+      "likes": 2277,
+      "duration": "9:29",
+      "description": "An astronaut climbs a ridge on a grey planet. Peak Frames shares five image prompts, from a character sheet to the view through the visor. The film starts at 0:33.",
+      "tools": [
+        "Nano Banana 3",
+        "HappyWan",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+      "steps": [
+        {
+          "label": "Design the landscape",
+          "text": "Peak Frames used Nano Banana 3 to make the astronaut, the empty plain and the view from the ridge. The walking shot then draws on both the character sheet and the location.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw"
+        },
+        {
+          "label": "Move in for the close-up",
+          "text": "The next prompt keeps the same astronaut but shows the face through the helmet. Peak Frames used HappyWan for motion and CapCut Web for the edit. The five prompts cover still images.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Astronaut reference",
+          "kind": "full",
+          "text": "Character reference sheet of one male astronaut, about 40 years old, shown three times side by side on a plain light grey background: front view, three-quarter view, side profile. He wears a rounded white space helmet with a wide, perfectly clear glass front and a small unlit lamp on each side, so his whole face is clearly visible through the glass with only faint reflections. Short dark hair, trimmed dark beard, warm brown eyes, olive skin, a small scar through his left eyebrow, calm focused expression. White and light grey surface suit with two burnt orange stripes on each upper arm, a blank round patch on the left chest with no writing, a chest control panel with small lights, white gloves, white boots. The same person, the same helmet and the same suit in all three views. Photorealistic, soft even studio light, cinematic film still quality. No text, no letters, no logos. 16:9.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+          "excerpt": false
+        },
+        {
+          "label": "The plain",
+          "kind": "full",
+          "text": "Photorealistic cinematic wide shot of an empty alien planet in the late afternoon. A barren plain of grey dust and dark blue-grey rocks leading up to one long, steep, rocky hill that fills the right side of the frame, its crest sharp against the sky. A pale violet sky, a small white sun low on the left, two large pale moons low over the horizon on the right. A small white landing craft far behind on the plain. No plants, no water, no life of any kind. Cold, silent, desolate. Anamorphic lens look, cool grey and violet grade, fine film grain. No people, no text, no logos. 16:9.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+          "excerpt": false
+        },
+        {
+          "label": "The valley",
+          "kind": "full",
+          "text": "Photorealistic cinematic extreme wide shot from the top of a rocky crest looking down into a vast green valley on an alien planet. Endless soft green grass moving gently in the wind in waves, a winding silver river through the middle, light mist low over the grass, small young trees with thin trunks and fresh green leaves scattered across the slopes. A pale violet sky, a warm low sun on the left, two large pale moons on the right. No animals, no creatures, no birds, only plants. Fresh, alive, peaceful, breathtaking. Anamorphic lens look, warm gold and green grade, fine film grain. No people, no buildings, no text. 16:9.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+          "excerpt": false
+        },
+        {
+          "label": "First wide shot",
+          "kind": "full",
+          "text": "Extreme wide shot of the same barren alien plain and long rocky hill from the location reference. The same astronaut from the character reference walks up the slope of the hill, seen from behind, small in the frame on the lower right third, a line of boot prints behind him leading back to the distant landing craft. The small white sun low on the left, two pale moons low on the right in the pale violet sky. Grey, empty, silent. Cinematic, anamorphic look, fine film grain. No text. 16:9.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+          "excerpt": false
+        },
+        {
+          "label": "Close-up",
+          "kind": "full",
+          "text": "Front view close-up of the same man from the character reference walking uphill straight toward the camera. Helmet on, his whole face clearly visible through the perfectly clear glass front with only faint reflections, the whole helmet inside the middle of the frame. Tired, mouth closed, slight sweat on his forehead, a faint trace of breath fog at the bottom edge of the glass. Low cold sunlight from the right side of the frame. Behind him, softly blurred, the grey rocky slope falling away to the empty plain under a pale violet sky. The same face, beard, scar, helmet and suit as the reference. Cinematic film still, 85mm, shallow depth of field, fine film grain. No text, no distorted features. 16:9.",
+          "source": "https://www.youtube.com/watch?v=Hvgdfnoe4zw",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-gatotkaca-charge",
+      "title": "Gatotkaca’s charge",
+      "creator": "NickStick",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=Bta5D3D4jcY",
+      "url": "https://amusehall.com/videos/yt-gatotkaca-charge/",
+      "cover": "https://amusehall.com/film-previews/yt-gatotkaca-charge/9e46392182291ebb.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-28",
+      "likes": 861,
+      "duration": "10:17",
+      "description": "A fighter charges through the ranks toward a giant. NickStick explains how to show the ground between them. The opening comparison includes a piece of the 12-second shot.",
+      "tools": [
+        "Claude",
+        "ChatGPT",
+        "GPT 6.3 Astra",
+        "Kling 4.5",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=Bta5D3D4jcY",
+      "steps": [
+        {
+          "label": "Study the drawing",
+          "text": "NickStick had Claude study drawing tutorials for Gatotkaca. The artist used ChatGPT for sketching and corrections and Kling 4.5 on Higgsfield for movement.",
+          "source": "https://www.youtube.com/watch?v=Bta5D3D4jcY"
+        },
+        {
+          "label": "Draw four poses",
+          "text": "The creator shares the staging portion of a prompt for four drawings. The camera stays behind the fighter through his leap, wind-up, punch and release.",
+          "source": "https://higgsfield.ai/@bangnikas/blogs/learn-sketch-then-kling-4-5-my-hand-drawn-a-i-anime-workflow-prompts"
+        },
+        {
+          "label": "Keep the giant in view",
+          "text": "An earlier test made the giant appear too close too soon. The second prompt describes how much of the frame the giant should fill as the fighter runs toward him.",
+          "source": "https://higgsfield.ai/@bangnikas/blogs/learn-sketch-then-kling-4-5-my-hand-drawn-a-i-anime-workflow-prompts"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Four poses for the punch",
+          "kind": "excerpt",
+          "text": "STAGING RULE FOR ALL FOUR PANELS: the same camera behind and a little to the left of him, seeing his back in three-quarter view, horizon tilted slightly. He is always at lower left and always moves toward upper right. The ogre's head is always at upper right, facing LEFT toward him, the same head at the same angle. Only sizes and poses change. One single line of action runs from lower left to upper right. It must read instantly as a silhouette.\n\n\n\nPanel 1, LEAP: he pushes off the end of the grey shoulder at lower left, body one long stretched stroke, leading toward the ogre's head, which already looms at the upper right, half of it out of frame, eye turning to him.\n\n\n\nPanel 2, WIND-UP: closer. His body is bent back like a bow, the right fist pulled far behind him at lower left, large near the lens; left arm points at the jaw. A clear empty gap of pale fog lies between him and the jaw.\n\n\n\nPanel 3, CONTACT: the bow has snapped the other way. Hips, shoulder and arm make one straight diagonal; the fist is sunk in the left side of the ogre's jaw; the cheek is dented around it; the head has only begun to tilt. The biggest, simplest, blackest drawing of the four.\n\n\n\nPanel 4, RELEASE: camera has not moved. The ogre's head is thrown away to the upper right, neck stretched, torn into long smears along the same diagonal, a tusk flying off. He hangs at lower left with his arm fully extended past the hit, sash whipping forward past him; the space where the head was is now empty pale fog.",
+          "source": "https://higgsfield.ai/@bangnikas/blogs/learn-sketch-then-kling-4-5-my-hand-drawn-a-i-anime-workflow-prompts",
+          "excerpt": true
+        },
+        {
+          "label": "The run toward the giant",
+          "kind": "full",
+          "text": "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only stone cracking, torn wind, fast bare footfalls, shouts and clattering spears, one huge ground-shaking slam, then one deep heavy impact with cracking bone and a rush of wind. Nobody speaks.\n\n\n\nONE SHOT, no cuts: a single continuous 12-second shot from a raw hand-drawn 2D anime film. The first picture comes alive and the shot ends exactly on the last picture. GATOTKACA: warm brown skin, black hair crescent, thin black moustache, black vest, dark brown sash with two long tails, wrapped wrists and ankles, barefoot, unarmed. Far away in cold fog: a mountain-sized grey OGRE, wild black hair, two tusks. He travels left to right and upward, the ogre stays ahead on the right. Pale overcast fog throughout.\n\n\n\nDISTANCE. The ogre starts a long way off and the whole distance is crossed on screen. From the first second until the hand lands, the ogre is always in view at the upper right, never hidden by soldiers, smoke or a close-up, and it grows steadily without a jump: palm-sized, then as tall as half the picture, then too tall for the picture.\n\n\n\n0-0.4s: Camera on the stone floor by his giant foot. He sinks lower, cracks run past the lens.\n\n\n\n0.4-1.2s: He snaps forward. The terrace bursts into big sharp slabs behind him. The camera is dragged off the ground and chases close behind him.\n\n\n\n1.2-3.2s: He ploughs through the army at tremendous speed. Soldiers, spears, chariots and banners are thrown aside left and right, low in the picture, below the horizon. Above their heads the ogre keeps growing, from palm-sized to half the height of the picture, pale fog slowly giving way to dark grey.\n\n\n\n3.2-4.4s: He breaks out of the last row of soldiers onto wide empty ground; the army falls away behind him. He runs into the ogre's shadow. The camera, still behind him, tilts up along legs like towers, a belly like a cliff, up to the head high in the fog. He is tiny below it.\n\n\n\n4.4-5.4s: The ogre looks down and swings one arm. The open hand starts high and far beside its shoulder, comes down along the arm, grows bigger and bigger and slams flat into the ground just ahead of him. The ground jumps, slabs and dust fly.\n\n\n\n5.4-6.2s: He leaps over the fingers, rolls once across the back of the hand and lands running on the wrist. The arm rises with him on it, leading straight up to the shoulder and the head.\n\n\n\n6.2-8s: He sprints up the arm, five long strides every second, the ground far below racing backward in smears. The camera is behind his left shoulder and from here on stays there. The head, black hair and tusk rush closer at the upper right, facing left toward him.\n\n\n\n8-8.9s: Without stopping, the last stride becomes the take-off, straight at the head. In the air his body bends back like a bow, left arm pointing at the jaw, right fist pulled far behind him, huge in the near foreground at lower left.\n\n\n\n8.9-9.2s: Hips, shoulder, then the right arm whip forward past the lens in one long smear, along one straight diagonal from lower left to upper right. One punch, one arm.\n\n\n\n9.2-9.9s: Contact. The fist is sunk in the left side of the jaw, back and arm one straight line; the cheek caves in around it, the camera stops dead and shakes hard.\n\n\n\n9.9-10.7s: The head is flung away to the upper right in long torn smears, a tusk snaps off and flies the same way.\n\n\n\n10.7-12s: The head is small and far at the upper right corner. He hangs at lower left with the arm still stretched, hair and sash whipping past him. Empty pale fog where the head was.\n\n\n\nSPEED. The same fierce speed from the take-off to the punch; it never drops. Fluid full animation, a new drawing on every frame, no held poses, no slow motion, no pause in the air.\n\n\n\nLOOK. From the first second to the last the same hand as the last picture: scratchy torn dry-brush ink, contours that break open, flat dull patches, large empty fog. Limbs stretch toward the lens, fast shapes smear into torn brush strokes without outline; hair and cloth follow late, in arcs. Debris is a few big plain sharp slabs. Cold greys; only skin is warm. The ogre's head is drawn as roughly as the rest, a few torn strokes, half lost in hair and fog, never a clean detailed face. No clean outlines, no flat side view, no close-up of his face, no text, no glow, no energy aura, no white rings, no flash frames, no 3D look, no blood.",
+          "source": "https://higgsfield.ai/@bangnikas/blogs/learn-sketch-then-kling-4-5-my-hand-drawn-a-i-anime-workflow-prompts",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-one-take-host",
+      "title": "Closer to the camera",
+      "creator": "Lonely (@Lonely__MH)",
+      "platform": "X",
+      "post": "https://x.com/Lonely__MH/status/2135986361538887834",
+      "url": "https://amusehall.com/videos/x-one-take-host/",
+      "cover": "https://amusehall.com/film-previews/x-one-take-host/dbc88a9c6d4a086f.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-28",
+      "likes": 366,
+      "duration": "0:38",
+      "description": "A presenter leans in until her face almost fills the screen, then sits back to address the chat. The creator shares a template with spaces for dialogue and timing.",
+      "tools": [
+        "HappyWan"
+      ],
+      "aiSource": "https://x.com/Lonely__MH/status/2135986361538887834",
+      "steps": [
+        {
+          "label": "Start with one picture",
+          "text": "Lonely gave HappyWan a picture and a script. The creator says the model generated the voice, lip movements and expressions together, without a reference performance or a recorded voice.",
+          "source": "https://x.com/Lonely__MH/status/2135986361538887834"
+        },
+        {
+          "label": "Plan the gestures",
+          "text": "The template pairs each line with an expression and gives the lean a time window. It leaves the final lines for the user to supply.",
+          "source": "https://x.com/Lonely__MH/status/2135986364223201590"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Presenter template",
+          "kind": "full",
+          "text": "【基础设置】\n@图1 为首帧，竖屏 9:16，【时长】秒，单个连续镜头，全程不切镜\n\n【人物】\n【年龄 / 发型 / 服装 / 配饰】，坐在桌前对着手机直播\n全程同一张脸、同一套衣服、同一个发型，配饰位置不变\n\n【场景与镜头】\n【场景】，暖色室内光，主光从侧前方打来\n手机前置镜头视角，固定机位，只允许轻微手持晃动\n浅景深，背景【圣诞树 / 灯串 / 书架】柔和虚化\n\n【真实感】\n皮肤有真实纹理和细小瑕疵，不磨皮、不塑料感\n自然眨眼，说话带呼吸、停顿和语气词，偶尔笑场\n视线大部分看镜头，偶尔瞟一眼屏幕上的弹幕\n手部动作自然，手指数量正确、不粘连\n\n【分镜】每段写清：时间 + 台词 + 表情 + 动作，上一段结束的姿势就是下一段开始的姿势\n0-2s   开场：开播前的小动作（哼歌 / 整理头发），抬眼看到镜头，笑一下\n2-7s   钩子：一句抓人的开场白，配一个表情（挑眉 / 歪头）\n7-12s  拉近：身体前倾凑近镜头，脸部大特写，说一句互动台词\n12-30s 正题：读弹幕、欢迎新人、感谢礼物，每句配一个手势\n30-40s 收尾：坐回原位，温柔看镜头说结束语，微笑停住\n\n【声音】\n【年龄 / 性别 / 声线】，语速 4-5 字每秒，口型和台词逐字对上\n保留轻微房间混响，不加背景音乐、不加音效\n\n【禁止】\n画面中不出现任何文字、字幕、水印、logo\n人物不变脸、不换衣服，不出现第二个人",
+          "source": "https://x.com/Lonely__MH/status/2135986364223201590",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-pizza-by-air",
+      "title": "Pizza by air",
+      "creator": "K (@ChillaiKalan__)",
+      "platform": "X",
+      "post": "https://x.com/ChillaiKalan__/status/2137088787801133057",
+      "url": "https://amusehall.com/videos/x-pizza-by-air/",
+      "cover": "https://amusehall.com/film-previews/x-pizza-by-air/0162e24cec6c194a.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 336,
+      "duration": "0:30",
+      "description": "A man steps outside to collect his pizza. A helicopter is already descending toward the lawn.",
+      "tools": [
+        "Seedance 2.6",
+        "Higgsfield"
+      ],
+      "aiSource": "https://x.com/ChillaiKalan__/status/2137088787801133057",
+      "steps": [
+        {
+          "label": "Stay with the customer",
+          "text": "K used Seedance 2.6 on Higgsfield. The prompt divides a single moving shot into six five-second beats and specifies who carries the pizza at each handoff.",
+          "source": "https://x.com/ChillaiKalan__/status/2137088787801133057"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "One continuous take",
+          "kind": "full",
+          "text": "Duration: Exactly 30 seconds\nAspect Ratio: 16:9\nGenre: Action Comedy\nStyle: Ultra-photorealistic live-action Hollywood comedy\nCamera: One uninterrupted continuous take. No cuts, no transitions, no time jumps.\n\nCHARACTER LOCK\n\nThe Customer: A 33-year-old European man with messy brown hair, a short beard, wearing a grey hoodie, black sweatpants, and slippers. He looks relaxed and slightly sleepy.\n\nThe Delivery Driver: A 28-year-old European man with short dark hair, wearing a bright red delivery uniform, black trousers, and a matching helmet. He carries a small insulated pizza bag.\n\nThe Helicopter Crew: Two adult European men in dark tactical-style flight uniforms and helmets. They behave professionally.\n\nENVIRONMENT LOCK\n\nA peaceful European suburban neighbourhood during the afternoon. A modern two-storey house with a small front garden, driveway, green lawn, and parked family car.\n\nA quiet residential street with neighbouring houses and trees.\n\nCAMERA AND CINEMATOGRAPHY\n\nUse a realistic 35mm lens.\n\nStart with the camera tracking the customer as he walks out of his front door toward the driveway.\n\nAs the delivery arrives, smoothly move around the customer to reveal the enormous helicopter approaching in the background.\n\nKeep all characters and the helicopter visible in the same continuous shot.\n\nRealistic helicopter scale, rotor movement, wind physics, and cinematic natural lighting.\n\nACTION TIMELINE\n\n00:00–00:05 — The Order\n\nThe customer stands outside his house checking his phone.\n\nHe looks at the delivery notification.\n\nCustomer: \"Finally. My pizza is here.\"\n\nHe opens the front gate.\n\n00:05–00:10 — The Arrival\n\nA powerful helicopter sound suddenly fills the neighbourhood.\n\nThe customer looks up.\n\nA large helicopter appears over the nearby trees and approaches the open field beside his house.\n\nThe customer looks confused.\n\n00:10–00:15 — The Operation\n\nThe helicopter lands in the nearby field, creating a powerful gust of wind.\n\nTwo crew members step out and stand beside the aircraft.\n\nThe delivery driver walks toward the customer carrying a small pizza bag.\n\nDriver: \"Delivery for number 24?\"\n\n00:15–00:20 — The Confusion\n\nThe customer looks at the helicopter.\n\nCustomer: \"You used a helicopter... for a pizza?\"\n\nThe driver checks his phone.\n\nDriver: \"Express delivery, sir.\"\n\n00:20–00:25 — The Payment\n\nThe customer takes the pizza bag.\n\nCustomer: \"How much?\"\n\nThe driver looks serious.\n\nDriver: \"That'll be 18 euros.\"\n\n00:25–00:30 — The Final Twist\n\nThe customer takes out his wallet.\n\nCustomer: \"For the pizza?\"\n\nThe driver points toward the helicopter.\n\nDriver: \"No. The pizza was free. That's the helicopter fee.\"\n\nThe customer looks at the aircraft in disbelief.\n\nEnd with the helicopter crew calmly giving him a thumbs-up.\n\nSOUND DESIGN\n\n- Quiet suburban ambience.\n- Phone notification.\n- Helicopter engine and rotor sounds.\n- Strong wind blowing trees and clothing.\n- Footsteps on the driveway.\n- Pizza bag movement.\n- Natural dialogue with accurate lip synchronization.\n- Dramatic action music during helicopter arrival.\n- Comedic musical sting on the final line.\n\nVISUAL QUALITY\n\nUltra-photorealistic live-action cinema, realistic helicopter physics, detailed suburban European architecture, natural clothing movement, realistic wind interaction, believable human reactions, cinematic lighting, and Hollywood-level production quality.\n\nThe helicopter must look physically realistic and must not hover impossibly close to the house or cause dangerous destruction.\n\nSTRICT CONTINUITY RULES\n\n- Exactly 30 seconds.\n- One uninterrupted continuous camera take.\n- No cuts or transitions.\n- All characters maintain identical appearances.\n- The same helicopter remains visible after landing.\n- The delivery driver carries the same small pizza bag.\n- The customer receives the bag naturally.\n- Wind must affect trees and clothing realistically.",
+          "source": "https://x.com/ChillaiKalan__/status/2137088787801133057",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "yt-mage-duel",
       "title": "Gold against water",
       "creator": "Higgsfield Animation",
@@ -3258,6 +3753,392 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "yt-before-the-cell-games",
+      "title": "Before the Cell Games",
+      "creator": "LemART",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=I_Yf-epAa8w",
+      "url": "https://amusehall.com/videos/yt-before-the-cell-games/",
+      "cover": "https://amusehall.com/film-previews/yt-before-the-cell-games/fe8a5f153303b35d.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-28",
+      "likes": 26131,
+      "duration": "6:34",
+      "description": "Cell is waiting for his tournament to start when Broly arrives early. LemART explains how the punches in this fan film got their timing and sound.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "CapCut",
+        "Real-ESRGAN",
+        "FL Studio",
+        "FFmpeg",
+        "OpenCV"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=I_Yf-epAa8w",
+      "steps": [
+        {
+          "label": "Choose the takes",
+          "text": "LemART wrote the story and planned each shot, then generated several versions in Kling and picked the performances that matched the plan.",
+          "source": "https://www.youtube.com/watch?v=I_Yf-epAa8w"
+        },
+        {
+          "label": "Time the blows",
+          "text": "LemART timed the cuts in CapCut, sharpened the pictures with Real-ESRGAN and used FFmpeg and Python scripts with OpenCV to add light and impact frames.",
+          "source": "https://www.youtube.com/watch?v=I_Yf-epAa8w"
+        },
+        {
+          "label": "Mix each hit",
+          "text": "LemART designed the sounds, edited the music and mixed the track in FL Studio.",
+          "source": "https://www.youtube.com/watch?v=I_Yf-epAa8w"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-lets-dance",
+      "title": "Let’s dance",
+      "creator": "三木真黒 (@highighig)",
+      "platform": "X",
+      "post": "https://x.com/highighig/status/2135337357603983507",
+      "url": "https://amusehall.com/videos/x-lets-dance/",
+      "cover": "https://amusehall.com/film-previews/x-lets-dance/de5d0b0e4412c817.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-28",
+      "likes": 18984,
+      "duration": "0:15",
+      "description": "A dancer frames her face with her hands while blocks of bright colour flash in time with the music.",
+      "tools": [
+        "Grok Imagine"
+      ],
+      "aiSource": "https://x.com/highighig/status/2135337357603983507",
+      "steps": [
+        {
+          "label": "Create the dance",
+          "text": "The creator credits Grok Imagine for this clip.",
+          "source": "https://x.com/highighig/status/2135337357603983507"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-the-haircut",
+      "title": "The haircut",
+      "creator": "Buzzcut Seiyuu (@Buzzcut_seiyuu)",
+      "platform": "X",
+      "post": "https://x.com/Buzzcut_seiyuu/status/2136272781360894419",
+      "url": "https://amusehall.com/videos/x-the-haircut/",
+      "cover": "https://amusehall.com/film-previews/x-the-haircut/407bcd4d6ba2203f.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-28",
+      "likes": 1992,
+      "duration": "0:44",
+      "description": "Money changes hands and a prison haircut begins. Buzzcut Seiyuu animates a scene from Stone Ocean that the creator missed in the adaptation.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://x.com/Buzzcut_seiyuu/status/2136272781360894419",
+      "steps": [
+        {
+          "label": "Revisit the scene",
+          "text": "Buzzcut Seiyuu credits Kling 4.5 Preview for the fan animation.",
+          "source": "https://x.com/Buzzcut_seiyuu/status/2136272781360894419"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-the-lantern-keeper",
+      "title": "The Lantern Keeper",
+      "creator": "AI Vision",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=MdJGq0wXDQY",
+      "url": "https://amusehall.com/videos/yt-the-lantern-keeper/",
+      "cover": "https://amusehall.com/film-previews/yt-the-lantern-keeper/93295b888e5f9c90.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-28",
+      "likes": 1305,
+      "duration": "8:43",
+      "description": "A man kneels to speak to a child on a snowy bridge. Between them, a lantern casts a circle of warm light. AI Vision shows the finished film at 7:18.",
+      "tools": [
+        "Nano Banana 3",
+        "Kling 4.5 Preview",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=MdJGq0wXDQY",
+      "steps": [
+        {
+          "label": "Prepare the characters",
+          "text": "At 1:55 AI Vision makes the reference image in Nano Banana 3, then masks a small area to change just that part.",
+          "source": "https://www.youtube.com/watch?v=MdJGq0wXDQY"
+        },
+        {
+          "label": "Plan one long take",
+          "text": "AI Vision describes a 45-second shot with a slow camera pullback, dialogue and sound. The creator tests the scene at 480p before generating the 1080p version in Kling on CapCut Web.",
+          "source": "https://www.youtube.com/watch?v=MdJGq0wXDQY"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-venus-saturn",
+      "title": "Sailor Venus vs Sailor Saturn",
+      "creator": "Choybokk",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=lE0vKMn3zOI",
+      "url": "https://amusehall.com/videos/yt-venus-saturn/",
+      "cover": "https://amusehall.com/film-previews/yt-venus-saturn/8dfce63a220edc33.webp",
+      "posted": "2026-12-21",
+      "checked": "2026-12-28",
+      "likes": 930,
+      "duration": "1:33",
+      "description": "Two streaks of gold and violet meet above a rooftop. Choybokk sets the duel against black-and-white drawings.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=lE0vKMn3zOI",
+      "steps": [
+        {
+          "label": "Animate the duel",
+          "text": "Choybokk credits Kling 4.5 Preview in the title. The description also mentions ChatGPT without explaining its role.",
+          "source": "https://www.youtube.com/watch?v=lE0vKMn3zOI"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-mint-tea-on-mars",
+      "title": "Mint tea on Mars",
+      "creator": "Dripz 🍃 (@0xDripz)",
+      "platform": "X",
+      "post": "https://x.com/0xDripz/status/2137110809335538133",
+      "url": "https://amusehall.com/videos/x-mint-tea-on-mars/",
+      "cover": "https://amusehall.com/film-previews/x-mint-tea-on-mars/3d54878490ac8bf1.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 362,
+      "duration": "0:20",
+      "description": "An astronaut crawls up a red dune to find out where she has landed. The opening seconds show the chat that produced the film.",
+      "tools": [
+        "Claude",
+        "ElevenCreative",
+        "Seedance 2.6 Flash"
+      ],
+      "aiSource": "https://x.com/0xDripz/status/2137110809335538133",
+      "steps": [
+        {
+          "label": "Work from text",
+          "text": "Dripz connected Claude to ElevenCreative and generated the 15-second scene with Seedance 2.6 Flash at 720p. The model supplied the sound.",
+          "source": "https://x.com/0xDripz/status/2137110809335538133"
+        },
+        {
+          "label": "Revise the same scene",
+          "text": "When the first attempt failed, the creator had Claude revise the prompt inside the existing project and run it again.",
+          "source": "https://x.com/0xDripz/status/2137110809335538133"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-beside-the-phone-box",
+      "title": "Beside the phone box",
+      "creator": "Zarah (@Ho_Neyy_)",
+      "platform": "X",
+      "post": "https://x.com/Ho_Neyy_/status/2137120585289490498",
+      "url": "https://amusehall.com/videos/x-beside-the-phone-box/",
+      "cover": "https://amusehall.com/film-previews/x-beside-the-phone-box/2d86fd8f2e2672e5.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 360,
+      "duration": "0:12",
+      "description": "A woman in a black dress walks along a rain-slick London street. A red phone box stays in view as the camera backs away.",
+      "tools": [
+        "Seedance 2.6",
+        "CapCut"
+      ],
+      "aiSource": "https://x.com/Ho_Neyy_/status/2137120585289490498",
+      "steps": [
+        {
+          "label": "Plan the outfit",
+          "text": "Zarah prepared front, back and close-up views, chose velvet and white satin, and made a six-frame storyboard before writing the prompt.",
+          "source": "https://x.com/Ho_Neyy_/status/2137123098100957616"
+        },
+        {
+          "label": "Plan one moving shot",
+          "text": "Zarah asked Seedance 2.6 for a glance over the shoulder, a walk past the phone box, a spin and a final close-up. The creator added sound after finishing the 12-second shot.",
+          "source": "https://x.com/Ho_Neyy_/status/2137121199398498435"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-teeth-of-gold",
+      "title": "Teeth of Gold",
+      "creator": "Mey Basman",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=5RPTrrLOFTc",
+      "url": "https://amusehall.com/videos/yt-teeth-of-gold/",
+      "cover": "https://amusehall.com/film-previews/yt-teeth-of-gold/356c5ec1641a6569.webp",
+      "posted": "2026-12-22",
+      "checked": "2026-12-28",
+      "likes": 668,
+      "duration": "1:30",
+      "description": "A guest with a gold tooth walks through a black-and-white hotel. The shadow that follows her belongs to someone else.",
+      "tools": [
+        "Midjourney",
+        "Seedance",
+        "Dreamina",
+        "Suno"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=5RPTrrLOFTc",
+      "steps": [
+        {
+          "label": "Build the hotel",
+          "text": "Mey Basman credits Midjourney and Seedance in Dreamina for the images and motion.",
+          "source": "https://www.youtube.com/watch?v=5RPTrrLOFTc"
+        },
+        {
+          "label": "Cut to the song",
+          "text": "Basman directed and edited the video and used Suno for the music.",
+          "source": "https://www.youtube.com/watch?v=5RPTrrLOFTc"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-tango-in-venice",
+      "title": "A fight in plain sight",
+      "creator": "Rosey Watson (@Rosey_watson)",
+      "platform": "X",
+      "post": "https://x.com/Rosey_watson/status/2137198917083128096",
+      "url": "https://amusehall.com/videos/x-tango-in-venice/",
+      "cover": "https://amusehall.com/film-previews/x-tango-in-venice/95bc1044dc58c6ff.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 328,
+      "duration": "0:30",
+      "description": "Two masked guests at a Venetian ball are trying to outwit each other. From across the room, the fight looks like an Argentine tango.",
+      "tools": [
+        "Nano Banana 3",
+        "Seedance 2.6",
+        "Seed Audio 1.5",
+        "CapCut"
+      ],
+      "aiSource": "https://x.com/Rosey_watson/status/2137198917083128096",
+      "steps": [
+        {
+          "label": "Prepare the props",
+          "text": "Rosey Watson used Nano Banana 3 in CapCut to design the dancers, the masks and the ballroom. The references include the silk dress and the man’s diamond cufflinks.",
+          "source": "https://x.com/Rosey_watson/status/2137198972984758776"
+        },
+        {
+          "label": "Hide the fight",
+          "text": "Watson wanted each defensive move to become a dance step. Experiments in Seedance 2.6 included overhead views of turns, low shots of footwork and close-ups of hands.",
+          "source": "https://x.com/Rosey_watson/status/2137198987597808068"
+        },
+        {
+          "label": "Score the same footage",
+          "text": "Watson used Seed Audio 1.5 to change the music, match the footsteps and bring in the sound of the ballroom. The music stops to leave room for dialogue and applause.",
+          "source": "https://x.com/Rosey_watson/status/2137199102718865500"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-the-crossbody-bag",
+      "title": "One bag, two ads",
+      "creator": "Daily AI Tracker (@DailyAITracker)",
+      "platform": "X",
+      "post": "https://x.com/DailyAITracker/status/2137182298093322731",
+      "url": "https://amusehall.com/videos/x-the-crossbody-bag/",
+      "cover": "https://amusehall.com/film-previews/x-the-crossbody-bag/6c55ef6b8fe89d29.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 318,
+      "duration": "0:15",
+      "description": "A brown bag travels from a coast road to an airfield. Daily AI Tracker made two commercials from one product image. This is the first.",
+      "tools": [
+        "Dreamina",
+        "Seedance 2.6"
+      ],
+      "aiSource": "https://x.com/DailyAITracker/status/2137182298093322731",
+      "steps": [
+        {
+          "label": "Make a product reference",
+          "text": "The creator used Dreamina to design the bag, down to its stitching and gold hardware.",
+          "source": "https://x.com/DailyAITracker/status/2137182329181454748"
+        },
+        {
+          "label": "Change the setting",
+          "text": "The creator directed camera movement, atmosphere and light from that product image, then changed the prompt for the second ad.",
+          "source": "https://x.com/DailyAITracker/status/2137182412723601413"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-two-sevens",
+      "title": "Seven faces Seven",
+      "creator": "太士七",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1ofUDzCEjT/",
+      "url": "https://amusehall.com/videos/bili-two-sevens/",
+      "posted": "2026-12-23",
+      "checked": "2026-12-28",
+      "likes": 507,
+      "duration": "3:26",
+      "description": "A blade cuts through a flash of red. Two versions of the same fighter meet in 太士七’s fan animation.",
+      "tools": [
+        "GPT",
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1ofUDzCEjT/",
+      "steps": [
+        {
+          "label": "Create the fight",
+          "text": "太士七 names GPT and Kling 4.5 in the description and reports five hours of work in the title. The creator leaves the division of work between the tools open.",
+          "source": "https://www.bilibili.com/video/BV1ofUDzCEjT/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-the-late-call",
+      "title": "The late call",
+      "creator": "Ai Arainz (@iam_mian7)",
+      "platform": "X",
+      "post": "https://x.com/iam_mian7/status/2137194340652810378",
+      "url": "https://amusehall.com/videos/x-the-late-call/",
+      "cover": "https://amusehall.com/film-previews/x-the-late-call/4a3abafed2398465.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-28",
+      "likes": 312,
+      "duration": "0:30",
+      "description": "A telephone rings in a shop late at night. The man at the counter answers it, and a dark stain starts to spread across the floor.",
+      "tools": [
+        "Nano Banana 3",
+        "Seedance 2.6",
+        "CapCut"
+      ],
+      "aiSource": "https://x.com/iam_mian7/status/2137194340652810378",
+      "steps": [
+        {
+          "label": "Design the shop",
+          "text": "Ai Arainz built the shop from several angles in Nano Banana 3. The same set of references includes the owner, his daughter, her companion and the creature.",
+          "source": "https://x.com/iam_mian7/status/2137194346440966641"
+        },
+        {
+          "label": "Change the camera speed",
+          "text": "The filmmaker used Seedance 2.6 for slow moves and close reactions before the attack. During the attack the camera changes direction suddenly.",
+          "source": "https://x.com/iam_mian7/status/2137194352921243810"
+        },
+        {
+          "label": "Dub the dialogue",
+          "text": "The creator finished the story in English, then dubbed it in Japanese in CapCut. The creator also points out the refrigerator hum, the rain and the silence around the ringing phone.",
+          "source": "https://x.com/iam_mian7/status/2137194358075961447"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "x-sunrise-countdown",
@@ -9152,6 +10033,40 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-two-cats-s2-08",
+      "title": "My Two Cats, season 2, episode 8",
+      "creator": "珊瑚海AIGC_",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV12dUSzZEam/",
+      "url": "https://amusehall.com/videos/bili-two-cats-s2-08/",
+      "posted": "2026-12-23",
+      "checked": "2026-12-28",
+      "likes": 2411,
+      "duration": "4:17",
+      "description": "A woman in red turns toward the man beside her. Watch how the mood changes as the camera follows their eyes across the room.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV12dUSzZEam/",
+      "steps": [],
+      "prompts": []
+    },
+    {
+      "slug": "bili-two-cats-s2-09",
+      "title": "My Two Cats, season 2, episode 9",
+      "creator": "珊瑚海AIGC_",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1LcS5zkEB6/",
+      "url": "https://amusehall.com/videos/bili-two-cats-s2-09/",
+      "posted": "2026-12-25",
+      "checked": "2026-12-28",
+      "likes": 1325,
+      "duration": "4:06",
+      "description": "A woman reaches for her phone. A man peers over the top of the sofa, trying to see what she has found.",
+      "tools": [],
+      "aiSource": "https://www.bilibili.com/video/BV1LcS5zkEB6/",
+      "steps": [],
       "prompts": []
     },
     {
