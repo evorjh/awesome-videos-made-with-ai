@@ -1,6 +1,451 @@
 {
   "videos": [
     {
+      "slug": "x-lucky-girl",
+      "title": "Lucky Girl vs Gangsters",
+      "creator": "Sophia (@sophiawithai)",
+      "platform": "X",
+      "post": "https://x.com/sophiawithai/status/2137914853520269700",
+      "url": "https://amusehall.com/videos/x-lucky-girl/",
+      "cover": "https://amusehall.com/film-previews/x-lucky-girl/c4f57bd8f44f5cdd.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 4253,
+      "duration": "0:44",
+      "description": "A woman in red earmuffs walks through a fight without noticing it. One stray ball sets off a chain of accidents involving gangsters and a hornets’ nest.",
+      "tools": [
+        "Seedance 2.5"
+      ],
+      "aiSource": "https://x.com/sophiawithai/status/2137914853520269700",
+      "steps": [
+        {
+          "label": "Keep the cast consistent",
+          "text": "Sophia gives the cast, clothes and camera style once in a master direction. The red earmuffs make the heroine easy to spot.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154"
+        },
+        {
+          "label": "Change the viewpoint",
+          "text": "The fourth scene calls for a high drone shot before the camera drops to foot level for the next accident. The creator supplied ten scene directions and a negative prompt.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "MASTER (use with every scene)",
+          "kind": "full",
+          "text": "Photorealistic Korean action-comedy, cinematic live-action\nlook, 16:9, 30fps, overcast soft daylight, muted greens and\ngreys with red accents, handheld and tracking camera, fast\ncomedic editing, slapstick tone, consistent characters.\n\nHEROINE: young adult woman, early 20s, very long straight\ndark-brown hair, fluffy red earmuffs, grey gingham\noff-shoulder top over black top, black pleated skirt, black\ntights, black platform shoes, small red backpack. Calm,\nunaware, lucky.\nRIVALS: three adult college women in grey blazers, white\nshirts, maroon ties, plaid skirts. Leader has a high\nponytail, one has a bob and glasses, one has hair buns.\nGANGSTERS: three Korean men, slicked-back hair, dark leather\njackets and suits, patterned shirts, wooden baseball bat.\nREAPER: tall pale Korean grim reaper, black traditional robe,\nwide black gat hat, holding an open book, silently watching.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 1",
+          "kind": "full",
+          "text": "SCENE 1 (0-4s)\nNarrow old Korean shopping street. The ponytail leader\nlaunches a white ball at the heroine walking away, while her\ntwo friends cover their mouths. The ball glances off the red\nearmuff and flies toward the gangsters. Heroine does not\nreact.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 2",
+          "kind": "full",
+          "text": "SCENE 2 (4-7s)\nGangsters around a black car and a white box outside a worn\nstorefront suddenly look up, shocked and angry.\nLine: \"Who threw that?!\"",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 3",
+          "kind": "full",
+          "text": "SCENE 3 (7-11s)\nHeroine strolls past the rivals. Gangsters charge at the\ncamera swinging the bat. Rivals freeze in panic.\nLine: \"Why is she running?\"",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 4",
+          "kind": "full",
+          "text": "SCENE 4 (11-15s)\nHigh drone shot of a tree-lined park path: everyone running.\nCut to heroine jogging toward camera, wide-eyed, among trees.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 5",
+          "kind": "full",
+          "text": "SCENE 5 (15-22s)\nLow shot: heroine hops up against a tree trunk, just missing\na large anthill. Reaper stands behind. Rivals run straight\ninto the anthill, then jump, slap their legs and each other,\nscreaming, as gangsters approach.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 6",
+          "kind": "full",
+          "text": "SCENE 6 (22-30s)\nHeroine sits against the tree, laughing. A drop of honey\nlands on her nose; she touches it, smiles, looks up. Cut to a\nhuge round hornet nest on a branch. Her smile turns to\nwide-eyed alarm. Reaper blurred behind.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 7",
+          "kind": "full",
+          "text": "SCENE 7 (30-34s)\nA gangster hurls the bat. It spins through the air and hits\nthe branch. Heroine slips away as the nest drops.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 8",
+          "kind": "full",
+          "text": "SCENE 8 (34-39s)\nNest hits the ground and bursts into a dense brown swarm.\nRivals and gangsters flail, cover their heads, then collapse\nin a heap under the tree.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 9",
+          "kind": "full",
+          "text": "SCENE 9 (39-42s)\nHeroine walks toward camera, fixing her backpack straps,\nrelaxed. Victims lie behind her, reaper in the background.\nLine: \"Good workout today...\"",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 10",
+          "kind": "full",
+          "text": "SCENE 10 (42-45s)\nWarm close-up on the ground: rivals and gangsters with\ncomically swollen cheeks and puffed lips from stings. Leader\nand one gangster lie face to face, glaring, with broken\nhoneycomb and the bat between them.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        },
+        {
+          "label": "Negative prompt",
+          "kind": "full",
+          "text": "NEGATIVE: cartoon style, gore, extra limbs, face changes,\noutfit changes, warped hands, watermark, garbled text.",
+          "source": "https://x.com/sophiawithai/status/2137914891055047154",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-make-a-wish",
+      "title": "Make a Wish",
+      "creator": "Higgsfield AI",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=C9n5c7YO7mU",
+      "url": "https://amusehall.com/videos/yt-make-a-wish/",
+      "cover": "https://amusehall.com/film-previews/yt-make-a-wish/d3156fa9593adc1a.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 2561,
+      "duration": "6:09",
+      "description": "Vera and Tim stop for a birthday picnic. A machine climbs out of a crater and a glowing ring locks around Tim’s head.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Soul 2.0",
+        "Kling 4.5",
+        "Montage Desk"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=C9n5c7YO7mU",
+      "steps": [
+        {
+          "label": "Carry a design into the next shot",
+          "text": "Higgsfield asked Claude to write the script and used Soul 2.0 for the designs. After choosing Vera, the team asked Claude to describe her painted style and use it on Tim.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced"
+        },
+        {
+          "label": "Give the references numbers",
+          "text": "The team numbered the designs for each scene and used those numbers in its Kling directions. The guide includes 23 scene prompts with their settings.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced"
+        },
+        {
+          "label": "Keep the shots that work",
+          "text": "The team sent notes from Montage Desk through three rounds of changes. It told Claude which scenes to keep unchanged.",
+          "source": "https://www.youtube.com/watch?v=gAdMoQnENs4"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Script",
+          "kind": "full",
+          "text": "Turn this story into a short script, scene by scene. Keep the chase tense and make each event lead to the next. Show me the script before we generate anything.\n\nStory: Vera and Tim are having a birthday picnic under an old oak on a hill at dusk. Before she can blow out her candles, something bright falls from the sky and hits the slope. Tim goes down to look, thinking someone inside might need help. A tall machine climbs out of the crater, lowers a ring over his head and scans him away. Vera runs for the car with the machine right behind her, and during the chase its scanner takes her left hand. She reaches an old railway worker, who traps the machine's leg in the railway switch just before a train hits it. Then a comet strikes. As the fire arrives, the damaged machine reaches Vera and scans her too. Only the ending reveals that the machine was preserving people.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Vera",
+          "kind": "full",
+          "text": "Use Soul 2.0 to make four designs for Vera, a slim woman around thirty with dark hair in a loose bun. Give her a mustard-yellow dress, a thin brown belt, a grey cardigan and simple shoes. Use soft painted shapes, visible brush texture, cool teal shadows, including on her skin, and very little outline. Try different faces and proportions. Show each design full-length on a plain light background, with her face easy to see.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Tim",
+          "kind": "full",
+          "text": "Save option 1 as our approved Vera design. Describe its painted style, then use that description to make four designs for Tim, her partner, around thirty. Give him his own face, soft wavy dark hair and an open, friendly expression. Dress him in a green polo shirt, grey trousers and simple shoes. Try different faces and builds. Show each one full-length on a plain light background, with his eyes visible.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Machine",
+          "kind": "full",
+          "text": "Save option 3 as our approved Tim design and use it as his reference throughout the film.\n\nUse the same style description to make four designs for an alien machine. Borrow shapes from microscopic organisms, but make it feel built, with no human face. Try tall bodies with four thin, jointed legs. Make the body a hard metal shell with a rough, matte surface and dark soot marks. The legs should be thin metal sections connected by visible hinges. Use dark teal and maroon, with a pale-green glowing lens. Underneath, add a ring of tiny lights and a thin needle. Keep the painted texture. Show the whole machine on a plain light background.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Railway worker",
+          "kind": "full",
+          "text": "Save option 4 as our approved machine design.\n\nGive me four designs for an elderly railway worker. He looks tired and grumpy, but he’d still help a stranger. Try different builds, faces and glasses. Give him a worn cap, a yellow safety vest, a teal shirt, dark overalls and boots, with an old phone clipped to his vest. Use the same style description. Show his whole body on a plain light background, with his face easy to read.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Picnic hill",
+          "kind": "full",
+          "text": "Save option 2 as our approved railway worker design.\n\nMake four versions of a picnic spot in our painted style. An old oak stands on a grassy hill, with open space beneath it for two people, distant cornfields and plenty of sky. Keep the same hill in all four, but vary the light, the shape of the oak and the camera distance. Aim for a quiet evening feeling. Leave out the characters for now.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Crater",
+          "kind": "full",
+          "text": "Save option 2 as our approved picnic hill.\n\nMake four versions of a crater on a grassy hill in the same painted style, with an old leafy tree nearby. Show a trail of torn earth leading into a deep hole, scattered clods and a little smoke. Keep the bottom hidden, with a faint glow inside. Try different crater shapes and evening light, keeping the walls clear enough to show the depth. No people or machine.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Assemble the film",
+          "kind": "full",
+          "text": "Save option 4 as our approved crater.\n\nMake the whole film from our approved script and our selected designs. Plan the shots yourself for the first cut and whenever we revise a scene. Keep the scenes we’ve approved unchanged. Put the designs you need for each scene on a numbered reference sheet. Use those numbers in the video prompts so Kling knows which character, object or location you mean. Use our muted colours, with cool blue-green dusk outside and warm light from candles and lamps. Plan the lighting for each scene, generate the animation and put the film together. Match the colour between shots, add sound and show me the complete cut in Montage Desk.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "Cut notes",
+          "kind": "full",
+          "text": "Apply the notes I sent from Montage Desk.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        },
+        {
+          "label": "The four-second transition",
+          "kind": "full",
+          "text": "Make this shot on Higgsfield with Kling 4.5 Preview (kling_4_5_preview). Settings: 21:9, 4 seconds, 1080p, precision prompt mode. Use Image 1 as the start frame (start_image) and Image 2 as the end frame (end_image), not as reference images. Send the prompt below word for word: do not shorten or rewrite it, and do not use a preset.\n\nPROMPT:\nONE continuous hand-held shot of 4 seconds from a hand-painted 2D animated survival thriller for adults, in exactly the painted look of the first frame: flat shapes of matte gouache colour with soft dry-brush edges, fine paper grain, dusty teal, cream and mustard yellow in a dark cold dusk. There is NO CUT inside the shot. Normal speed, no slow motion.\n\nTHE FIRST FRAME is given: inside a small cream car whose roof has been torn off, racing along a wall of corn at dusk. A woman with dark wine-red hair, in a grey knitted cardigan over a mustard-yellow dress, is at the wheel, her arms stretched to it on the right, her face screwed up with effort. From the upper left a dark three-fingered steel claw has her cardigan by the shoulder and is hauling her backward.\n\nTHE LAST FRAME is given: the same moment seen from low on the passenger side, looking up: a huge dark machine rides above the open car against the sky, its pale-green eye and its level ring of small white lights over her, and a claw holds the woman by the knot of her hair.\n\nWHAT HAPPENS BETWEEN THE TWO FRAMES, in this order:\n0.0-1.3 | The claw wrenches. The shoulder seam of the cardigan rips and the claw comes away with a strip of grey knit in it. Freed, she pitches forward onto the wheel; the car swerves.\n1.3-2.7 | Thrown by the swerve, the camera drops and swings down to the passenger footwell and tilts up past her: over the open car the long legs and the tall dark body of the machine heave into view against the dusk sky, its pale-green eye swinging onto her.\n2.7-4.0 | A second claw snaps down and shuts on the knot of her hair, dragging her head up and back; the ring of small white lights swings in under the body of the machine and hangs level beside her head. She stares up at it, mouth open.\n\nShe is the same woman from the first frame to the last: the same face, hair and clothes. She has both arms and both hands. The car has no roof: only the windscreen frame and its two pillars. She does not speak and does not scream: one choked gasp, nothing more.\n\nSOUND: the engine racing; wind over the open car; corn whipping past; cloth ripping; the car's tyres sliding; a hard steel snap; her one choked gasp; a deep hollow moan from the machine. No words. No music.",
+          "source": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-make-a-6-minute-animated-ai-thriller-in-one-chat?fpr=higgsfieldanimation&utm_id=sptwzu&utm_variant=a&utm_ab_roll=forced",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-red-runway",
+      "title": "In step with the beat",
+      "creator": "隐入尘烟 (@darkasura2010)",
+      "platform": "X",
+      "post": "https://x.com/darkasura2010/status/2137910875608817754",
+      "url": "https://amusehall.com/videos/x-red-runway/",
+      "cover": "https://amusehall.com/film-previews/x-red-runway/8c8edbbb3c4fc9c7.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 551,
+      "duration": "0:30",
+      "description": "An adult model walks across a red and cream studio set. Fast zooms punctuate the beat of a wordless dance track.",
+      "tools": [
+        "HappyWan"
+      ],
+      "aiSource": "https://x.com/darkasura2010/status/2137910875608817754",
+      "steps": [
+        {
+          "label": "Set the camera to the beat",
+          "text": "The poster shares a Chinese HappyWan direction for five moving shots with the subject centered. The camera changes distance on the beat of a 128 BPM instrumental track.",
+          "source": "https://x.com/darkasura2010/status/2137910875608817754"
+        },
+        {
+          "label": "Keep the timing as shared",
+          "text": "The request specifies a 30-second video, but the written shot list and music cue end at 25 seconds. The original wording is preserved.",
+          "source": "https://x.com/darkasura2010/status/2137910875608817754"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Five runway shots and music",
+          "kind": "full",
+          "text": "帮我用happywan生成视频。720P。不要水印\n30秒，9:16。\n高端写实韩系时尚 × 动感时尚秀场音乐录影带风格，高饱和撞色棚拍、全程连续流畅运镜、踩点快推拉（Crash/Snap Zoom）与充满张力的全身动态表现，拒绝静态写真幻灯片感。\n\n【角色】\n一位明确成年的 23 岁韩系女生，顶级美貌的狐系脸：精致修长的瓜子脸，颧骨适度立体，下巴尖而自然，狭长妩媚的狐狸眼，内眼角尖细、外眼角明显上扬，浅琥珀色瞳孔，细长柳叶眉，高挺鼻梁，小巧鼻尖，饱满豆沙色唇，眼神狡黠、清冷妩媚，五官自然略不对称。白皙细腻的自然哑光柔雾肤质，脸部与全身干净均匀，严禁出现雀斑、斑点、痘印、油光、出汗反光、塑料高光或乳胶质感。身材火辣曼妙，胸部饱满傲人，细腰翘臀，双腿修长笔直。深棕色及腰大波浪长发，发丝有真实质感，随动作自然翻涌飘动。身穿哑光炭黑色简洁挂脖分体比基尼（宽带稳固贴合，无多余细链或飘荡外套），配哑光正红色贴腿过膝长靴。全片五官、发型、体型与服装完全一致，严禁 AI 感网红脸、CG 感或形变。\n\n【视觉风格】\n亮樱桃红 × 奶油白 × 哑光炭黑的高饱和撞色棚拍：正红色纯色无缝背景墙、奶油白简洁弧形展台、哑光浅灰地面；柔和漫射棚拍主光配轻微边缘补光，无刺眼硬光、无高反光表面，肌肤呈现自然柔和的哑光质感，画面锐利干净，高级时尚大片质感。\n\n【摄影技巧】\n全片拒绝任何静态摆拍或静止镜头，每一秒镜头都在持续流畅运动，人物每一秒都在做连贯舒展的动态动作，双臂始终自然入画不藏到背后。综合运用低机位高速垂直升移（Fast Pedestal Up）、踩点急速推近与瞬间回拉（Crash Zoom / Snap Zoom Out）、低角度动感后退跟拍（Dynamic Backward Tracking）与流畅 90 度弧线半环绕（Smooth Arc Orbit）；动作自然舒展，特写中手部不近距离遮挡脸部，确保手指、四肢与服装轮廓始终稳固清晰。\n\n【0～5秒】\n低机位高速垂直升移：镜头贴近地面从哑光正红色过膝长靴起步，一路流畅快速向上升移扫过修长双腿、细腰与炭黑比基尼，直达她的狐系脸近景；升移同时她原地轻盈甩动大波浪长发，一手叉腰一手轻拨肩前发丝，转头锁定镜头露出狡黠妩媚的笑；在第 3 秒重底鼓处利落快切。\n\n【5～10秒】\n踩点推拉互动：鱼眼超广角中近景，她一手叉腰、一手自然扶在大腿外侧，身体随着重鼓点明显左右律动扭胯并向前俯身靠近镜头，眼神勾人地对镜头挑眉眨眼；镜头精准踩重底鼓急速推近（Crash Zoom）至眼神与豆沙色双唇，再瞬间弹回中景（Snap Zoom Out），画面充满弹性节奏感。\n\n【10～15秒】\n动感后退跟拍：快切至全身景，她迈着极具自信的时尚猫步从正红色背景墙前大步走向镜头，胯部自然扭动、双臂随步伐自然摆动并轻抚腰侧，大波浪长发在行进中持续飘动；镜头保持低角度仰拍并同步高速向后平滑退行，全程连续跟拍绝不静止。\n\n【15～20秒】\n流畅弧线半环绕：镜头以明快流畅的速度围绕她从正面平稳环绕 90 度至侧身位，她配合运镜顺势优雅转身、重心向一侧顶出勾勒出饱满傲人的 S 曲线，单手自然撩起一侧长发，越肩回眸直视镜头露出清冷妩媚的笑意。\n\n【20～25秒】\n动态收尾与黑场淡出：快切回正面中景，她面向镜头利落甩发站定，一手叉腰一手自然轻垂身侧（双臂完整清晰入画），抬头对镜头露出从容迷人的微笑并微微点头；镜头持续匀速向后缓慢拉远，第 14 秒随音乐最后一个重底鼓画面平滑淡出至黑场，干净完整收尾。\n\n【拍摄・剪辑】\n竖屏 9:16 构图，720p 清晰画质；全片 5 段连续动态镜头，绝不拆成碎切静帧；每一次镜头切换与推拉都精准踩在音乐四拍重底鼓上；人物始终居中清晰，肤质自然哑光无油光，动作连贯流畅，无形变、无重影、无字幕、无文字、无 Logo。\n\n【音乐】\n从第 0 秒持续播放至第 25秒的完整连续背景音乐（BGM），全程不断音、不静音；极简高能时尚秀场 House 电子舞曲纯器乐，128 BPM，清晰强劲、极其稳定的四拍重底鼓（Four-on-the-floor：咚-咚-咚-咚）配干净利落的合成器贝斯律动，让画面切换与推拉精准踩点；严禁杂乱碎拍、故障音效、零散音效或任何切碎的人声采样；第 24～25 秒随最后一个干净的重底鼓收束落拍并自然渐弱结束，全程无人声、无对白、无字幕。",
+          "source": "https://x.com/darkasura2010/status/2137910875608817754",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-fairground-fox",
+      "title": "A fox at the fairground",
+      "creator": "Glitter Gal (@GlitterPixely)",
+      "platform": "X",
+      "post": "https://x.com/GlitterPixely/status/2137915970224025950",
+      "url": "https://amusehall.com/videos/x-fairground-fox/",
+      "cover": "https://amusehall.com/film-previews/x-fairground-fox/11148c30a0ee1de5.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 502,
+      "duration": "0:45",
+      "description": "A pink-haired cartoon girl tries to win a plush fox. Her inked outlines stay flat while the cotton candy, the prizes and the Ferris wheel belong to a real fairground.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/GlitterPixely/status/2137915970224025950",
+      "steps": [
+        {
+          "label": "Separate the girl from the props",
+          "text": "Glitter Gal specifies a hand-drawn character in a live-action setting. The props stay physical, right down to the fur that presses against her cheek.",
+          "source": "https://x.com/GlitterPixely/status/2137915970224025950"
+        },
+        {
+          "label": "Make both worlds feel the same wind",
+          "text": "The opening direction gives the flags and ponytail the same breeze. The character holds poses for two or three frames while the world moves at 24 frames per second.",
+          "source": "https://x.com/GlitterPixely/status/2137915973051027737"
+        },
+        {
+          "label": "Stay in front",
+          "text": "The creator recommends a front or three-quarter view and avoids circling behind the character, which can make the model turn her into a 3D figure.",
+          "source": "https://x.com/GlitterPixely/status/2137915970224025950"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Eight shots at the fairground",
+          "kind": "full",
+          "text": "Strictly separate two visual mediums across every frame. Only the pink-haired girl remains a flat 2D hand-drawn illustration matching the opening frame—pink hair in a high ponytail tied with a chunky yellow scrunchie, coral-red sundress, teal shoulder strap, big rosy blush cheeks, crisp uneven charcoal-brown ink outlines, and flat matte color fills. Animate the girl on twos and threes with sudden comedic bursts on ones, returning on-model after exaggerated facial breakdowns; never convert her into a real human, cosplayer, or 3D CGI figurine. Everything else—the sunlit metal Ferris wheel, fluttering colorful bunting flags, dark wooden carnival game booth, rows of real fuzzy orange plush foxes, fluffy white cotton candy on a wooden stick, shiny coin, red plastic toss-rings, warm 35mm film grain, sunlight halation, and subtle handheld camera movement—remains strictly authentic live-action vintage 35mm film photography at 24fps with zero drawn outlines or painted shading. Both layers share the exact same bright afternoon sunlight from upper right, the same summer breeze moving the real bunting and her 2D ponytail together, and solid physical contact between her flat 2D hands and real objects. Keep natural frontal and three-quarter handheld camera framing only; never orbit behind the girl. All scene transitions are crisp hard cuts. Spoken dialogue strictly inside 「」 only, performed by a bright, slightly stubborn teenage female voice in natural Japanese. Rich carnival ambience and sharp tactile foley throughout. No music, no burned-in subtitles, clean frame.\n\nSHOT 1 0.0–5.0s Action begins immediately from the opening frame. A warm summer breeze flutters the real bunting flags overhead and sways the girl's flat 2D pink ponytail. Distant Ferris wheel machinery hums softly over faint fairground chatter. Holding her stubborn pout aimed sideways at the real orange plush foxes on the booth, the girl nibbles a tiny tuft off her real fluffy white cotton candy, delicate sugar strands pulling apart. Quietly, intensely, on camera: 「……あのキツネ。絶対ほしい。」\n\nSHOT 2 5.0–9.5s Hard cut to a handheld front three-quarter medium shot. The flat 2D girl pivots briskly toward the scratched wooden booth counter, holding the real cotton candy in her left hand, and slaps a real shiny coin down onto the wood with her flat 2D right palm with a sharp clack. Energetically, on camera: 「おじさん、一回！」\n\nSHOT 3 9.5–13.5s Hard cut to a handheld 35mm close-up of the real game booth: rows of expressionless fuzzy orange plush foxes hanging beneath warm glowing bulbs, afternoon sunlight glinting off three real red plastic toss-rings resting on the wooden counter.\n\nSHOT 4 13.5–19.0s Hard cut to a low-angle handheld shot of the flat 2D girl against the slowly turning real Ferris wheel. She narrows her eyes with a quick 2D glint, grips a real red plastic ring in her right fingers while clutching the cotton candy in her left, and winds up with absurd baseball-pitcher seriousness. Focused, on camera: 「いくよ……！」\n\nSHOT 5 19.0–25.0s At 19.0–21.5s, hard cut to a fast handheld whip-pan tracking the first real red ring sailing way too high and clacking loudly off the wooden awning beam; off screen, the girl yelps: 「あっ！」 At 21.5–25.0s, hard cut to a tight handheld shot of the second ring hitting a real wooden peg, wobbling dramatically on the rim for a breathless beat, and flopping off onto the ground with a hollow plastic rattle; off screen, the girl groans: 「うそでしょ！？」\n\nSHOT 6 25.0–29.5s Hard cut to a tight handheld close-up on the flat 2D girl—an exaggerated 2D sweatdrop, frantic wide eyes, and trembling fingers gripping the final real red ring. On camera: 「ラスト一個……お願いっ！」 She flings it in a sharp burst animated on ones.\n\nSHOT 7 29.5–36.0s At 29.5–35.2s, hard cut to handheld tracking on the spinning final real red ring as carnival chatter drops suddenly into near-silence, leaving only soft wind and crisp plastic clicks. The ring bounces off the wooden side board, lightly tinks against a warm booth bulb, drops straight down, and lands with a clean clack right around the target peg beneath the biggest real orange plush fox. At 35.2–36.0s, hard cut to an extreme 0.8-second macro close-up of the flat 2D girl's eye snapping wide open with a golden sparkle highlight.\n\nSHOT 8 36.0–45.0s Hard cut to a handheld front three-quarter medium shot in bright afternoon sunlight. The flat 2D girl springs upward in elastic 2D joy, shouting on camera: 「やったぁぁーっ！！」 She hugs the won real fuzzy orange plush fox tightly against her flat 2D rosy cheek, the real plush fur visibly squishing against her flat illustration face. At 40.5s, she notices a sticky tuft of real white cotton candy smeared onto the real fox's fuzzy orange ear and drops her gaze to the bare wooden stick in her left hand. Instantly her flat 2D eyes shrink into tiny deadpan dots and her mouth turns into a tiny stunned circle. With a deflated sigh, on camera: 「……あ。わたあめ、ついた。」 From 42.5 to 45.0s, hold completely frozen on her deadpan 2D face hugging the cotton-candy-smeared real plush fox while the real Ferris wheel turns peacefully in the blue sky behind her.\n\nNo music, no burned-in subtitles, clean frame.",
+          "source": "https://x.com/GlitterPixely/status/2137915973051027737",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-halfway-out",
+      "title": "Halfway Out",
+      "creator": "The AI Brief",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=_HTK25N9rgw",
+      "url": "https://amusehall.com/videos/yt-halfway-out/",
+      "cover": "https://amusehall.com/film-previews/yt-halfway-out/a8bada66737160ec.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-30",
+      "likes": 473,
+      "duration": "12:22",
+      "description": "A singer performs next to a long-eared black rabbit. The AI Brief shows how to keep her face recognizable while the room and camera angle change.",
+      "tools": [
+        "ComfyUI",
+        "MiniMax H3 Image",
+        "Singularity V3",
+        "Google Flow"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=_HTK25N9rgw",
+      "steps": [
+        {
+          "label": "Make a first picture for each shot",
+          "text": "The AI Brief made a singer reference with MiniMax H3 Image and used it for the starting picture of each shot. The guide pairs those pictures with the video directions.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow"
+        },
+        {
+          "label": "Time the singing to a line",
+          "text": "The creator made the song in Google Flow and used Singularity V3 for video and sound. A quick draft comes before the singing take in ComfyUI.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow"
+        },
+        {
+          "label": "Credit the workflow",
+          "text": "The creator credits vrgamegirl19 for the original workflow and nodes, and DataifyResearch for Singularity V3.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Singer reference",
+          "kind": "full",
+          "text": "seedreamstyle. Photographic character reference sheet of a fictional 26-year-old woman with a curvy hourglass figure with fuller hips and thighs and a defined waist, a narrow heart-shaped face, high cheekbones, a small pointed chin, large almond-shaped grey-green eyes, a straight slim nose with a slightly upturned tip, pencil-thin plucked eyebrows, each eyebrow a narrow single line of hair with a high arch, very long wavy black hair reaching the waist with a straight centre parting, a pale porcelain complexion, black eyeliner and deep plum lipstick, wearing a black off-the-shoulder knit sweater, a faded black denim mini skirt, black fishnet tights, black lace-up combat boots, a black velvet choker with a small silver cross pendant, black fingerless lace gloves on both hands and plain silver rings on her fingers, arms resting naturally at her sides. Four views of the same woman side by side on a plain light grey studio backdrop: full-body front view, full-body left side view, full-body back view, and a large head-and-shoulders face portrait. Neutral relaxed expression, soft even studio light, clear healthy skin with an even tone and a soft matte finish, sharp focus, no text, no labels.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow",
+          "excerpt": false
+        },
+        {
+          "label": "Shot 2 · first picture",
+          "kind": "full",
+          "text": "seedreamstyle. A frame from a year-2003 alternative rock music video, shot on 35mm film, cross-processed colours with teal shadows and warm skin, heavy film grain, natural skin texture with visible pores. Waist-up low angle shot in a brick rehearsal warehouse. She holds a silver vintage microphone facing the camera, and behind her a person in a tall fuzzy black rabbit mascot costume with long upright ears and round glossy black button eyes sits at a drum kit holding two drumsticks. The woman in <Picture 1> has very long wavy black hair with a centre parting, pale porcelain skin, grey-green eyes with winged eyeliner, deep plum lipstick, a black velvet choker with a small silver cross, a black off-the-shoulder knit sweater, black lace fingerless gloves, a black faded denim mini skirt, black fishnet tights and black lace-up combat boots.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow",
+          "excerpt": false
+        },
+        {
+          "label": "Shot 2 · movement",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>: very long wavy black hair with a centre parting, pale porcelain skin, grey-green eyes with winged eyeliner, deep plum lipstick, a black velvet choker with a small silver cross, a black off-the-shoulder knit sweater, black lace fingerless gloves, a black faded denim mini skirt, black fishnet tights and black lace-up combat boots.\n\nsummary:\n[keyframe completion + reference generation] A surreal shot from a year-2003 alternative rock music video with <Subject 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - identity, face, hair, makeup and wardrobe stay consistent.\n\ndetailed_description:\n[Shot 1] The video starts exactly on the given first frame, which shows this: Waist-up low angle shot in a brick rehearsal warehouse. <Subject 1> holds a silver vintage microphone facing the camera, and behind her a person in a tall fuzzy black rabbit mascot costume with long upright ears and round glossy black button eyes sits at a drum kit holding two drumsticks. The same place, framing and objects stay visible, one continuous take. The rabbit hits the drums hard and she grabs the microphone and yanks it toward herself. Fast whip pan and crash zoom. Her mouth stays closed with her lips resting together from the first frame to the last. Nobody sings or speaks.\n\noverall_soundscape:\nSilence, no voice.\n\nnon_diegetic_music:\nNone.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow",
+          "excerpt": false
+        },
+        {
+          "label": "Kitchen · first picture",
+          "kind": "full",
+          "text": "seedreamstyle. A frame from a year-2003 alternative rock music video, shot on 35mm film, cross-processed colours with teal shadows and warm skin, heavy film grain, natural skin texture with visible pores. Wide shot. She sits inside an enormous white coffee mug as large as a bathtub, filled with milky coffee to her waist, arms resting on the rim, facing the camera, on a giant kitchen table. The woman in <Picture 1> has very long wavy black hair with a centre parting, pale porcelain skin, grey-green eyes with winged eyeliner, deep plum lipstick, a black velvet choker with a small silver cross, a black off-the-shoulder knit sweater, black lace fingerless gloves, a black faded denim mini skirt, black fishnet tights and black lace-up combat boots.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow",
+          "excerpt": false
+        },
+        {
+          "label": "Kitchen · singing take",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1> is the woman in <Picture 1>: very long wavy black hair with a centre parting, pale porcelain skin, grey-green eyes with winged eyeliner, deep plum lipstick, a black velvet choker with a small silver cross, a black off-the-shoulder knit sweater, black lace fingerless gloves, a black faded denim mini skirt, black fishnet tights and black lace-up combat boots.\n\nsummary:\n[keyframe completion + reference generation] A surreal shot from a year-2003 alternative rock music video with <Subject 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - identity, face, hair, makeup and wardrobe stay consistent.\n\ndetailed_description:\n[Shot 1] The video starts exactly on the given first frame, which shows this: <Subject 1> sits inside an enormous white coffee mug as large as a bathtub, half full of milky coffee, with one leg in fishnet tights and a black boot hanging over the left side of the rim and both hands resting on the rim, in a kitchen with blue-green cabinets. The same place, framing and objects stay visible, one continuous take. Sitting in the giant mug she sings and splashes the coffee with one hand. The camera circles the mug. Her lips and jaw form every word in time with the song, her mouth stays fully visible: <d>[English, singing] And half a coffee in my mug</d>\n\noverall_soundscape:\nThe recorded song with her singing voice.\n\nnon_diegetic_music:\nThe song itself: a 2000s rock-pop ballad.",
+          "source": "https://theaibriefyt.com/workflows/minimax-h3-ultimate-workflow",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-kong-spectra",
+      "title": "Kong vs Spectra",
+      "creator": "Muhammad Ayan (@socialwithaayan)",
+      "platform": "X",
+      "post": "https://x.com/socialwithaayan/status/2137902986970210432",
+      "url": "https://amusehall.com/videos/x-kong-spectra/",
+      "cover": "https://amusehall.com/film-previews/x-kong-spectra/89c09aa92b2672f6.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 379,
+      "duration": "0:52",
+      "description": "A giant ape and a colossal snake face each other across a river. Each impact sends water or dust across the clearing.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Fish Creative",
+        "GPT Image",
+        "Seedance 2.6"
+      ],
+      "aiSource": "https://x.com/socialwithaayan/status/2137902986970210432",
+      "steps": [
+        {
+          "label": "Write and connect",
+          "text": "Muhammad Ayan connected Fish Creative to Claude and had Opus 5.6 write the directions in a single conversation.",
+          "source": "https://x.com/socialwithaayan/status/2137902998978531355"
+        },
+        {
+          "label": "Give each creature a reference",
+          "text": "The creator made separate character sheets in GPT Image so the creatures would keep their markings from shot to shot.",
+          "source": "https://x.com/socialwithaayan/status/2137903021900419259"
+        },
+        {
+          "label": "Use the sheets in order",
+          "text": "The Seedance 2.6 instructions assign the ape to the first image and the snake to the second. The first clip is set to 30 seconds in a widescreen frame.",
+          "source": "https://x.com/socialwithaayan/status/2137903035032752347"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Kong character sheet",
+          "kind": "full",
+          "text": "Character sheet of one colossal male silverback gorilla for a photoreal monster film. One wide image, 16:9, four panels side by side on a plain mid-grey background. The same animal in every panel:\n1. Head from the front, mouth closed, eyes open.\n2. Head from the side, mouth closed.\n3. Full body from the front, standing on his knuckles.\n4. Full body from behind, three-quarter view.\n\nShaggy brown-black fur with light traces of mud, a silver sheen across the back, golden-brown fur on a tall crested head and long fur along the jaw. Bare slate-grey leathery face, very heavy brow, small deep-set amber eyes, wide wrinkled nose, bare grey chest, huge wrinkled hands. No wounds, no blood.\n\nNeutral, even light, natural colour, sharp from front to back. No text, no labels, no people, no second animal, no props.",
+          "source": "https://x.com/socialwithaayan/status/2137903021900419259",
+          "excerpt": false
+        },
+        {
+          "label": "Spectra character sheet",
+          "kind": "full",
+          "text": "Character sheet of one colossal snake for a photoreal monster film. One wide image, 16:9, four panels side by side on a plain mid-grey background. The same animal in every panel:\n1. Head from the front, mouth closed.\n2. Head from the side, mouth closed.\n3. Head from the side, mouth wide open, fangs visible.\n4. Full body in one loose coil, high three-quarter view, ribbed belly showing.\n\nOne very long, thick, heavy snake with no legs, no horns and no wings. Wet dark slate-green scales, ribbed tan belly, long wedge-shaped armoured head, small orange slit eyes, two long curved ivory fangs, wet pink-red mouth.\n\nNeutral, even light, natural colour, sharp from front to back. No text, no labels, no people, no second animal, no props.",
+          "source": "https://x.com/socialwithaayan/status/2137903021900419259",
+          "excerpt": false
+        },
+        {
+          "label": "First clip",
+          "kind": "full",
+          "text": "[STYLE LOCK] Photoreal, big-budget live-action monster film, 16:9. Soft grey daylight, muted green and brown, mist, wet surfaces, real motion blur. The camera never rests: FPV drone, body-mounted camera, creature POV and shaky handheld, one clear move per shot. Every hit kicks the camera hard, then it steadies so the result is readable.\nPlace: a jungle river valley, shallow brown river, huge trees, dark grey cliffs, green limestone hills.\nThe gorilla: one colossal silverback, as tall as the tallest trees, shaggy brown-black fur, golden-brown crest, grey face, amber eyes, ivory canines. No wounds, no blood.\nThe snake: one colossal legless snake, its body as thick as his chest, dark slate-green scales, ribbed tan belly, armoured head, orange slit eyes, long ivory fangs.\nBoth are extremely heavy. Fur, water and rock react a moment after each hit.\n[Reference anchors] @Image1 is the gorilla's character sheet. Take only his face, fur and build. @Image2 is the snake's character sheet. Take only its head, scales and body. Never show the sheets, panels or grey background.\nCLIP River hunt · 30 seconds · 9 shots, hard cuts\nShot 1 · FPV drone dive [0–4s] 18mm. The camera drops over a cliff edge, falls through mist and levels out just above the river. The snake's long body races beside it on the right, throwing spray. It ducks under a fallen tree. Ahead, the gorilla gallops straight at the lens on his knuckles. The camera banks past his left shoulder as he leaps. Wind scream, water hiss, pounding fists, rising roar.\nShot 2 · Handheld impact [4–7s] Low, running beside him, 24mm, violent shake. He comes from the left and hits the snake's neck shoulder-first. Both crash into the river and roll once. The wave knocks the camera sideways; it ends tilted, water running down the lens. Bone-deep boom, then heavy rain of water.\nShot 3 · Gorilla POV [7–10s] Through his eyes. His two huge hands hold the snake's jaws open right in front of the lens, fangs snapping, spit flying. He is pushed backward and the view shakes. His right hand lets go, closes into a fist and swings in from the right edge into the side of its jaw. The head snaps left, out of frame. His own breath close and loud, wet snapping, one hard crack.\nShot 4 · Fist camera [10–13s] The camera is fixed to his right wrist, looking along the knuckles. The arm swings back, the valley whirls, and the fist flies forward into the snake's cheek. Scales ripple outward from the contact. It pulls back and hits the same place again, harder. Whoosh, crack, whoosh, boom.\nShot 5 · Fast orbit [13–16.5s] 24mm. The snake whips two coils round his chest and tightens. The camera races round them in one full circle, low, trees streaking behind. His arms are pinned, his teeth clenched. The snake's head rises above his face. Grinding scales, a choking growl, the shriek building.\nShot 6 · Snake POV [16.5–19s] From inside the open mouth, upper fangs framing the top of the picture. The view lunges down at the gorilla's face. It fills the frame, amber eyes wide. His hand slams up under the jaw and stops the lunge dead. The picture jolts and tilts up to the sky. Rushing hiss, then a brutal stop and half a second of silence.\nShot 7 · One-take throw [19–23.5s] 20mm. He bursts the coils open, seizes the tail with both hands and turns one full circle. The camera circles with the snake's flying body, treetops exploding past. He lets go. The camera chases the snake through the air, straight into a cliff. The rock face shatters around it and the shock throws the camera back. Roar, a huge rising whoosh, snapping trunks, the loudest boom so far.\nShot 8 · Breathing handheld [23.5–26s] 35mm, close behind his shoulder, small nervous sway. Dust hides the cliff. He steps closer. Only his breath, dripping water, one stone falling. Behind him, on the right, a long shape slides up out of the river without a sound.\nShot 9 · Whip pan ambush [26–30s] 24mm. He spins round and the camera whips with him. The snake is already in the air, jaws wide. It hits his chest and drives him backward through a line of trees, the shaking camera running with them. Trunks burst one after another. He digs his feet in and stops. End on their two faces filling the frame, both roaring. Shriek and roar together, splintering wood, sudden cut.\n[BGM & Sound design] No music, no voices. Gorilla: deep, torn chest roar. Snake: metallic shriek over a wet hiss. Every hit has three layers: a sharp crack, a deep bass boom, falling debris. Fast camera moves carry a rush of wind that passes from one side to the other.\n[NEGATIVE] No music, subtitles, logos or people. No second gorilla, no second snake, no legs on the snake. No missed punches, no objects or bodies passing through each other. No locked-off camera.",
+          "source": "https://x.com/socialwithaayan/status/2137903035032752347",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "x-the-red-package",
       "title": "The red package",
       "creator": "𝗧𝗶𝗿𝘁𝗮 (@tirtaVEX)",
@@ -3753,6 +4198,539 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "yt-leviathan-at-sea",
+      "title": "Leviathan",
+      "creator": "mostafa most",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=kJi_Z4IeE_A",
+      "url": "https://amusehall.com/videos/yt-leviathan-at-sea/",
+      "cover": "https://amusehall.com/film-previews/yt-leviathan-at-sea/7ceaad1f7d7cc285.webp",
+      "posted": "2026-11-27",
+      "checked": "2026-12-30",
+      "likes": 26506,
+      "duration": "7:11",
+      "description": "A creature attacks a cruise ship. A submarine crew has ten minutes to lead it away from the passengers before the navy fires.",
+      "tools": [
+        "Higgsfield AI",
+        "DaVinci Resolve"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=kJi_Z4IeE_A",
+      "steps": [
+        {
+          "label": "Direct the rescue",
+          "text": "Mostafa Disha wrote and directed the film. He credits Higgsfield AI for production and DaVinci Resolve for the edit.",
+          "source": "https://www.youtube.com/watch?v=kJi_Z4IeE_A"
+        },
+        {
+          "label": "See the breakdown",
+          "text": "The filmmaker returns to the original idea, the images and the edit in a separate making-of video.",
+          "source": "https://www.youtube.com/watch?v=QfpHx_1ICPU"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-the-last-message",
+      "title": "The Last Message",
+      "creator": "Eigi and AI",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=U4_NdVPaI9M",
+      "url": "https://amusehall.com/videos/yt-the-last-message/",
+      "cover": "https://amusehall.com/film-previews/yt-the-last-message/564bda098eb2cc6a.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-30",
+      "likes": 1922,
+      "duration": "8:13",
+      "description": "A woman examines a photograph after receiving a message from a sister who disappeared three years earlier. The search takes her to a deserted station.",
+      "tools": [
+        "Dreamina Drama Studio"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=U4_NdVPaI9M",
+      "steps": [
+        {
+          "label": "Start with the mystery",
+          "text": "Eigi and AI entered the story and style in Dreamina’s Short Drama Agent. The creator shows the episode outlines, script and recurring character assets.",
+          "source": "https://www.youtube.com/watch?v=U4_NdVPaI9M"
+        },
+        {
+          "label": "Change a scene before finishing",
+          "text": "At 3:58 the creator demonstrates editing a scene in conversation with the agent. Storyboarding and clip generation follow at 4:46.",
+          "source": "https://www.youtube.com/watch?v=U4_NdVPaI9M"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-saving-private-sardina",
+      "title": "Saving Private Sardina",
+      "creator": "The Grotlings",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=yUfj91I6BBE",
+      "url": "https://amusehall.com/videos/yt-saving-private-sardina/",
+      "cover": "https://amusehall.com/film-previews/yt-saving-private-sardina/303bcbabc41dc02f.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-30",
+      "likes": 1480,
+      "duration": "3:05",
+      "description": "A group of tiny Sardinas has to cross a black beach. Crabs wait in the sand and hungry birds circle overhead.",
+      "tools": [
+        "Midjourney",
+        "Seedance 2.5",
+        "Suno",
+        "DaVinci Resolve"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=yUfj91I6BBE",
+      "steps": [
+        {
+          "label": "Design the cast",
+          "text": "SOLO wrote, designed and directed this episode of The Grotlings. The credits name Midjourney for character design and Seedance 2.5 for video.",
+          "source": "https://www.youtube.com/watch?v=yUfj91I6BBE"
+        },
+        {
+          "label": "Finish the episode",
+          "text": "SOLO credits Suno for music and DaVinci Resolve for editing and color.",
+          "source": "https://www.youtube.com/watch?v=yUfj91I6BBE"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-paper-crane-platform",
+      "title": "The Paper Crane",
+      "creator": "Crypto Dreams",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=WGDL5nsK5Tw",
+      "url": "https://amusehall.com/videos/yt-paper-crane-platform/",
+      "cover": "https://amusehall.com/film-previews/yt-paper-crane-platform/49f0626e0d73bd12.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 1259,
+      "duration": "10:36",
+      "description": "Two people sit together on a rainy railway platform. A folded paper crane moves in the palm of a hand.",
+      "tools": [
+        "Seedance 2.6",
+        "Seedance 2.6 Flash",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=WGDL5nsK5Tw",
+      "steps": [
+        {
+          "label": "Start from one photo",
+          "text": "Crypto Dreams used one reference image and a Seedance 2.6 prompt for the pair, their dialogue, the sound of rain and the camera move. A second generation supplied the ending.",
+          "source": "https://www.youtube.com/watch?v=WGDL5nsK5Tw"
+        },
+        {
+          "label": "Cut to the crane",
+          "text": "The creator used Seedance 2.6 Flash for the close-up of the moving crane and edited the shots in CapCut Web.",
+          "source": "https://www.youtube.com/watch?v=WGDL5nsK5Tw"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-soldier-train",
+      "title": "One soldier against a train",
+      "creator": "TechieSA (@TechieBySA)",
+      "platform": "X",
+      "post": "https://x.com/TechieBySA/status/2138004037429829876",
+      "url": "https://amusehall.com/videos/x-soldier-train/",
+      "cover": "https://amusehall.com/film-previews/x-soldier-train/67bce6e8e94dfc5f.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 1225,
+      "duration": "0:39",
+      "description": "A soldier races from carriage to carriage, then takes the fight outside the moving train. TechieSA credits Kling 4.5 for the clip.",
+      "tools": [
+        "Kling 4.5"
+      ],
+      "aiSource": "https://x.com/TechieBySA/status/2138004037429829876",
+      "steps": [
+        {
+          "label": "Stage the train fight",
+          "text": "TechieSA identifies this as a Kling 4.5 action sequence set during the Second World War.",
+          "source": "https://x.com/TechieBySA/status/2138004037429829876"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-sentinel-war",
+      "title": "Sentinel War",
+      "creator": "VIXION",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=5MGYR-tTw0Y",
+      "url": "https://amusehall.com/videos/yt-sentinel-war/",
+      "cover": "https://amusehall.com/film-previews/yt-sentinel-war/784c6b630d2a2a40.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-30",
+      "likes": 1057,
+      "duration": "2:10",
+      "description": "Wolverine and Cyclops fight an army of machines. VIXION made this unofficial fan film and credits the original characters to their owners.",
+      "tools": [
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=5MGYR-tTw0Y",
+      "steps": [
+        {
+          "label": "Animate the fight",
+          "text": "VIXION credits AI-generated images for the visuals and Kling 4.5 Preview for the animation.",
+          "source": "https://www.youtube.com/watch?v=5MGYR-tTw0Y"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-a-christmas-carol",
+      "title": "A Christmas Carol",
+      "creator": "Videostate",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=S5JI7-C4r74",
+      "url": "https://amusehall.com/videos/yt-a-christmas-carol/",
+      "cover": "https://amusehall.com/film-previews/yt-a-christmas-carol/71ca91ec166b70ec.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-30",
+      "likes": 750,
+      "duration": "3:25",
+      "description": "Scrooge counts coins by candlelight while snow falls outside. Director Jan-Willem Blom returns to the ghost story at the heart of Dickens’ Christmas tale.",
+      "tools": [
+        "Midjourney V9",
+        "Nano Banana Pro",
+        "Seedance 2.6",
+        "Kling 4.5",
+        "ElevenLabs",
+        "Topaz Astra"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=S5JI7-C4r74",
+      "steps": [
+        {
+          "label": "Build the Victorian streets",
+          "text": "Videostate credits Midjourney V9 for visual development and Nano Banana Pro for characters and environments.",
+          "source": "https://www.youtube.com/watch?v=S5JI7-C4r74"
+        },
+        {
+          "label": "Animate and narrate",
+          "text": "Seedance 2.6 and Kling 4.5 handled animation. Videostate names ElevenLabs for narration and Topaz Astra for upscaling.",
+          "source": "https://www.youtube.com/watch?v=S5JI7-C4r74"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-the-lone-avenger",
+      "title": "The Lone Avenger",
+      "creator": "AI Gorilla's Virtual Theater",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=dvZB4pvdYzg",
+      "url": "https://amusehall.com/videos/yt-the-lone-avenger/",
+      "cover": "https://amusehall.com/film-previews/yt-the-lone-avenger/3779faa5b402a6e5.webp",
+      "posted": "2026-12-28",
+      "checked": "2026-12-30",
+      "likes": 743,
+      "duration": "9:56",
+      "description": "A samurai loses an arm in the snow and wakes up in a city in 2077. Learning to fight with a mechanical arm gives him a way back.",
+      "tools": [
+        "Higgsfield Anime Studio"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=dvZB4pvdYzg",
+      "steps": [
+        {
+          "label": "Connect two eras",
+          "text": "Director Paul Liu made the anime in Higgsfield Anime Studio. The creator identifies Higgsfield as the film’s sponsor.",
+          "source": "https://www.youtube.com/watch?v=dvZB4pvdYzg"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-signal-in-the-desert",
+      "title": "The Signal",
+      "creator": "𝘉𝘭𝘰𝘤𝘬𝘝𝘦𝘳𝘴𝘦 𝘈𝘐",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=X2CBFwl6BNQ",
+      "url": "https://amusehall.com/videos/yt-signal-in-the-desert/",
+      "cover": "https://amusehall.com/film-previews/yt-signal-in-the-desert/b0ebd63fc5568eb0.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-30",
+      "likes": 589,
+      "duration": "5:48",
+      "description": "An explorer crosses a dark volcanic plain toward an upright stone. The opening glimpse of the alien beacon lasts just seven seconds.",
+      "tools": [
+        "SiftQ",
+        "MiniMax H3"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=X2CBFwl6BNQ",
+      "steps": [
+        {
+          "label": "Test one direction",
+          "text": "BlockVerse AI made the scene with a version of MiniMax H3 adapted by SiftQ. The creator introduces the single-prompt experiment at 1:30.",
+          "source": "https://www.youtube.com/watch?v=X2CBFwl6BNQ"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-the-seedlings",
+      "title": "The Seedlings",
+      "creator": "Higgsfield Animation",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=-M_xe0qRhhA",
+      "url": "https://amusehall.com/videos/yt-the-seedlings/",
+      "cover": "https://amusehall.com/film-previews/yt-the-seedlings/8cdcb0f3331f6f18.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-30",
+      "likes": 578,
+      "duration": "25:08",
+      "description": "Hands rise from a flooded field. Higgsfield Animation shows how the team changed the performances and ending of its horror short.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Soul 2.0",
+        "Higgsfield Anime Studio"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=-M_xe0qRhhA",
+      "steps": [
+        {
+          "label": "Test the script",
+          "text": "The team worked in one Claude conversation and used a second agent to test the script. It developed the characters in Soul 2.0 and the scenes in Anime Studio.",
+          "source": "https://www.youtube.com/watch?v=-M_xe0qRhhA"
+        },
+        {
+          "label": "Direct another take",
+          "text": "At 13:50 the team compares two performances. It then changes the ending and works on continuity and the final fight.",
+          "source": "https://www.youtube.com/watch?v=-M_xe0qRhhA"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-mia-at-the-station",
+      "title": "Mia at the station",
+      "creator": "Nera Future",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=ktceYkh6Gig",
+      "url": "https://amusehall.com/videos/yt-mia-at-the-station/",
+      "cover": "https://amusehall.com/film-previews/yt-mia-at-the-station/cb65c7a5b1e7c9cf.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-30",
+      "likes": 411,
+      "duration": "6:47",
+      "description": "Mia waits beside a train in the snow. The red scarf and green coat carry through the crowded platform and a conversation by the tracks.",
+      "tools": [
+        "Nano Banana 3",
+        "Kling 4.5 Preview",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=ktceYkh6Gig",
+      "steps": [
+        {
+          "label": "Keep the colors fixed",
+          "text": "Nera Future put exact color codes on the character sheet in Nano Banana 3. At 2:11 the creator shows how to correct a single area of a storyboard with a mask.",
+          "source": "https://www.youtube.com/watch?v=ktceYkh6Gig"
+        },
+        {
+          "label": "Hold the camera still",
+          "text": "At 2:55 the creator uses Kling 4.5 Preview for the crowd scene with a steady camera. The next section covers dialogue, lip sync and sound. The final edit is in CapCut Web.",
+          "source": "https://www.youtube.com/watch?v=ktceYkh6Gig"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-two-earths-collide",
+      "title": "Two Earths Collide",
+      "creator": "MANJESH VFX EDITs",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=QVpSo7WioDY",
+      "url": "https://amusehall.com/videos/yt-two-earths-collide/",
+      "cover": "https://amusehall.com/film-previews/yt-two-earths-collide/d50de1fdb0fe168c.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-30",
+      "likes": 403,
+      "duration": "9:25",
+      "description": "A second Earth looms over the city. A young man in headphones looks up from a rooftop as birds scatter.",
+      "tools": [
+        "Seedance 2.6",
+        "OpenArt"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=QVpSo7WioDY",
+      "steps": [
+        {
+          "label": "Plan the effects shots",
+          "text": "Manjesh VFX Edits shows the character sheet and credits the shots to Seedance 2.6 in OpenArt. At 4:14 the creator compares a separate fight scene with an earlier model.",
+          "source": "https://www.youtube.com/watch?v=QVpSo7WioDY"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-santa-mail",
+      "title": "Santa Mail",
+      "creator": "Dreamina",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+      "url": "https://amusehall.com/videos/yt-santa-mail/",
+      "cover": "https://amusehall.com/film-previews/yt-santa-mail/605758b027895203.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-30",
+      "likes": 366,
+      "duration": "13:48",
+      "description": "Michael is 67 and starting a new job interpreting letters to Santa. He keeps getting the wishes wrong until a child writes asking for his father back.",
+      "tools": [
+        "Dreamina",
+        "Seedance 2.6",
+        "HappyWan"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+      "steps": [
+        {
+          "label": "Read between the lines",
+          "text": "Dreamina credits Seedance 2.6 and HappyWan for the film. The studio does not assign individual shots to either model.",
+          "source": "https://www.youtube.com/watch?v=ZkehcuPsmIc"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-rabbit-hammer",
+      "title": "The rabbit with a hammer",
+      "creator": "Robin Delta (@heyrobinai)",
+      "platform": "X",
+      "post": "https://x.com/heyrobinai/status/2137979942998888461",
+      "url": "https://amusehall.com/videos/x-rabbit-hammer/",
+      "cover": "https://amusehall.com/film-previews/x-rabbit-hammer/fb30e8ce8cd634fb.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 359,
+      "duration": "0:32",
+      "description": "A bulky red rabbit with a hammer faces an armed opponent on a snowy road. Robin Delta based the fight on a story played out with childhood toys.",
+      "tools": [
+        "Seedance 2.6",
+        "Dreamina Canvas"
+      ],
+      "aiSource": "https://x.com/heyrobinai/status/2137979942998888461",
+      "steps": [
+        {
+          "label": "Turn a toy fight into a film",
+          "text": "Robin Delta took the childhood idea to Dreamina Canvas and made the short with Seedance 2.6.",
+          "source": "https://x.com/heyrobinai/status/2137979942998888461"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-speedboat-chase",
+      "title": "The speedboat chase",
+      "creator": "WealthWise",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=MoRKx4_ZA-U",
+      "url": "https://amusehall.com/videos/yt-speedboat-chase/",
+      "cover": "https://amusehall.com/film-previews/yt-speedboat-chase/d3c9610dd59a2b50.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-30",
+      "likes": 344,
+      "duration": "10:42",
+      "description": "An officer calls for help from the dock. Out on the water, a helicopter closes in on a speedboat as a passenger shouts a warning.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Codex",
+        "Kling 4.5",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=MoRKx4_ZA-U",
+      "steps": [
+        {
+          "label": "Build the cast",
+          "text": "WealthWise describes creating the characters and directing the scenes in a workflow using ChatGPT and Higgsfield. The creator names GPT-6.3 Astra, Codex and Kling 4.5 for the anime short.",
+          "source": "https://www.youtube.com/watch?v=MoRKx4_ZA-U"
+        },
+        {
+          "label": "Finish the chase",
+          "text": "The tutorial covers keeping the characters consistent across shots, then editing the footage with music, sound effects and subtitles.",
+          "source": "https://www.youtube.com/watch?v=MoRKx4_ZA-U"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-titan-final-fall",
+      "title": "Titan: The Final Fall",
+      "creator": "AI Wisdom",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=TEqVCp5NGMQ",
+      "url": "https://amusehall.com/videos/yt-titan-final-fall/",
+      "cover": "https://amusehall.com/film-previews/yt-titan-final-fall/17e988fa9c169e76.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-30",
+      "likes": 336,
+      "duration": "7:51",
+      "description": "A giant advances on a walled city. Inside a stone hall, a fighter reaches for a sword lit by a blue glow.",
+      "tools": [
+        "Seedream 5.5",
+        "Seedance 2.5",
+        "Seedance3.tools"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=TEqVCp5NGMQ",
+      "steps": [
+        {
+          "label": "Build the trailer",
+          "text": "AI Wisdom demonstrates still image generation with Seedream 5.5 and motion with Seedance 2.5. The creator identifies Seedance3.tools as the sponsor.",
+          "source": "https://www.youtube.com/watch?v=TEqVCp5NGMQ"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-steppes-duel",
+      "title": "A soldier on the steppe",
+      "creator": "TechieSA (@TechieBySA)",
+      "platform": "X",
+      "post": "https://x.com/TechieBySA/status/2137907797169721571",
+      "url": "https://amusehall.com/videos/x-steppes-duel/",
+      "cover": "https://amusehall.com/film-previews/x-steppes-duel/587c1fec8e179af4.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-30",
+      "likes": 325,
+      "duration": "0:28",
+      "description": "A modern soldier faces warriors carrying round shields. The clash sends up enough dust to hide the fighters.",
+      "tools": [
+        "Seedance 2.5",
+        "TapNow"
+      ],
+      "aiSource": "https://x.com/TechieBySA/status/2137907797169721571",
+      "steps": [
+        {
+          "label": "Stage the encounter",
+          "text": "TechieSA used Seedance 2.5 through TapNow to imagine a Navy SEAL fighting Mongol warriors.",
+          "source": "https://x.com/TechieBySA/status/2137907797169721571"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-o-holy-night",
+      "title": "O Holy Night: The Nativity Story",
+      "creator": "Fantasy Allure AI",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=A6fX1Nm-G74",
+      "url": "https://amusehall.com/videos/yt-o-holy-night/",
+      "posted": "2026-12-23",
+      "checked": "2026-12-30",
+      "likes": 301,
+      "duration": "4:09",
+      "description": "Fantasy Allure AI retells the Nativity through AI-generated images and music.",
+      "tools": [
+        "Suno"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=A6fX1Nm-G74",
+      "steps": [
+        {
+          "label": "Score the journey",
+          "text": "The creator made the music with Suno and identifies the images and music as their own AI work.",
+          "source": "https://www.youtube.com/watch?v=A6fX1Nm-G74"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "yt-before-the-cell-games",
@@ -10033,6 +11011,24 @@
           "source": "https://www.youtube.com/watch?v=YY-M5bxTY28"
         }
       ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-no-one-returns",
+      "title": "No One",
+      "creator": "bsquaredpix",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=mXyX02t6PW4",
+      "url": "https://amusehall.com/videos/yt-no-one-returns/",
+      "cover": "https://amusehall.com/film-previews/yt-no-one-returns/a66deb41f1773b4b.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-30",
+      "likes": 730,
+      "duration": "11:32",
+      "description": "Three astronauts return to Earth after 18 months away. The lights are on in the cities below, but nobody answers their calls.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=mXyX02t6PW4",
+      "steps": [],
       "prompts": []
     },
     {
