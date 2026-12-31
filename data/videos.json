@@ -1,6 +1,448 @@
 {
   "videos": [
     {
+      "slug": "yt-knight-fever",
+      "title": "Knight Fever",
+      "creator": "AI Andy",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=JzvmZaCE7Ig",
+      "url": "https://amusehall.com/videos/yt-knight-fever/",
+      "cover": "https://amusehall.com/film-previews/yt-knight-fever/3e33d65544156b8f.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 2459,
+      "duration": "0:48",
+      "description": "A tiny knight takes on a giant, a goblin and a dragon. One windup plays out twice on the same screen, with a different rhythm in each version.",
+      "tools": [
+        "Kling 4.5",
+        "Muse Video 2"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=JzvmZaCE7Ig",
+      "steps": [
+        {
+          "label": "Compare the hits",
+          "text": "AI Andy gave both models the same 24-second direction. The upper panel shows Kling 4.5 at 1080p and the lower panel shows Muse Video 2 at 720p.",
+          "source": "https://www.youtube.com/watch?v=JzvmZaCE7Ig"
+        },
+        {
+          "label": "Hold the contact",
+          "text": "The prompt asks for a fast approach, two seconds of slow contact in profile and a sudden return to full speed. It also specifies the squeaks, pops and armor sounds.",
+          "source": "https://www.youtube.com/watch?v=JzvmZaCE7Ig"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The same three hits for both models",
+          "kind": "full",
+          "text": "24s Pixar-style 3D fantasy slapstick, original characters. Sunlit castle courtyard, apricot rim light, cool shadows, vivid tactile detail. Short barrel-chested adult knight, curled dark moustache, battered cobalt enamel armor, brass-riveted pauldrons, raised blue visor. One opponent at a time.\n\nThe stars are THREE ultra slow-motion impacts. Fast approach, then a steady tight profile showing contact continuously for TWO full screen seconds. Faces squash like soft putty around the rigid glove or boot, ripples travel out, then spring back intact. Snap to real speed for each launch. Playful, harmless. Whirrs, elastic squeaks, bassy pops and armor clinks only. No music, speech, text or injuries.\n\n0–7s. Open mid-windup. A colossal bearded giant stoops to sneer at him. Knight plants his boots and windmills his clenched RIGHT fist faster and faster, moustache fluttering. He coils low and drives a right uppercut under the chin. SUPER SLOW close-up, chin folds up around the fist, beard billows, cheeks bunch up over his eyes. POP! Wide, giant rockets skyward over the tower.\n\n7–13s. Knight lands, turns hips and shoulders the other way. Close on his LEFT hand opening flat. Whip with his left palm into a grinning green goblin's cheek. SUPER SLOW, cheek wraps around palm like dough, nose bends sideways, long ears lag then whip across. SNAP! Wide, goblin pinwheels into hay.\n\n13–21s. Great crimson dragon lowers its head to boot height. Low shot on boots, quick step, cross-step, plant. Full body wide, knight leaps and spins 360 degrees into a kung fu heel kick. SUPER SLOW profile, heel sinks into dragon cheek, muzzle buckles in waves, amber eyes bulge, tiny horns wobble. BOOM! Wide, dragon sails backwards through a cloud, leaving a dragon-shaped hole.\n\n21–24s. He sticks the landing. Beat. Joyful goofy victory dance, heel-toe shuffle, shoulders bouncing, both fists pumping overhead. End mid-groove.",
+          "source": "https://www.youtube.com/watch?v=JzvmZaCE7Ig",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-ronin-snow",
+      "title": "Ronin in the snow",
+      "creator": "Ronin (@DeRonin_)",
+      "platform": "X",
+      "post": "https://x.com/DeRonin_/status/2138375323964117469",
+      "url": "https://amusehall.com/videos/x-ronin-snow/",
+      "cover": "https://amusehall.com/film-previews/x-ronin-snow/58f21e5b082f63cb.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 1590,
+      "duration": "4:03",
+      "description": "A child kneels beside a wounded figure in the snow. Ronin shows how the character drawings, camera directions and checks for mistakes fit together across a four-minute animation.",
+      "tools": [
+        "Claude Opus 5.6",
+        "Kling 4.5",
+        "Higgsfield MCP 3.0",
+        "NB3"
+      ],
+      "aiSource": "https://x.com/DeRonin_/status/2138375323964117469",
+      "steps": [
+        {
+          "label": "Introduce the cast",
+          "text": "Ronin puts the cast and locations on a numbered sheet, holds it for half a second, then cuts it out of the edit. Later chapters open on the previous final frame.",
+          "source": "https://x.com/DeRonin_/status/2138375354561536385"
+        },
+        {
+          "label": "Plan the cuts",
+          "text": "Claude turns approved story beats into a timed table. Ronin asks for fast cuts in fights and longer holds when the characters react.",
+          "source": "https://x.com/DeRonin_/status/2138375358667788343"
+        },
+        {
+          "label": "Direct a chapter",
+          "text": "The torch circle is Ronin’s example of a 15-second chapter. The style placeholder is in the original. The other directions are reusable production instructions.",
+          "source": "https://x.com/DeRonin_/status/2138375370139377723"
+        },
+        {
+          "label": "Check each take",
+          "text": "Ronin reviews small sets of frames against the shot list, looking for changes in faces, lost details and fighters switching sides.",
+          "source": "https://x.com/DeRonin_/status/2138375378901053807"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Reference sheet",
+          "kind": "full",
+          "text": "Compose a reference sheet for this short: numbered panels on a dark background. Panel 1: the hero full body. Panels 2–3: his face front and three-quarter. Next panels: every other character, one each. Last panels: every location. Then write the opening rule for the video prompt",
+          "source": "https://x.com/DeRonin_/status/2138375354561536385",
+          "excerpt": false
+        },
+        {
+          "label": "Opening frame rule",
+          "kind": "full",
+          "text": "START FRAME = REFERENCE SHEET. Hold the sheet completely still for the first half second, then HARD CUT into the film. The sheet never comes back. Everyone looks exactly like their numbered panel: faces, hair, clothes, colors, line. Poses and action come only from the text below",
+          "source": "https://x.com/DeRonin_/status/2138375354561536385",
+          "excerpt": false
+        },
+        {
+          "label": "Shot table template",
+          "kind": "full",
+          "text": "Turn the approved beats into a shot table for a 45-second chapter. Columns: time / shot size / camera move / action / VFX / sound. Rules: fights 0.8–1.5s per shot, emotional moments 3–5s held, never the same shot size twice in a row, jump from extreme wide to extreme close-up and skip mediums, every attack aimed at the body and lands, a quiet beat before the biggest hit, first row is always 0–0.5s SAME FRAME as the start image",
+          "source": "https://x.com/DeRonin_/status/2138375358667788343",
+          "excerpt": false
+        },
+        {
+          "label": "Chapter three example",
+          "kind": "full",
+          "text": "RONIN. CHAPTER 3: THE CIRCLE. A 15-second anime sequence. [STYLE BIBLE]. Li Jin, alone, walks into a ring of hundreds of straw-hatted villagers holding torches, and smiles. Starts exactly on the start image, ends exactly on the end image. Sound effects only, no music, no subtitles, no text\n\nLI JIN: a small boy about ten, spiky black hair in a short topknot, dark blue sleeveless tunic, orange-brown trousers, red cloth on both forearms, bare feet in straw sandals, a scrape on his cheek, the same face in every shot\n\nTHE VILLAGERS: hundreds of short figures in wide conical straw hats and straw capes, faces in shadow under the hats, each holding a torch\n\nPOSITIONS: Li Jin always center of the ring; the house with lit windows always behind the ring at the top of frame\nNATURAL COLORS: fire is yellow-orange with a white core, never red; skin warm, never purple\nSHARPNESS: every frame crisp, no motion blur, speed shown with speed lines and flying snow\n\n0–0.5s SAME FRAME as the start image: extreme wide, high angle, Li Jin a tiny figure in the snow. Movement resumes in this shot\n0.5–4s Camera descends slowly as torches light up one by one and close into a ring. Crackling fire, wind\n4–7s Low angle behind the front row: hats and torches fill the bottom of frame, Li Jin small in the middle\n7–10s Top-down, slow rotation: a perfect ring of torches, one boy in the center, snow drifting\n10–13s Extreme close-up, Li Jin's face in profile, torchlight on the scrape, eyes narrowing. Silence except the fire\n13–15s He smiles, corner of the mouth. END FRAME, matching the end image EXACTLY. One heartbeat",
+          "source": "https://x.com/DeRonin_/status/2138375370139377723",
+          "excerpt": false
+        },
+        {
+          "label": "Take review instructions",
+          "kind": "full",
+          "text": "After every batch run QC on the small contact sheets, max 4 per look. Fail a take if: a character's locked hook is missing (arrows, mask, cracks), a face or design changes, someone swaps sides, a frame is empty or fully white/black, blur over a face, black bars, a fighter strikes at air, or the first frame doesn't match the start image. For every fail: chapter, timecode range, what broke, one line. Passed takes go to 03 keepers",
+          "source": "https://x.com/DeRonin_/status/2138375378901053807",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-distortion-lake",
+      "title": "Giratina vs. Jirachi",
+      "creator": "ashen (@ashen_one)",
+      "platform": "X",
+      "post": "https://x.com/ashen_one/status/2138308104169099658",
+      "url": "https://amusehall.com/videos/x-distortion-lake/",
+      "cover": "https://amusehall.com/film-previews/x-distortion-lake/8789eb555f455862.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 1401,
+      "duration": "1:54",
+      "description": "A golden star faces a coiled dragon above a lake. Ashen used the same wide shot to set up both sides of the fight, then cut together two versions of the collision.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "Voyager",
+        "Nano Banana 3"
+      ],
+      "aiSource": "https://x.com/ashen_one/status/2138308104169099658",
+      "steps": [
+        {
+          "label": "Set the opening frame",
+          "text": "Ashen made the opening still in Nano Banana 3 and animated it in Kling 4.5 Preview on Voyager. Each shot through scene five hands its last frame to the next.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link"
+        },
+        {
+          "label": "Stage the collision",
+          "text": "Both opponents charge up from the same wide image. Ashen used take 08B for the explosion and took the flashes and their sound from 08A. The guide includes all twelve prompts, the frames and the edit timings.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link"
+        },
+        {
+          "label": "Watch the breakdown",
+          "text": "Ashen walks through the fight in a separate tutorial. The settings and both versions of the collision are linked in its description.",
+          "source": "https://www.youtube.com/watch?v=eYiAkmzE6_E"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "00 · Opening artwork",
+          "kind": "full",
+          "text": "A single cinematic widescreen anime illustration of a Pokémon showdown in the Distortion World. On the left, towering Giratina in its correct Origin Forme, airborne serpentine grey body coiling back into the sky, no legs, gold rib hoops over red and black striped chest, golden mask, glowing red eyes and six separate black ribbon tendrils ending in red spikes. On the right closer to the camera a small but clearly readable Jirachi, white body, yellow three-pointed star headdress, three turquoise wish tags, teal cheek marks, two long trailing yellow streamers, determined open eyes. Both in three quarter profile looking directly at each other across a clear gap. Freeze the instant before the first move. Violet energy gathers at Giratina's jaws, a golden star shines between Jirachi's hands. Dramatic difference in scale. Inverted waterfalls and floating mossy islands behind them reflected in a midnight lake, comet overhead. Crisp hand-inked silhouettes, bold cel shadows, luminous rim light and finely painted anime feature film background. No lettering, borders or UI.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "01 · Distortion Lake",
+          "kind": "full",
+          "text": "Theatrical hand-drawn Japanese 2D animation. Full bleed widescreen. Open exactly on @image_1.\nCHARACTER\nGiratina Origin Forme on left, immense legless serpentine body, gold mask, striped belly, six black red-tipped tendrils. Violet energy.\nJirachi on right, tiny white body, yellow star head, three turquoise wish tags, two streaming gold ribbons. Golden energy. Only these two. Keep faces, markings, scale and anatomy consistent.\nDRAWING\nFine ink contours, sharp cel shadows, deep painted layers of floating islands, waterfalls and mirrored lake. Violet and gold light sweeps across the opposing faces and reflects in spray.\nANIMATION\n24 fps theatrical sakuga. Track the arc of each attack. Show contact, compression and recoil. Tendrils and ribbons trail through turns. One continuous aerial chase with hard cuts on movement.\nSCENE\n[0–2s] Wide into water-level tracking. Giratina fires the violet orb immediately. Jirachi catches it on a thin gold shield. The shield bows inward, driving Jirachi backwards across the lake carving twin wakes.\n[2–5s] Chase just behind Jirachi as it rolls off the blast, weaving through two whipping tendrils. Jirachi fires three gold stars straight at Giratina. A violet portal opens before its mask and swallows them.\n[5–7s] Cut behind Jirachi. A matching violet exit opens at its back. Its own three stars shoot out. Jirachi corkscrews between them by inches, tags snapping. Close on its eyes tracking the exit.\n[7–10s] Fast profile. Jirachi feints another volley. Giratina opens the same portal. This time Jirachi dives THROUGH the exit backwards, ribbons curling into the vortex.\n[10–13s] Reverse angle at Giratina's mask. Jirachi rockets out of the entrance as a blazing gold comet. Giratina crosses its tendrils to block. One silent black and white impact drawing. The guard buckles. A gold shock ring blows the waterfalls sideways.\n[13–15s] Pull wide. Giratina recoils in a huge coil through a curtain of spray. Jirachi brakes above the parted lake, ribbons overtaking its shoulders. End with both visible as water crashes back.\nSOUND\nDeep resonant creature roar, high bright answering cry, slicing wind, glassy portal suction, sharp ribbon snaps, sudden silence then thunderous bass impact and falling water. No music, speech, lettering or subtitles.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "02 · Meteor Shower",
+          "kind": "full",
+          "text": "Hand-drawn Japanese theatrical 2D anime. Continue directly from @image_1 as the first full-screen frame. The two water plumes are falling back into the lake.\nCHARACTER\nJirachi, tiny white body, yellow three-point star head, turquoise tags and two gold ribbons, foreground facing away. Only Jirachi attacks. Giratina Origin Forme in the distance, immense legless segmented serpent with gold mask, red eyes, striped belly and six black red-tipped tendrils. Only evades and recovers. Keep their sizes and designs consistent.\nDRAWING\nCrisp ink, cel shadows, painted floating islands and waterfalls. Burning rocky meteors with charcoal cores and molten gold fissures, growing dramatically larger at each pass. Violet portals. Firelight sweeps over the water.\nANIMATION\n24 fps. Follow the leading motion then let ribbons and tendrils whip after it. Cut on motion, show actual contact and weight. Reserve the sole monochrome impact drawing for the giant meteor.\nSCENE\n[0–2s] Rush past Jirachi's shoulder as it thrusts both hands skyward. A gold pulse races up into the clouds. Hundreds of points ignite overhead, reflected in the lake.\n[2–5s] Lateral chase. A volley of small flaming stones streaks downward. Giratina slaloms low between them, folds into a violet portal and exits high above the lake. Splashes chase its tail.\n[5–8s] Now house-sized boulders. Giratina twists through a closing gap, dives through another portal and emerges over a rocky shore. A near miss tears a huge furrow through stone. The whole shore suddenly goes dark.\n[8–10s] Low angle from beneath Giratina. It looks up. One mountain-sized meteor fills the sky, already too close. A new portal barely begins to open.\n[10–12s] Clear profile. The meteor slams squarely onto Giratina's armored back BEFORE it can escape. One silent inverted frame. Its long body buckles under the mass. Follow it straight down into the rocky lakeshore. Bedrock caves in, the meteor shatters and a wall of water races outward.\n[12–15s] Stay low inside the crater. Giratina lies flattened, armor scorched and chipped, tendrils limp. Red eyes flare. It strains upward, lifts its heavy head and violently shakes loose a cascade of stones and ash. Finish upright, battered but defiant, facing Jirachi across the water.\nSOUND\nBright wish chime, descending whistles deepening into a massive roar, portal suction, sudden silence then a crushing bass impact, rockfall and an exhausted growl. No music, dialogue or text.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "03 · Giratina’s Revenge",
+          "kind": "full",
+          "text": "Theatrical Japanese 2D anime, 30 seconds. Continue from @image_1 exactly. Full bleed widescreen.\nCHARACTER\nGiratina Origin Forme rises on the right in the meteor crater, scorched gold mask, glowing red eyes, long legless grey serpent with red and black stripes, six black tendrils with red tips. Commands black-violet portals and shadow beams.\nThe tiny gold point above the distant left rim is Jirachi. Tiny white floating body, yellow three-point star head, three teal wish tags, black oval eyes with turquoise tear markings beneath, two long gold streamers. Only these two characters.\nDRAWING\nPrecise ink contours and sculpted cel shadows. Painted layers of inverted mountains and upward waterfalls. Violet rim light on the dark side of every form. Keep Jirachi's pale silhouette legible inside the black magic. Reserve pure white for the last shot.\nANIMATION\n24 fps hand drawn. Hard cuts on action. Follow mass through recoil. Ribbons trail behind changes of direction. The final eight seconds slow to absolute stillness and then an intense awakening.\nSCENE\n[0–3s] Giratina straightens out of the dust, red eye narrowing. A dark sphere compresses between its jaws. A small purple ring opens directly in front of its mouth.\n[3–6s] Cut to Jirachi watching Giratina in the distance. A matching portal silently unfolds just BEHIND Jirachi's back, visible to us alone. Giratina fires into the small ring. The beam erupts from behind Jirachi and sends it tumbling forward into a giant black vortex.\n[6–9s] Giratina dives after it. Chase through the vortex and roll the camera 180 degrees. Emerge in an inverted world with a lake overhead, waterfalls rising and shattered mountains hanging down into a starless abyss.\n[9–13s] Center Jirachi alone in empty space. Pull far back as one black portal opens above it, then a ring of twelve, then a hundred surrounding it in a huge hollow sphere. A violet shadow ball ignites inside each opening. Giratina coils beyond the sphere.\n[13–16s] Jirachi clasps its hands. Protect blooms as a clear mint-green faceted globe around it. The first three narrow violet beams strike from opposite directions. The shell visibly dents, holds, then a hairline crack races across it.\n[16–19s] Close on Jirachi straining. Dozens more beams hammer the same crack. The mint shield shatters outward into distinct luminous shards. Hold a breath of silence on Jirachi suddenly exposed.\n[19–22s] Extreme wide. ALL remaining shadow beams converge from every direction directly onto Jirachi. A single black silhouette at the center, a violent purple implosion, a shock ring that ripples the overhead lake. The beams cut off together.\n[22–25.5s] Sound falls away. Jirachi drifts limp and motionless in midair, eyes shut, head bowed, streamers slack, soot on its star tips. No ground. Let the stillness last. A few embers rise past it.\n[25.5–28s] Slow push into a perfectly frontal extreme close-up framing BOTH closed eyes. They snap open with fierce focus. Gold kindles deep in both pupils.\n[28–30s] Both eyes fill the frame. A tiny brilliant shooting star streaks left to right across EACH pupil in exact synchrony, trailing a delicate gold tail. Hold the reflections clearly before the gold blooms into solid brilliant white across the entire screen. End on pure white.\nSOUND\nLow growl, reversed suction, sharp shadow beam whines, crystalline shield strain and glass shatter, colossal bass collapse. Near silence during the drift. Two bright chimes on the stars, rising shimmer into white. No music, speech, captions or lettering.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "04 · Celestial Awakening",
+          "kind": "full",
+          "text": "10 second theatrical Japanese 2D anime transformation. Open on the full white flash of @image_1. One character only: Jirachi, the tiny wish Pokémon. Preserve its iconic silhouette and tiny size throughout. Broad golden three-pointed star head with three short turquoise wish tags, white face with two large dark eyes and teal triangular cheek marks, tiny white body, two short white arms, two little feet, two long golden ribbon tails. No growth or extra limbs.\nDRAWING\nHand-inked cel animation, luminous pearl highlights, subtle iridescent gold. Inverted floating mountains and upward waterfalls in the dark violet distance. Aim for delicate cosmic magic with clear negative space.\n[0–2 s] White recedes from the edges, leaving a single brilliant shooting star streaking down through indigo space. Camera races alongside it. Inside its tapering gold trail reveal Jirachi drifting with eyes closed, soot on its cheeks and drooping tags.\n[2–4 s] A wave of starlight washes from the star tips down to the feet. Soot and scratches lift away as dark motes. Jirachi is fully healed. The ribbons unfurl and rise weightlessly. Eyes open radiant turquoise.\n[4–7 s] Slow camera arc around its full body. Jirachi awakens into an ethereal celestial form. Exactly the same size and shape. Its golden head gleams like opal with tiny constellations shimmering beneath the surface. Two bead-sized planets, one with a fine ring, and three pinprick stars settle into a thin tilted orbit around its waist, passing behind and in front. Keep the face perfectly clear.\n[7–10 s] A breath of silence. Jirachi draws its arms in, then flings them wide and lets out a fierce little battle roar. A single circular golden pressure wave ripples through the distant waterfalls. The glow settles. Hold the last second on the full transformed Jirachi leaning forward, determined eyes locked on an unseen opponent, ribbons streaming behind it, miniature planets still circling. Stay here, no cut to white.\nSOUND\nComet rush, crystalline healing sparkles, resonant energy swell, then a clear fierce high creature cry with a powerful echo. No speech, music, text, health bars or captions.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "05 · The Standoff",
+          "kind": "full",
+          "text": "Hand-drawn theatrical Japanese anime. Open exactly on @image_1. Ten-second prelude ending at the FIRST instant of simultaneous charging. The attacks never fire.\nCHARACTER\nAwakened Jirachi stays tiny, white body, luminous gold three-point star head, teal wish tags and cheek marks, twin gold streamers, bead-sized planets orbiting on a delicate gold ellipse. Giratina Origin Forme is enormous, legless serpentine silver body, red and black striped belly, angular gold mask, red eyes, six flowing black tendrils with red tips. Only these two.\nDRAWING\nCrisp cel shadows, precise ink, indigo stars and distant inverted cliffs with waterfalls rising behind them. Gold versus violet rim lighting. Keep silhouettes clear.\nANIMATION\n24 fps. Fast tracking into abrupt braking, ribbons and tendrils overshoot with momentum. Hard match cuts on the eyes. \nSCENE\n[0–1.6s] Jirachi rockets screen LEFT from the opening pose. Track alongside as the tiny planets accelerate around it, ribbons streaming behind.\n[1.6–3s] Reverse angle. Giratina sees the incoming gold streak. Its red eye narrows. It uncoils and surges screen RIGHT, tendrils snapping back.\n[3–4.6s] Wide profile. Both brake simultaneously FAR APART in midair. Giratina holds the left quarter facing right, Jirachi the right quarter facing left. A vast empty gulf of stars between them. They stare each other down.\n[4.6–6.1s] Snap zoom into Jirachi's furious, focused eyes, looking left. Brows tighten. Its gold orbit reflects across the pupils.\n[6.1–7.6s] Match cut to Giratina's furious face looking right. Push tight on the burning red eye under the gold mask. A low growl.\n[7.6–10s] Return to the SAME locked wide profile. Both remain far apart. Simultaneously a compact white-gold seed ignites between Jirachi's palms and a black-violet seed forms inside Giratina's open jaws. Powerful spiraling currents rush INWARD toward each separate seed. Arcs crawl around each body, nearby debris lifts. Both cores stay small and attached to their owners. Keep the middle completely empty. End abruptly mid-surge with both still visible, still building. No discharge, collision, flash, fade or cutaway.\nSOUND\nTwin rushing passes, sudden hush, heartbeat on each eye shot, rising high crystal tone over deep electric rumble. Cut mid-rise. No music, dialogue or text.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "06 · Solar Charge",
+          "kind": "full",
+          "text": "Six-second theatrical hand-drawn anime insert. Start exactly on @image_1, immediately rush toward the tiny GOLD fighter on the RIGHT. Jirachi alone fills the rest of the shot. It continues charging the existing golden sphere between its hands, facing left. Hold the charge. No beam release.\nCHARACTER\nAwakened Jirachi, tiny white body, luminous yellow three-point star head, three short turquoise wish tags, glossy golden eyes with turquoise cheek markings, two long gold streamers. Preserve its size, face and features.\nDRAWING\nHeavenly late afternoon sunlight floods the indigo sky. Translucent honey, amber and pale lemon rays through drifting star dust. Warm reflected light traveling across crisp cel shadows. Detailed painted planets orbit at different depths, leaving the eyes clear.\n[0–1s] Rocket past the drifting rocks to the right into Jirachi's three-quarter face. The miniature orbit lights up one world at a time: a small coral moon, a larger sapphire planet with tilted rings, an irregular emerald asteroid and a striped peach gas giant.\n[1–3s] Extreme macro tracking over Jirachi's illuminated star crest, flicking teal wish tag, down across the furrowed brow into a fierce golden eye. In the glossy pupil see a tiny ringed planet pass across the reflected blazing sphere. Whip across to the other eye as it narrows.\n[3–4.5s] Glide down the turquoise cheek mark and determined mouth to the little white hands cradling a miniature sun. Fine solar flares curl back into its surface. Light climbs up the face from below.\n[4.5–6s] Arc out to a tight heroic portrait. Both eyes sharp, cheeks rimmed gold, full blazing sphere in foreground and planets orbiting behind. Streamers whip backward. End on the brightest sustained charge, still tightly contained, face visible. No whiteout, no attack, no cut back to the opponent.\nSOUND\nFast rush, little crystalline pings as each planet lights, deep solar rumble and rising energy whine cut mid-rise. No music, speech or text.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "07 · Black Sun",
+          "kind": "full",
+          "text": "Eight-second theatrical hand-drawn Japanese anime charge-up. Open exactly on @image_1. Immediately move in on GIRATINA on the LEFT, facing screen RIGHT. Stay with Giratina alone after the opening. The existing black sphere remains suspended just in front of the open jaws, gathering power for the entire shot. End BEFORE release.\nCHARACTER\nGiratina Origin Forme. Enormous legless serpentine body, gold angular mask, piercing crimson eye, gray segmented armor, black and red stripes, six black tendrils tipped red. Preserve the silhouette. The distant golden opponent remains offscreen right after the zoom.\nDRAWING\nPrecise ink and sculpted cel shadows. A sinister eclipse in the inverted starry world. Violent branching purple lightning silhouettes the tendrils. Oily black vapor with poisonous ultraviolet edges curls INWARD into a miniature black hole. Thin magenta corona, black center. The gravity bends stars into arcs. Keep the face readable.\nANIMATION\n24 fps. Rhythmic acceleration. Every pulse pulls debris closer and deepens the shadows.\n[0–2s] Rush left from the wide shot through tumbling rocks toward Giratina's head. Lightning races along all six tendrils and jumps to the gold mask. The tendrils flare outward under strain.\n[2–4s] Glide along the gold cheek plates to an extreme close-up of the furious red eye. Its slit pupil contracts. Purple forks and a tiny reflection of the distant golden sun flicker across the eye.\n[4–6s] Sweep down the mask to the jaws. A ring of floating rocks splinters and spirals into the shadow sphere. Dense toxic smoke twists around it. Each inward surge swells the core until it nearly matches the head in size.\n[6–8s] Ease back to a tight three-quarter profile. Giratina's glaring face on the left, fully charged black sphere on the right, both in frame. A cage of violet lightning lashes around the body. The corona compresses to a razor edge. Hold this loaded pose for the last half second with arcs still flickering. Cut mid-rise. No outgoing beam, no collision, no explosion, no fade.\nSOUND\nDeep growl under a rising gravitational drone, spatial electrical snaps, grinding stone, sub-bass pulses, sharp crackle cut at peak tension. No music, speech or lettering.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "08A · Impact drawings",
+          "kind": "full",
+          "text": "Ten-second theatrical Japanese 2D anime beam collision. Open exactly on @image_1. Wide side-on two-shot throughout, keep both fighters visible on opposite edges. No closeups. The opening reference sets positions only. BOTH attacks have already reached their enhanced maximum power. No charging sequence.\nCHARACTER\nLeft facing right: colossal serpentine Giratina Origin Forme, golden mask and six black tendrils, violet lightning cage around a fully powered black hole at its jaws. Right facing left: tiny awakened Jirachi with gold star head, twin ribbons, miniature orbiting planets and a blazing white-gold sun between its hands.\nSCENE\n[0–2s] Immediately both release at once, recoil violently and brace. From left jaws a gigantic obsidian beam wrapped in screaming purple lightning, from right hands an equally immense incandescent solar beam with a white heart and gold corona. Follow both fronts across the gap. They meet dead center at 2s.\n[2–3s] At first contact HARD CUT to a held graphic impact drawing: flat electric hot pink sky, both fighters solid jet black silhouettes at the edges, jagged collision burst between.\n[3–4s] HARD CUT second held impact drawing: flat scarlet red background, black silhouettes blown backward, radial black speed lines.\n[4–5s] HARD CUT third held impact drawing: pure white field with solid black silhouettes, ribbons and tendrils swept back. Each color lasts one full second.\n[5–10s] Smash back to vivid full color in the same wide composition. Both continuous beams remain visibly connected to their users, locked at the midpoint. A huge plasma knot swells, gold and violet spirals whip around it. Expanding shock rings pulverize floating boulders and bend distant waterfalls. Camera pulls wider with each pulse. Both beams surge thicker, neither wins. End in full color mid-struggle, both still firing, collision centered. No fade or concluding explosion.\nSOUND\nDual launch thunder, three spaced bass hits at 2, 3, 4 seconds, then sustained roaring plasma with lightning and cracking stone. No music, text or voices.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "08B · Supernova",
+          "kind": "full",
+          "text": "15-second theatrical hand-drawn Japanese anime climax. Begin on @image_1 exactly. Both attacks are already at maximum charge. ONE sustained collision builds into ONE colossal explosion. One single-frame graphic impact accent at the climax only. Continuous full color otherwise.\nCHARACTER\nLeft Giratina Origin Forme, huge legless striped serpent, gold mask, six black tendrils tipped red. Black hole at jaws wrapped in purple lightning. Right awakened Jirachi, tiny white body, gold star head, teal tags and two streamers, miniature planets orbiting its blazing solar core. Preserve the size difference. Keep left and right throughout.\nDRAWING\nRich painted indigo starfield with upside-down mountains, suspended rivers and floating rock islands for scale. Precise ink silhouettes, crisp cel shading. Light from both beams sweeps across the environment. Deep contrast. Keep both fighters readable at the edges.\nSCENE\n[0–2s] Simultaneous release. Giratina recoils as a massive obsidian beam braided with ultraviolet lightning tears rightward. Jirachi thrusts both hands forward launching a brilliant white-gold solar torrent to the left. They meet exactly in the center. Stay in full color.\n[2–5s] Low tracking arc beneath the locked beams. They grind together, bending into a spinning luminous plasma knot. The gold and violet streams stay connected to the two fighters. Rocks tear loose and spiral inward.\n[5–9s] Pull back as both lean in harder. Each pulse doubles the knot in size. Copper-gold solar flares coil around violet lightning, forming an enormous radiant sphere with translucent turquoise and magenta aurora bands. Waterfalls curl toward it. Beams thicken. The entire sky bends around the center.\n[9–10.5s] Sudden compression. The entire sphere collapses into a tiny blinding point. Debris hangs motionless. A fraction of silence. ONE instantaneous black ink silhouette drawing on white at detonation, exactly one frame.\n[10.5–12.5s] The point erupts into a giant prismatic supernova. A razor-thin expanding shock ring splits floating mountains, throws rivers into glittering spray and catches BOTH fighters at the same instant. Keep the blast centered, rim-lit silhouettes clearly visible.\n[12.5–15s] Race the camera backward faster than the blast. Both beams have stopped. Show Giratina hurled far LEFT tumbling end over end, tendrils whipping, while Jirachi is simultaneously flung far RIGHT spinning with a long golden trail. Finish on both still flying apart in the same extreme wide, a vast luminous nebula boiling between them. No winner, no reset, no fade.\nSOUND\nTwin blasts, rising plasma roar and electric shrieks building continuously, abrupt silence before one huge bass-heavy detonation, delayed breaking stone and rushing wind. No music, speech or text.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "09 · Jirachi’s smirk",
+          "kind": "full",
+          "text": "Three-second hand-drawn anime reaction shot after the explosion. Only awakened Jirachi, matching @image_1 exactly. In the first half second push rapidly into a tight three-quarter close-up, then hold the camera absolutely still with both eyes and mouth clearly framed. Jirachi looks slightly upward toward screen LEFT at its unseen rival, never at camera. The little orbiting planets cast shifting gold reflections in its eyes. Keep the luminous yellow crest, teal tags, turquoise cheek markings, white face and flowing golden ribbons. Dim indigo starfield with a few drifting embers. Its open mouth closes, gaze focused and calm. At 1.7 seconds the eyes narrow ever so slightly and ONE corner of its mouth curls upward into a tiny confident mischievous CLOSED-MOUTH SMIRK. Hold that unmistakable smirk to the final frame. Subtle acting, no broad grin, no talking, no attacks, no other character, no cut. Fading distant rumble and a tiny crystalline sparkle. No music, speech or text.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        },
+        {
+          "label": "10 · Giratina’s answer",
+          "kind": "full",
+          "text": "Three-second hand-drawn theatrical 2D anime reaction shot. Begin exactly on @image_1. Giratina Origin Forme alone after the blast, looking toward its unseen rival offscreen RIGHT. Keep the precise gold mask geometry, dark angular jaw, red eyes and purple rim light. Gentle camera push in, keeping both eyes and the mouth in frame. The jaw settles shut into a stern neutral expression. A tiny golden glint from the rival slides across the red eye. At 1.5 seconds the eyes narrow slightly in amused recognition. The visible corner of the dark mouth curls upward into a small confident asymmetric smirk beneath the rigid gold mask. Hold the smirk clearly for the final second. Quiet restrained expression, no human lips, no broad grin or roar. Dim indigo background, drifting sparks. A low breath of amusement and fading distant rumble. No music, dialogue, captions, attack or fade. End on the smirk.",
+          "source": "https://app.notion.com/p/ashenone/Giratina-vs-Jirachi-Full-Fight-Prompts-Frames-Settings-446664f6a1e381ad972bf7fa6e401c94?source=copy_link",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-ice-and-fire",
+      "title": "A rooftop fight with the thunder god",
+      "creator": "Tao Prompts",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=ndE20AW6TRQ",
+      "url": "https://amusehall.com/videos/yt-ice-and-fire/",
+      "cover": "https://amusehall.com/film-previews/yt-ice-and-fire/93af28b0623d9f4e.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-31",
+      "likes": 1154,
+      "duration": "10:30",
+      "description": "Fire coils around a fighter’s hands as he faces a thunder god above a Japanese town. The creator shares the notes that changed the camera work.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Higgsfield Anime Studio",
+        "Kling 4.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=ndE20AW6TRQ",
+      "steps": [
+        {
+          "label": "Build one start frame",
+          "text": "Tao Prompts used ChatGPT for the character and fight directions. A single board puts the two character sheets on the left and the town on the right.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/"
+        },
+        {
+          "label": "Change the camera",
+          "text": "After the first version showed the fighters in profile, the creator asked for high and low angles, a close fisheye view and shots that move with the fighters.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/"
+        },
+        {
+          "label": "Test before finishing",
+          "text": "The guide identifies Kling 4.5 in director mode. Tao made a 480p draft of the 45-second fight and finished it at 1080p.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Character design request",
+          "kind": "full",
+          "text": "Use the AI Anime skill. I want to make an AI anime fight scene in the Realistic Seinen style. Generate the characters for me.\n\nOne of the characters is me. I attached a photo of myself. Look at the photo and describe my face, hair and build in words. Then write the character prompt from that description. Do not send the photo to the image model as a reference. Put me in an all-black outfit with a long coat.\n\nThe other is a thunder god. A giant red-bearded brute with wild hair, gold armour and a huge war hammer.\n\nThen make the place. A small Japanese country town with old wooden houses, green hills and signs in Japanese.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/",
+          "excerpt": false
+        },
+        {
+          "label": "Fight setup",
+          "kind": "full",
+          "text": "Now generate the fight with Kling 4.5. Put both character sheets and the town into one start frame. Make it 45 seconds.\n\nThe story: We trade a few lines first. Then I power up with red fire and attack. The thunder god answers with lightning. He beats me with one hammer smash and says \"Don't challenge the gods.\"\n\nAll dialogue in Japanese. Generate it in 480p first to save credits.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/",
+          "excerpt": false
+        },
+        {
+          "label": "Notes on the first cut",
+          "kind": "full",
+          "text": "This looks flat. Direct it like a real anime fight.\n\n1. No more side profile shots. Use a fisheye lens up close, low angles, high angles and aerial shots.\n2. Add tracking shots that follow a fist, a foot or the hammer.\n3. Show the power-ups in close-ups. The eyes, the hair, the hands.\n4. Push the faces. Big exaggerated expressions.\n5. My fire attack is boring. Shape the fire into a giant dragon that shoots at him.\n6. Make his last hammer smash split the earth in half, seen from the air.\n7. No sliding. Every move needs weight.\n\nKeep the same characters and the same town. Generate a new version in 480p.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/",
+          "excerpt": false
+        },
+        {
+          "label": "Final fight · version 4",
+          "kind": "full",
+          "text": "START FRAME: the first frame is a reference board and is not part of the film. Left column, top: the model sheet of the HERO. Left column, bottom: the model sheet of the GOD. Right: the LOCATION. Hold the board for 6 frames only, then hard cut to Shot 1. After that the board never returns: every shot fills the whole frame, with no panels, no split screen, no white paper background and no model-sheet poses.\n\nSCENE CONTEXT\n45-second hand-drawn 2D anime battle. A man with the power of fire challenges a thunder god on the rooftops of a small Japanese country town, powers up, fights with everything he has and is crushed. The fight wrecks the town and ends with the earth split in half. The film ends on the split earth: there is no shot of the two of them afterwards. Exactly two characters: HERO and GOD. Tone: a quiet stand-off, then huge, fast and over the top. The opening shots are held and almost still. Once the power-up starts nothing stalls.\n\nCHARACTERS\nHERO (top sheet): a slim man of about thirty with short messy jet-black hair and a fringe to his eyebrows, narrow dark brown eyes and a clean-shaven angular face. A long black coat to his calves, worn open, with a high standing collar, over a black t-shirt, slim black trousers and black boots. No weapon. POWERED HERO: the same man and the same whole black coat, but his hair has become long wild living flame that streams upward, his eyes burn ember red with fire trailing from their corners, and red and orange fire wraps both forearms. The coat never burns.\nGOD (bottom sheet): a giant warrior a head and shoulders taller than the HERO and twice as wide. A wild mane of dark red hair with gold tips, a thick red beard with two braids in gold rings, a scar across his nose. A brown fur mantle with large gold shoulder plates with blue knotwork, a dark blue tunic, gold bracers, a long blue and gold tabard, gold-plated brown boots. He carries one huge war hammer with a square stone-grey head framed in gold and a short leather handle. There is exactly one hammer in the whole film. It is always gripped in his right hand or resting on his right shoulder. It never lies on a roof or on the ground, it is never between his legs, and no second hammer is ever in frame. POWERED GOD: his eyes blaze solid white-blue, his hair and beard float upward, blue-white lightning crawls over all his gold armour and branches above his head like a crown of antlers, and roof tiles and stones float in the air around him.\n\nLOCATION MAP (right panel)\nThe main street of a small old town in the Japanese countryside on a clear summer afternoon, empty of people. A narrow road with white 止まれ painted on it. On both sides, old two-storey wooden houses and shops with dark grey tiled roofs that can be run across, their ridges forming two long paths above the street. Tall wooden utility poles with sagging wires on the left. A shop with a blue awning with white 酒 on the left, a white vending machine and an orange traffic mirror on the right. A red torii gate at the far end of the road, then bright green rice fields and steep forested mountains. No other writing appears anywhere.\n\nOPTICS\nClose shots are a 120-degree fisheye from inside arm's reach with bent horizons and big foreshortening: fists, boots and the hammer come at the lens. Upshots and downshots at 107 degrees. Eye and fist macro at 47 degrees. Aerial shots at 84 degrees. Never a flat side-on view: every shot is from below, from above, from behind a shoulder, or tilted 15 to 25 degrees.\n\nCAMERA LIFE\nThe camera is a living operator inside the fight. It runs along the roof ridges beside the fighters, leaps the gaps with them, whips around them, dives under swings and gets knocked sideways by blasts. Handheld shake in every shot, a hard jolt on every impact, crash zooms on faces, whip pans that overshoot and snap back. Impact frames are the one moment it holds perfectly still.\n\nSHOTS (hard cuts, every line in Japanese)\n0:00.3-0:02.5 HELD, almost still. Camera on the roof just behind the GOD's right shoulder: the back of his red mane and fur mantle fill the right foreground, and the hammer rests on his right shoulder with his right hand on the handle. Past him, far below, the HERO walks up the quiet street, hands in his coat pockets, and stops. Cicadas. Only hair, fur and coat move.\n0:02.5-0:04.5 HELD. Camera at the road by the HERO's boots, fisheye upshot, tilted. He fills the left of frame, wind lifting his fringe, and looks up at the roof with a cocky one-sided smirk. He says in a calm low voice: 「お前が雷神か。」\n0:04.5-0:07 Camera under the roof edge, extreme fisheye upshot. The GOD leans down over the lens until his face fills the frame, eyes wide, a huge wild grin showing all his teeth, lightning crawling through his beard. The hammer stays on his shoulder. He says in a very deep voice, amused: 「人間が、神の名を呼ぶか。」\n0:07-0:08.5 Clean close-up of the HERO's face against the plain blue sky. Only his face, hair and coat collar are in frame: nothing in the corners, no roof edges, no foreground objects. The smirk drops into a snarl, brows down, teeth bared. He growls: 「倒しに来た。」\n0:08.5-0:09.5 Macro on his right eye. The iris ignites ember red and a tongue of flame flares from the corner of the eye.\n0:09.5-0:11 Macro on his right boot at road level, held long enough to read. He is standing. The boot lifts and stamps down into the asphalt, fire bursts out around it in a ring and glowing cracks race away across the road.\n0:11-0:12.5 Macro on the side of his neck and jaw, held long enough to read. Thin lines of fire climb slowly up under his skin like glowing veins, from the coat collar across his throat to his cheek and temple.\n0:12.5-0:14 Macro on his fringe, held long enough to read. Single strands of black hair catch fire one after another, then all of his hair flares into long wild living flame.\n0:14-0:16 Low upshot. He stands upright with his feet planted and his fists clenched at his sides. The camera rises slowly from his waist to his face with only a slight turn. A pillar of red and orange fire erupts around him, the black coat whips upward, and he throws his head back and roars. A ring of force blows out every window in the street.\n0:16-0:17.5 Camera straight above the GOD, looking down. He laughs 「ほう。」 and thrusts the hammer straight up at the lens with his right arm at full stretch. A giant bolt of lightning falls past the camera and hits the hammer head. One blue-white flash frame, then an impact frame held for six frames: a white screen with his black silhouette, hammer raised.\n0:17.5-0:19 Fisheye upshot from the roof tiles at his feet. He is STILL holding the hammer straight up above his head at full stretch, exactly as in the shot before, with lightning pouring down into it. POWERED GOD: eyes solid white-blue, hair and beard floating, a crown of lightning antlers over his head, tiles lifting off the roof around him, the sky behind him a black spinning storm. Only in the last half second does he bring the hammer down onto his right shoulder.\n0:19-0:21 The HERO kicks off the road from a standing start, leaving a burning crater, and the camera rockets upward with him. The GOD dives off the roof. They meet in mid-air above the rooftops, flaming fist against hammer. One white flash frame, then an impact frame held for six frames: a black screen with two white silhouettes. The shock ring strips the tiles off every roof in the street.\n0:21-0:26 FOLLOW shot, one continuous take with no cut. The camera starts low under the HERO as he sprints along a roof ridge, swings around behind his shoulder as the GOD lands in front of him, then rises high above the roofs until both fighters are tiny figures trading blows across the rooftops with the whole town around them, then dives back down close as they collide. During the run they leap the gaps between houses, tiles explode under their feet, and one hammer swing tears the whole upper floor off a house.\n0:26-0:27.5 A burst of three shots, each under a second. The camera locks onto the HERO's burning right fist and travels with it all the way until it lands on the gold bracer: blue-white flash frame on contact. The camera locks onto his right boot and travels with it through a spinning kick into the GOD's chest: white flash frame on contact. Wide: the GOD flies backward through a wooden house, which bursts apart.\n0:27.5-0:28.5 HELD. The HERO's two eyes fill the frame, lit red, flame hair flickering at the top edge. For this shot the town is replaced by flat red and black.\n0:28.5-0:31 Fisheye upshot in front of the HERO on a roof ridge. He thrusts both palms at the lens. Fire pours out of them and takes the shape of a colossal dragon of flame, with a horned head, burning eyes and open jaws, bigger than the houses.\n0:31-0:33.5 The camera flies beside the fire dragon's head as it roars down the main street. Houses burst into flame on both sides, the utility poles catch like matches, the vending machine melts. Its jaws close over the GOD and it explodes at the red torii gate in a wall of fire.\n0:33.5-0:35.5 Inside the flames, fisheye. Two huge hands wrapped in lightning tear the fire apart like a curtain. The POWERED GOD strides out through it, unhurt, mantle smoking, the hammer in his right hand, head thrown back, laughing a booming laugh.\n0:35.5-0:36.5 Clean close-up of the HERO's face. His flame hair gutters lower, sweat runs down his jaw, his ember eyes go wide and his teeth clench.\n0:36.5-0:39.5 The GOD launches into the storm. The camera is above him looking straight down: he rises toward the lens with the burning town tiny beneath him. Every bolt in the storm bends into the hammer until it is a hammer of pure blue-white lightning the size of a building. At the top every sound stops, and in the silence his deep slow voice says: 「神に挑むな、人間。」\n0:39.5-0:41 A black frame with one white cross-shaped glint, held four frames. Then camera on the road under the HERO, fisheye upshot: he crosses his burning forearms over his head as the GOD falls out of the black sky like a meteor, the lightning hammer filling the frame. Impact frame held for six frames: a white screen with two black silhouettes.\n0:41-0:43 High aerial shot at night-dark, pulling back fast. There is no sunlight and no blue sky anywhere: the black storm covers everything and the land below is dark grey-green, lit only by the orange fires of the town and the blue-white lightning. The blow splits the earth. A glowing fissure a hundred metres wide races from the impact through the whole town, across the dark rice fields and straight up through the black mountain, cracking it in two. The burning houses and the torii gate slide into it.\n0:43-0:45 HELD. From high inside the black storm, looking straight down through a torn hole in the dark clouds. It is still as dark as night: no sunlight, no blue sky, no white clouds, no bright green. The whole valley and the mountain range are split in half by one enormous canyon that glows orange and blue-white from inside and runs from one edge of the frame to the other, the two dark halves of the land dropping apart, a pillar of lightning standing in the canyon. Last frame: the split land seen from above, dark, lit only by the canyon. The film ends here.\n\nPHYSICS\nEverything has weight. Roof tiles shatter and skate under every footstep. Every hammer swing drags a wake of air and broken timber. Fire throws heat haze and lights everything near it. The characters stand in the world: their feet press into tiles and dirt, they cast shadows, dust and embers pass in front of and behind them, and the light of the fire and the lightning falls on their faces and clothes. Damage never repairs itself: whatever is broken stays broken, and by the end the whole town is gone.\n\nLIGHTING\nStarts as bright summer sun with hard shadows. From the power-up, the HERO's side of every frame is lit red and orange by his fire and the GOD's side is lit blue-white by lightning. The sky turns to a black spinning storm from 0:16 and stays black in every shot to the end. The two aerial shots at the end are as dark as night: the only light is fire and lightning. Every big hit gets its own flash frame in white or blue-white.\n\nAUDIO\nCicadas and wind at the start, cut dead by the HERO's roar. Roaring fire, cracking thunder, the hammer ringing, tiles shattering, timber splintering, the dragon's roar, the booming laugh, total silence at 0:38 under the GOD's last line, then the loudest thunder crack of the film and the earth groaning apart. Only the lines written in the shots are spoken, all in Japanese, and mouths move only on those lines. No music, no subtitles.\n\nSTYLE\nHand-drawn 2D anime for adults, drawn exactly like the board: realistic adult proportions, thin black ink outlines, flat cel colours, hard-edged shadow shapes on the faces, painted backgrounds with real depth. Fight animation with bold smears, after-images, speed lines, hand-drawn fire, lightning, dust and debris, strong poses and clear silhouettes. Animated on twos at 12 drawings per second with snappy timing, with bursts on ones for the fastest blows. Faces are pushed hard: wide eyes, bared teeth, deep brow lines.\n\nQUALITY\nCrisp lines, stable faces and outfits from the first frame to the last, well-drawn hands with five fingers, consistent colours, every hit readable. Motion is smooth and eased within each move, with no jitter and no flicker. Bodies, clothing, the hammer and the buildings never clip or pass through each other.\n\nPOSITIVE CONSTRAINTS\nEvery frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and in wide and medium shots a blurred foreground object (a roof edge, a pole, wires, flying tiles, flame) gives depth. Close-ups and macro shots show only their subject, with clean corners. Each character keeps exactly the look of the board in every shot, with only the powered changes described. When both are in frame the HERO attacks from the left and the GOD from the right. The Japanese writing in the town stays exactly as on the board and no text appears on screen.\n\nCONTINUITY\nA pose at the end of one shot is the pose at the start of the next: if an arm is raised when a shot ends, it is still raised when the next shot begins. The HERO is standing through his whole power-up. Camera turns are small: no spinning or corkscrew camera moves.",
+          "source": "https://tutorials.taoprompts.com/ai-anime/",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-dune-run",
+      "title": "Dune Run",
+      "creator": "FutureGen Learning",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=wZb0wN7OtKs",
+      "url": "https://amusehall.com/videos/yt-dune-run/",
+      "cover": "https://amusehall.com/film-previews/yt-dune-run/a9d08ef412689600.webp",
+      "posted": "2026-12-29",
+      "checked": "2026-12-31",
+      "likes": 997,
+      "duration": "8:40",
+      "description": "A car climbs a dune and kicks up a cloud of dust. The car, the ground and the light all come from code. The creator shares a reusable prompt for testing a shot against a reference photo.",
+      "tools": [
+        "Claude Opus 5.6",
+        "ElevenLabs"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=wZb0wN7OtKs",
+      "steps": [
+        {
+          "label": "Measure the references",
+          "text": "FutureGen Learning asked Claude Opus 5.6 to inspect real photos and clips and describe measurable features of the light, color, camera and movement.",
+          "source": "https://www.youtube.com/watch?v=wZb0wN7OtKs"
+        },
+        {
+          "label": "Approve one shot first",
+          "text": "The shared template calls for a small five-second test beside a real photo, a list of ten differences and a round of corrections before starting the full film.",
+          "source": "https://www.youtube.com/watch?v=wZb0wN7OtKs"
+        },
+        {
+          "label": "Finish the sound",
+          "text": "The creator credits Claude Opus 5.6 with making the film and sound, and ElevenLabs with the voice.",
+          "source": "https://www.youtube.com/watch?v=wZb0wN7OtKs"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Reusable film template",
+          "kind": "full",
+          "text": "Make a realistic [60]-second film of [a car] in [a desert].\n1. Study my reference photos and clips first. Write down what you can measure: light and shadow, colours, how the camera moves, how things move.\n2. Split the work between helpers, and give each one a single job: references, main object, dust, sound. You build the world, the light and the camera.\n3. Use physics for everything that moves. No hand animation.\n4. Make one 5-second shot first. Test it small and in low quality before the full-size version.\n5. Put it next to a real photo. List the 10 biggest reasons it looks fake, and fix them one by one. Show me both pictures side by side.\n6. Only make the full film after I say yes to that shot.\nDon't use real brands or logos. Save every finished picture, so the work can carry on if it stops.",
+          "source": "https://www.youtube.com/watch?v=wZb0wN7OtKs",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-grandmas-patches",
+      "title": "Grandma fixes the jeans",
+      "creator": "Primee32 (@Primee32)",
+      "platform": "X",
+      "post": "https://x.com/Primee32/status/2138354685530534133",
+      "url": "https://amusehall.com/videos/x-grandmas-patches/",
+      "cover": "https://amusehall.com/film-previews/x-grandmas-patches/cbf4d956918656b5.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 584,
+      "duration": "0:15",
+      "description": "A granddaughter leaves her ripped jeans overnight. Grandma finds a needle and enough yellow fabric to make sure every hole gets a patch.",
+      "tools": [
+        "Kling 4.5",
+        "Wivyai"
+      ],
+      "aiSource": "https://x.com/Primee32/status/2138354685530534133",
+      "steps": [
+        {
+          "label": "Plan thirteen shots",
+          "text": "Primee32 wrote a 15-second vertical comedy for Kling 4.5 on Wivyai. The prompt specifies the clothes and fabric, then assigns each cut a time and a camera angle.",
+          "source": "https://x.com/Primee32/status/2138354685530534133"
+        },
+        {
+          "label": "Check the knees",
+          "text": "The creator says the knee patches needed a later fix. The shared prompt covers the first pass. No correction prompt was posted.",
+          "source": "https://x.com/Primee32/status/2138354685530534133"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Thirteen shots before the patch correction",
+          "kind": "full",
+          "text": "FORMAT: 15-second vertical 9:16 photorealistic live-action family comedy, 13 shots, fast hard cuts. Real human actors filmed with a real camera in a real log cabin, 35mm for medium and wide shots, 85mm for close-ups. Real skin pores, real wrinkles, real denim, ribbed cotton and wool knit, natural motion blur, soft film grain. NOT animation, NOT 3D.\n\nTHE GRANDDAUGHTER: an adult woman, about 25, breathtakingly beautiful, warm tanned skin, brown eyes, full lips, very long wavy chestnut-brown hair. Curvy hourglass figure, tiny waist, wide hips, long legs. DAY OUTFIT: tight white ribbed crop tank top with a deep V-neckline, skin-tight high-waisted light blue jeans with exactly three frayed rips on each leg (upper thigh, lower thigh, knee), white sneakers. HOME OUTFIT: soft cream robe belted at the waist over a short mint satin nightdress, barefoot.\n\nTHE GRANDMOTHER: about 78, very short and round, kind wrinkled face, thin round glasses low on her nose, grey hair, two missing teeth. Cream headscarf with flowers, dark teal dress, burgundy chunky knitted cardigan, cream apron.\n\nPROPS: bright mustard-yellow cotton with small red and blue flowers, always the same. An old black vintage sewing machine with gold ornaments, no brand name.\n\nSHOT 1 (0.0-1.2) Sunny day, open cabin door. The granddaughter steps in, the rips and the neckline clearly visible, bends down low and hugs her tiny grandmother.\nSHOT 2 (1.2-2.7) Evening. In the robe she lays the ripped jeans and the white top on a wooden chair, turns around and walks away.\nSHOT 3 (2.7-4.8) Close-up of the grandmother, smiling. She looks down at the clothes: eyes wide, mouth open in horror, hand on her chest. Then she frowns, determined, and leaves the frame.\nSHOT 4 (4.8-5.4) Extreme close-up. Her old hands hold the jeans under the needle, a big frayed rip in the denim.\nSHOT 5 (5.4-6.1) The needle quickly sews a patch of the yellow flower fabric over the rip.\nSHOT 6 (6.1-6.7) From above. The jeans with five yellow patches, only one knee rip still open. Her hand smooths a patch.\nSHOT 7 (6.7-8.0) Close-up. She sews a triangle of the same fabric into the V-neckline of the white top.\nSHOT 8 (8.0-9.2) Next morning. The grandmother stands behind the chair with the repaired clothes, beaming with pride. The granddaughter walks in, stares and holds up the jeans, stunned.\nSHOT 9 (9.2-10.2) Close-up from the chest to just above the knees. She buttons the repaired skin-tight jeans.\nSHOT 10 (10.2-10.9) Close-up from the lips to the hips. She pulls the hem of the white top down.\nSHOT 11 (10.9-12.7) Medium-full shot from the head to below the knees, all six patches visible. She looks down at herself, then lifts her eyes to her grandmother, speechless.\nSHOT 12 (12.7-13.7) Close-up of the grandmother, hands clasped under her chin, beaming with pride and love, waiting for a thank you.\nSHOT 13 (13.7-15.0) Same angle as shot 11. She tries to smile, then covers her face with both hands. Hold until the end.\n\nAUDIO: no dialogue. Light playful folk music, a dramatic violin sting at 3.0, silence, a loud fast sewing machine from 4.8 to 7.8, playful music returns at 8.0, a short comic music sting at 14.2.\n\nMUST: in shots 8 to 13 there are exactly three patches on each leg, both knees included, no open rips. The patches never disappear or change places. The grandmother is sincerely proud, not mocking.\n\nNEGATIVE: no 3D render, no big cartoon eyes, no plastic skin, no distorted faces, no extra fingers or limbs, no extra people, no brand names, no logos, no captions, no watermarks.",
+          "source": "https://x.com/Primee32/status/2138354685530534133",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-mannequin-walk",
+      "title": "One walk, two performers",
+      "creator": "Kevin (@heyitskevinai)",
+      "platform": "X",
+      "post": "https://x.com/heyitskevinai/status/2138306389013606740",
+      "url": "https://amusehall.com/videos/x-mannequin-walk/",
+      "cover": "https://amusehall.com/film-previews/x-mannequin-walk/354b33f1d9aa59c5.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 383,
+      "duration": "0:12",
+      "description": "A mannequin and a woman in sunglasses turn and walk in step. Kevin sets up the movement once, then uses a character sheet and a room photo to change who performs it and where.",
+      "tools": [
+        "Muse Video 2",
+        "Muse Video 2 Edit"
+      ],
+      "aiSource": "https://x.com/heyitskevinai/status/2138306389013606740",
+      "steps": [
+        {
+          "label": "Block the walk",
+          "text": "Kevin uses a silent mannequin clip to set the pace, pauses and turns. The first template leaves a space for the action.",
+          "source": "https://x.com/heyitskevinai/status/2138306389013606740"
+        },
+        {
+          "label": "Keep the timing",
+          "text": "Muse Video 2 Edit takes the movement clip, a character sheet and a location photo. Kevin changes only the character sheet to try a different performer. Both prompts are templates.",
+          "source": "https://x.com/heyitskevinai/status/2138306389013606740"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Motion study template",
+          "kind": "full",
+          "text": "Create a silent motion study in a single continuous shot.\n\nAction: {MOTION}\n\nUse a faceless white 3D mannequin with realistic adult proportions and simple fitted clothing. Place it against a plain gray background with soft lighting so the silhouette and hand movements are easy to read.\n\nFollow the action in the order described. Keep the movement fluid, with natural shifts in weight and believable contact with any surfaces. Keep every gesture needed to understand the action in frame. End on the final pose without adding another movement.",
+          "source": "https://x.com/heyitskevinai/status/2138306389013606740",
+          "excerpt": false
+        },
+        {
+          "label": "Performance transfer template",
+          "kind": "full",
+          "text": "Film the person from @ Image1 in the setting shown in @ Image2, using @ Video1 as the guide for the entire performance.\n\nStart in the mannequin’s opening pose. Match the direction, speed and timing of each movement, including the pauses between gestures. Follow the camera movement and framing of @ Video1 for its full duration.\n\nKeep the person’s face, build, hair and outfit consistent with @ Image1. Match the perspective and lighting of @ Image2 so the person looks physically present in the scene. Let hair and clothing respond naturally to movement.\n\nThe result should look like candid phone footage. Remove all traces of the mannequin and its studio.",
+          "source": "https://x.com/heyitskevinai/status/2138306389013606740",
+          "excerpt": false
+        }
+      ]
+    },
+    {
       "slug": "x-lucky-girl",
       "title": "Lucky Girl vs Gangsters",
       "creator": "Sophia (@sophiawithai)",
@@ -2120,6 +2562,112 @@
       ]
     },
     {
+      "slug": "x-front-camera",
+      "title": "A pause in the selfie",
+      "creator": "Simone Canc (@simonecanciello)",
+      "platform": "X",
+      "post": "https://x.com/simonecanciello/status/2138364230340600060",
+      "url": "https://amusehall.com/videos/x-front-camera/",
+      "cover": "https://amusehall.com/film-previews/x-front-camera/681ef0fbc6cfde60.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 923,
+      "duration": "0:15",
+      "description": "A speaker starts with one hand on her forehead. The phone moves in close, then drifts back as she delivers the last line. Simone Canc shares a timing sheet for the entire take.",
+      "tools": [
+        "Muse Video 2"
+      ],
+      "aiSource": "https://x.com/simonecanciello/status/2138364230340600060",
+      "steps": [
+        {
+          "label": "Set up one take",
+          "text": "Canc pairs a character reference with a 15-second selfie in Muse Video 2. The attached prompt shows the framing, hand movements, pauses and six reference images.",
+          "source": "https://x.com/simonecanciello/status/2138364230340600060"
+        },
+        {
+          "label": "Read the card",
+          "text": "The opening sentence comes from the image attached to the post. The card leaves a space for a script and gives the speaker a silent pause before the final line.",
+          "source": "https://x.com/simonecanciello/status/2138364230340600060"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Opening direction on the reference card",
+          "kind": "excerpt",
+          "text": "Create a 15.00-second photorealistic vertical front-camera smartphone selfie video starring the exact adult woman shown in {image1}.",
+          "source": "https://x.com/simonecanciello/status/2138364230340600060",
+          "excerpt": true
+        }
+      ]
+    },
+    {
+      "slug": "x-picnic-for-one",
+      "title": "A Picnic for One",
+      "creator": "Ava Smith (@AvaSmith771)",
+      "platform": "X",
+      "post": "https://x.com/AvaSmith771/status/2138283532707623167",
+      "url": "https://amusehall.com/videos/x-picnic-for-one/",
+      "cover": "https://amusehall.com/film-previews/x-picnic-for-one/15aa2a173d05557b.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 477,
+      "duration": "1:08",
+      "description": "A rabbit follows a girl carrying a picnic basket. When she looks back, the rabbit ducks into a bush a fraction too late to hide its ears.",
+      "tools": [
+        "ChatGPT",
+        "HappyWan",
+        "ElevenCreative MCP"
+      ],
+      "aiSource": "https://x.com/AvaSmith771/status/2138283532707623167",
+      "steps": [
+        {
+          "label": "Study the drawings",
+          "text": "Ava Smith asks ChatGPT to describe the illustration style at 0:06. Her five reference sheets include the picnic food, basket and blanket.",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167"
+        },
+        {
+          "label": "Time the ears",
+          "text": "At 0:17 Smith shows the story passage for seconds five to nine. At 0:20 she gives the rabbit and its ear tips separate directions. The excerpts come from those cards.",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167"
+        },
+        {
+          "label": "Animate the picnic",
+          "text": "Smith used HappyWan through ElevenCreative inside ChatGPT to animate the 40-second film. The first part of the upload shows the process.",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Style question at 0:06",
+          "kind": "excerpt",
+          "text": "girl break down this animation style in full detail",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167",
+          "excerpt": true
+        },
+        {
+          "label": "Story timing at 0:17",
+          "kind": "excerpt",
+          "text": "5–9 seconds:\nA small adorable brown-and-white bunny quietly follows several steps behind her. The girl suddenly pauses and glances back. The bunny immediately ducks behind a large flowering bush, barely visible. The girl looks around, sees nothing, smiles softly, and continues walking. The bunny peeks out and follows again. She turns around a second time, and the bunny quickly hides behind another bush. Keep this playful and subtle, like a shy little game.",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167",
+          "excerpt": true
+        },
+        {
+          "label": "Rabbit at 0:20",
+          "kind": "excerpt",
+          "text": "The rabbit ducks behind the first bush.",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167",
+          "excerpt": true
+        },
+        {
+          "label": "Ear tips at 0:20",
+          "kind": "excerpt",
+          "text": "Its ear tips sink a beat late.",
+          "source": "https://x.com/AvaSmith771/status/2138283532707623167",
+          "excerpt": true
+        }
+      ]
+    },
+    {
       "slug": "x-gift-from-the-heavens",
       "title": "A Gift from the Heavens",
       "creator": "Kōda (@aimikoda)",
@@ -4198,6 +4746,369 @@
           "source": "https://www.reddit.com/r/StableDiffusion/comments/1r6ino9/comment/o5vg0xi/"
         }
       ]
+    },
+    {
+      "slug": "yt-old-republic-battle",
+      "title": "A battle in the Old Republic",
+      "creator": "RaVeN Studios",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=HKN-jVk3mtA",
+      "url": "https://amusehall.com/videos/yt-old-republic-battle/",
+      "cover": "https://amusehall.com/film-previews/yt-old-republic-battle/a257c2832c049991.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-31",
+      "likes": 6582,
+      "duration": "13:21",
+      "description": "A wave of blue energy tears through a battlefield. RaVeN Studios imagines a war between the Jedi and the Sith on the scale of an entire army.",
+      "tools": [
+        "Kling 4.5",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=HKN-jVk3mtA",
+      "steps": [
+        {
+          "label": "Stage the battle",
+          "text": "RaVeN Studios credits Kling 4.5 on Higgsfield for this unofficial fan film. The studio also describes AI assistance with animation, editing and sound design.",
+          "source": "https://www.youtube.com/watch?v=HKN-jVk3mtA"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-last-samosa",
+      "title": "The Last Samosa",
+      "creator": "Aryan wheels lab",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=O-sMKG8Eo28",
+      "url": "https://amusehall.com/videos/yt-last-samosa/",
+      "cover": "https://amusehall.com/film-previews/yt-last-samosa/c6626a6b2e78c9be.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 5180,
+      "duration": "1:27",
+      "description": "Two friends face each other over tea and a single remaining samosa. A snack becomes the prize in an elaborate standoff.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=O-sMKG8Eo28",
+      "steps": [
+        {
+          "label": "Stage a fictional showdown",
+          "text": "Aryan Wheels Lab credits itself with the concept and direction and identifies the short as AI-generated. The creator says the people portrayed did not participate or endorse it.",
+          "source": "https://www.youtube.com/watch?v=O-sMKG8Eo28"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "bili-dawn-on-the-bian",
+      "title": "Dawn on the Bian River",
+      "creator": "花海月明-",
+      "platform": "Bilibili",
+      "post": "https://www.bilibili.com/video/BV1HbywzTE9G/",
+      "url": "https://amusehall.com/videos/bili-dawn-on-the-bian/",
+      "cover": "https://amusehall.com/film-previews/bili-dawn-on-the-bian/4ad4f36d7766ebf8.webp",
+      "posted": "2026-12-12",
+      "checked": "2026-12-31",
+      "likes": 3241,
+      "duration": "0:46",
+      "description": "The riverfront of the Chinese scroll Along the River During the Qingming Festival comes to life in three dimensions. The camera passes tea shops and wooden balconies at street level.",
+      "tools": [
+        "GPT-6.3 Astra",
+        "Blender"
+      ],
+      "aiSource": "https://www.bilibili.com/video/BV1HbywzTE9G/",
+      "steps": [
+        {
+          "label": "Look up from the boat",
+          "text": "The artist wondered what the people looking down from Rainbow Bridge would look like from a boat. The title credits Astra 6.3 and a 3D reconstruction in Blender.",
+          "source": "https://www.bilibili.com/video/BV1HbywzTE9G/"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-save-me-a-dance",
+      "title": "Save Me a Dance",
+      "creator": "BMF MEDIA",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=DwE-7IkjP10",
+      "url": "https://amusehall.com/videos/yt-save-me-a-dance/",
+      "cover": "https://amusehall.com/film-previews/yt-save-me-a-dance/8b8c566e7a5bbd14.webp",
+      "posted": "2026-12-27",
+      "checked": "2026-12-31",
+      "likes": 3051,
+      "duration": "7:25",
+      "description": "A singer in a red coat walks through a station at night. The music video follows two people trying to save a dance for each other on New Year’s Eve.",
+      "tools": [
+        "Freebeat"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=DwE-7IkjP10",
+      "steps": [
+        {
+          "label": "Choose two faces",
+          "text": "BMF MEDIA uploaded the song to Freebeat and supplied character photos for the two leads. The creator used Singing Mode for the performance.",
+          "source": "https://www.youtube.com/watch?v=DwE-7IkjP10"
+        },
+        {
+          "label": "Match the reveal to the music",
+          "text": "The creator demonstrates replacing one shot and using Auto Beat Sync to put the rooftop reveal on the last chorus.",
+          "source": "https://www.youtube.com/watch?v=DwE-7IkjP10"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-complicity-act-two",
+      "title": "Complicity, Act 2",
+      "creator": "D i s t a s t e",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=LYknfeg_3-A",
+      "url": "https://amusehall.com/videos/yt-complicity-act-two/",
+      "cover": "https://amusehall.com/film-previews/yt-complicity-act-two/fe4428ad3cc303f7.webp",
+      "posted": "2026-12-28",
+      "checked": "2026-12-31",
+      "likes": 3022,
+      "duration": "25:49",
+      "description": "Yuki finds a robot still waiting for someone to come home, centuries after the humans vanished. The encounter makes her question what separates her from other machines.",
+      "tools": [
+        "Higgsfield",
+        "Seedance",
+        "WAN",
+        "MAGI-2",
+        "Suno Studio",
+        "Audacity",
+        "DaVinci Resolve"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=LYknfeg_3-A",
+      "steps": [
+        {
+          "label": "Write and generate the scenes",
+          "text": "Distaste wrote and directed the film, building the scenes from saved voice notes and ideas. The creator names Seedance, WAN and MAGI-2 in Higgsfield for the visuals.",
+          "source": "https://www.youtube.com/watch?v=LYknfeg_3-A"
+        },
+        {
+          "label": "Finish the sound and picture",
+          "text": "Distaste edited separate music tracks from Suno Studio in Audacity, then edited the film, graded the color and designed the sound in DaVinci Resolve.",
+          "source": "https://www.youtube.com/watch?v=LYknfeg_3-A"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-out-of-line",
+      "title": "Out of Line outtakes",
+      "creator": "ZIKZ (@yvainenez)",
+      "platform": "X",
+      "post": "https://x.com/yvainenez/status/2138410632663928854",
+      "url": "https://amusehall.com/videos/x-out-of-line/",
+      "cover": "https://amusehall.com/film-previews/x-out-of-line/1eef12091fc166f4.webp",
+      "posted": "2026-12-30",
+      "checked": "2026-12-31",
+      "likes": 1884,
+      "duration": "0:24",
+      "description": "Two men lean toward each other, pause and shift position. ZIKZ collected the takes in which the kiss kept failing to happen.",
+      "tools": [
+        "Jimeng"
+      ],
+      "aiSource": "https://x.com/yvainenez/status/2138410632663928854",
+      "steps": [
+        {
+          "label": "Try the scene in two languages",
+          "text": "ZIKZ says Jimeng kept leaving out the kiss, even after requests in English and Korean. The creator shared the unused takes without the wording of either request.",
+          "source": "https://x.com/yvainenez/status/2138410632663928854"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-in-the-photo",
+      "title": "Be in the photo",
+      "creator": "Sanky",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=cYr6Rh7XAVA",
+      "url": "https://amusehall.com/videos/yt-in-the-photo/",
+      "cover": "https://amusehall.com/film-previews/yt-in-the-photo/b26f03d2dbf41e0d.webp",
+      "posted": "2026-12-28",
+      "checked": "2026-12-31",
+      "likes": 1327,
+      "duration": "5:22",
+      "description": "Friends blow out candles, run on the beach and throw snow. The photographer behind the memories wants to be in the picture too.",
+      "tools": [
+        "Suno V6",
+        "Freebeat",
+        "Seedance 2.6"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=cYr6Rh7XAVA",
+      "steps": [
+        {
+          "label": "Write a song about a resolution",
+          "text": "Sanky credits Suno V6, Freebeat Music Video Agent and Seedance 2.6 for the original song and its music video. The creator shows the memories before revealing who was missing from them.",
+          "source": "https://www.youtube.com/watch?v=cYr6Rh7XAVA"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-past-the-doormen",
+      "title": "Past the doormen",
+      "creator": "Prompt Mastery",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=erB8o27W9tQ",
+      "url": "https://amusehall.com/videos/yt-past-the-doormen/",
+      "cover": "https://amusehall.com/film-previews/yt-past-the-doormen/02dbc7d589189000.webp",
+      "posted": "2026-12-23",
+      "checked": "2026-12-31",
+      "likes": 851,
+      "duration": "13:05",
+      "description": "A woman in dark glasses strides along a corridor as two men open the doors for her. The apparent single take was built one section at a time.",
+      "tools": [
+        "MiniMax H3",
+        "ComfyUI",
+        "PM GOAT Director"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=erB8o27W9tQ",
+      "steps": [
+        {
+          "label": "Choose the next take",
+          "text": "Prompt Mastery used PM GOAT Director in ComfyUI to make several takes for each segment with MiniMax H3.",
+          "source": "https://www.youtube.com/watch?v=erB8o27W9tQ"
+        },
+        {
+          "label": "Continue from the selected take",
+          "text": "The creator approves one take before generating the next segment. Each new option continues from that chosen take, so a later mistake can be redone separately.",
+          "source": "https://www.youtube.com/watch?v=erB8o27W9tQ"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-a-star-in-the-snow",
+      "title": "A star in the snow",
+      "creator": "Click by Click",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=YKrdNldvMx0",
+      "url": "https://amusehall.com/videos/yt-a-star-in-the-snow/",
+      "cover": "https://amusehall.com/film-previews/yt-a-star-in-the-snow/63cdbbd687bc77c6.webp",
+      "posted": "2026-12-26",
+      "checked": "2026-12-31",
+      "likes": 762,
+      "duration": "8:15",
+      "description": "A child carries a glowing star along a snowy street. The warm light travels with the child from one winter scene to the next.",
+      "tools": [
+        "CapCut Web",
+        "Seedance 2.6",
+        "Seedance 2.6 Flash",
+        "Kling 4.5 Preview"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=YKrdNldvMx0",
+      "steps": [
+        {
+          "label": "Keep a character reference",
+          "text": "Click by Click starts from a character reference and uses Seedance 2.6 for the opening.",
+          "source": "https://www.youtube.com/watch?v=YKrdNldvMx0"
+        },
+        {
+          "label": "Switch models by scene",
+          "text": "The creator assigns the winter journey to Seedance 2.6 Flash and the magical world to Kling 4.5 Preview, then edits the shots in CapCut Web.",
+          "source": "https://www.youtube.com/watch?v=YKrdNldvMx0"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-hauler",
+      "title": "Hauler",
+      "creator": "D4 - Studios",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=O9TYg7FUymE",
+      "url": "https://amusehall.com/videos/yt-hauler/",
+      "cover": "https://amusehall.com/film-previews/yt-hauler/899793b2c615b909.webp",
+      "posted": "2026-12-25",
+      "checked": "2026-12-31",
+      "likes": 428,
+      "duration": "8:56",
+      "description": "A father and daughter carry sealed cargo across a wasteland. A question about a routine delivery puts their loyalty to the test.",
+      "tools": [
+        "TapNow AI",
+        "Suno"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=O9TYg7FUymE",
+      "steps": [
+        {
+          "label": "Build the world",
+          "text": "D4 Studios credits TapNow AI for this original science fiction film.",
+          "source": "https://www.youtube.com/watch?v=O9TYg7FUymE"
+        },
+        {
+          "label": "Score the journey",
+          "text": "The studio credits itself and Suno for the original score, Desolation Station.",
+          "source": "https://www.youtube.com/watch?v=O9TYg7FUymE"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-nurse-comparison",
+      "title": "A visitor at the hospital",
+      "creator": "Ai Arainz (@iam_mian7)",
+      "platform": "X",
+      "post": "https://x.com/iam_mian7/status/2138507247894364363",
+      "url": "https://amusehall.com/videos/x-nurse-comparison/",
+      "cover": "https://amusehall.com/film-previews/x-nurse-comparison/79af66d0f2f50f0d.webp",
+      "posted": "2026-12-31",
+      "checked": "2026-12-31",
+      "likes": 358,
+      "duration": "0:30",
+      "description": "A nurse walks into a hospital room. Two versions play together so you can compare when the visitors turn and how the patient reacts.",
+      "tools": [
+        "Seedance 2.6",
+        "MAGIXX",
+        "WaveSpeed"
+      ],
+      "aiSource": "https://x.com/iam_mian7/status/2138507247894364363",
+      "steps": [
+        {
+          "label": "Run the same scene twice",
+          "text": "Ai Arainz used one 30-second comedy prompt with Seedance 2.6 and MAGIXX on WaveSpeed. The post gives the running time and compares the results without supplying the prompt text.",
+          "source": "https://x.com/iam_mian7/status/2138507247894364363"
+        },
+        {
+          "label": "Compare the results",
+          "text": "Arainz reports paying $10.26 for Seedance and $1.89 for MAGIXX on this test. Watch the faces in the upper and lower frames as the door opens.",
+          "source": "https://x.com/iam_mian7/status/2138507247894364363"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-train-in-the-globe",
+      "title": "The train in the snow globe",
+      "creator": "Ai Source",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=39yCpXOoEcY",
+      "url": "https://amusehall.com/videos/yt-train-in-the-globe/",
+      "cover": "https://amusehall.com/film-previews/yt-train-in-the-globe/e2bf576a3d2fc00f.webp",
+      "posted": "2026-12-24",
+      "checked": "2026-12-31",
+      "likes": 355,
+      "duration": "8:54",
+      "description": "A village glows inside a snow globe beside the fire. Soon a red steam train is crossing a stone bridge through the snow.",
+      "tools": [
+        "RunningHub AI"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=39yCpXOoEcY",
+      "steps": [
+        {
+          "label": "Start with three images",
+          "text": "Ai Source used a fireplace, a winter village and a vintage train as references for the short.",
+          "source": "https://www.youtube.com/watch?v=39yCpXOoEcY"
+        },
+        {
+          "label": "Move through the village",
+          "text": "The creator shows the snow globe at 3:36, then the village at 4:58 and the train at 5:56. The tutorial covers camera movement and keeping the scenes consistent in RunningHub AI.",
+          "source": "https://www.youtube.com/watch?v=39yCpXOoEcY"
+        }
+      ],
+      "prompts": []
     },
     {
       "slug": "yt-leviathan-at-sea",

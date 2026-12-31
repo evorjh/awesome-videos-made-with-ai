@@ -2,13 +2,35 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**344 videos** · **301 with making-of notes** · **85 with creator prompts or excerpts**
+**365 videos** · **322 with making-of notes** · **94 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
 The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-knight-fever/"><img src="https://amusehall.com/film-previews/yt-knight-fever/3e33d65544156b8f.webp" alt="Knight Fever by AI Andy" width="100%"></a><br><b><a href="videos/yt-knight-fever.md">Knight Fever</a></b><br><sub>AI Andy<br>Kling 4.5 · Muse Video 2</sub><br><sub><a href="https://www.youtube.com/watch?v=JzvmZaCE7Ig">▶ YouTube</a> · <a href="videos/yt-knight-fever.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-ronin-snow/"><img src="https://amusehall.com/film-previews/x-ronin-snow/58f21e5b082f63cb.webp" alt="Ronin in the snow by Ronin (&#64;DeRonin_)" width="100%"></a><br><b><a href="videos/x-ronin-snow.md">Ronin in the snow</a></b><br><sub>Ronin (&#64;DeRonin_)<br>Claude Opus 5.6 · Kling 4.5 · Higgsfield MCP 3.0 · NB3</sub><br><sub><a href="https://x.com/DeRonin_/status/2138375323964117469">▶ X</a> · <a href="videos/x-ronin-snow.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-distortion-lake/"><img src="https://amusehall.com/film-previews/x-distortion-lake/8789eb555f455862.webp" alt="Giratina vs. Jirachi by ashen (&#64;ashen_one)" width="100%"></a><br><b><a href="videos/x-distortion-lake.md">Giratina vs. Jirachi</a></b><br><sub>ashen (&#64;ashen_one)<br>Kling 4.5 Preview · Voyager · Nano Banana 3</sub><br><sub><a href="https://x.com/ashen_one/status/2138308104169099658">▶ X</a> · <a href="videos/x-distortion-lake.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-ice-and-fire/"><img src="https://amusehall.com/film-previews/yt-ice-and-fire/93af28b0623d9f4e.webp" alt="A rooftop fight with the thunder god by Tao Prompts" width="100%"></a><br><b><a href="videos/yt-ice-and-fire.md">A rooftop fight with the thunder god</a></b><br><sub>Tao Prompts<br>GPT-6.3 Astra · Higgsfield Anime Studio · Kling 4.5</sub><br><sub><a href="https://www.youtube.com/watch?v=ndE20AW6TRQ">▶ YouTube</a> · <a href="videos/yt-ice-and-fire.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-dune-run/"><img src="https://amusehall.com/film-previews/yt-dune-run/a9d08ef412689600.webp" alt="Dune Run by FutureGen Learning" width="100%"></a><br><b><a href="videos/yt-dune-run.md">Dune Run</a></b><br><sub>FutureGen Learning<br>Claude Opus 5.6 · ElevenLabs</sub><br><sub><a href="https://www.youtube.com/watch?v=wZb0wN7OtKs">▶ YouTube</a> · <a href="videos/yt-dune-run.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-grandmas-patches/"><img src="https://amusehall.com/film-previews/x-grandmas-patches/cbf4d956918656b5.webp" alt="Grandma fixes the jeans by Primee32 (&#64;Primee32)" width="100%"></a><br><b><a href="videos/x-grandmas-patches.md">Grandma fixes the jeans</a></b><br><sub>Primee32 (&#64;Primee32)<br>Kling 4.5 · Wivyai</sub><br><sub><a href="https://x.com/Primee32/status/2138354685530534133">▶ X</a> · <a href="videos/x-grandmas-patches.md#prompts">Full prompt</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%" valign="top"><a href="https://amusehall.com/videos/x-mannequin-walk/"><img src="https://amusehall.com/film-previews/x-mannequin-walk/354b33f1d9aa59c5.webp" alt="One walk, two performers by Kevin (&#64;heyitskevinai)" width="100%"></a><br><b><a href="videos/x-mannequin-walk.md">One walk, two performers</a></b><br><sub>Kevin (&#64;heyitskevinai)<br>Muse Video 2 · Muse Video 2 Edit</sub><br><sub><a href="https://x.com/heyitskevinai/status/2138306389013606740">▶ X</a> · <a href="videos/x-mannequin-walk.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -119,13 +141,13 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (38)
-- [Prompt excerpts](#prompt-excerpts) (47)
-- [How it was made](#how-it-was-made) (216)
-  - [YouTube](#youtube) (99)
-  - [Bilibili](#bilibili) (38)
+- [Full prompts](#full-prompts) (45)
+- [Prompt excerpts](#prompt-excerpts) (49)
+- [How it was made](#how-it-was-made) (228)
+  - [YouTube](#youtube) (108)
+  - [Bilibili](#bilibili) (39)
   - [Reddit](#reddit) (29)
-  - [X](#x) (50)
+  - [X](#x) (52)
 - [AI credits](#ai-credits) (43)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
@@ -136,7 +158,14 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Prompt excerpts
 
-These 47 videos include 58 excerpts in the creators’ original words. Each excerpt links to its source and identifies what it describes, from a camera move to a sound cue.
+These 49 videos include 63 excerpts in the creators’ original words. Each excerpt links to its source and identifies what it describes, from a camera move to a sound cue.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-front-camera/"><img src="https://amusehall.com/film-previews/x-front-camera/681ef0fbc6cfde60.webp" alt="A pause in the selfie by Simone Canc (&#64;simonecanciello)" width="100%"></a><br><b><a href="videos/x-front-camera.md">A pause in the selfie</a></b><br><sub>Simone Canc (&#64;simonecanciello)<br>Muse Video 2</sub><br><sub><a href="https://x.com/simonecanciello/status/2138364230340600060">▶ X</a> · <a href="videos/x-front-camera.md#prompts">Prompt excerpt</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-picnic-for-one/"><img src="https://amusehall.com/film-previews/x-picnic-for-one/15aa2a173d05557b.webp" alt="A Picnic for One by Ava Smith (&#64;AvaSmith771)" width="100%"></a><br><b><a href="videos/x-picnic-for-one.md">A Picnic for One</a></b><br><sub>Ava Smith (&#64;AvaSmith771)<br>ChatGPT · HappyWan · ElevenCreative MCP</sub><br><sub><a href="https://x.com/AvaSmith771/status/2138283532707623167">▶ X</a> · <a href="videos/x-picnic-for-one.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -224,6 +253,30 @@ These 47 videos include 58 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-old-republic-battle/"><img src="https://amusehall.com/film-previews/yt-old-republic-battle/a257c2832c049991.webp" alt="A battle in the Old Republic by RaVeN Studios" width="100%"></a><br><b><a href="videos/yt-old-republic-battle.md">A battle in the Old Republic</a></b><br><sub>RaVeN Studios<br>Kling 4.5 · Higgsfield</sub><br>Stage the battle<br><sub><a href="https://www.youtube.com/watch?v=HKN-jVk3mtA">▶ YouTube</a> · <a href="videos/yt-old-republic-battle.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-last-samosa/"><img src="https://amusehall.com/film-previews/yt-last-samosa/c6626a6b2e78c9be.webp" alt="The Last Samosa by Aryan wheels lab" width="100%"></a><br><b><a href="videos/yt-last-samosa.md">The Last Samosa</a></b><br><sub>Aryan wheels lab</sub><br>Stage a fictional showdown<br><sub><a href="https://www.youtube.com/watch?v=O-sMKG8Eo28">▶ YouTube</a> · <a href="videos/yt-last-samosa.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-save-me-a-dance/"><img src="https://amusehall.com/film-previews/yt-save-me-a-dance/8b8c566e7a5bbd14.webp" alt="Save Me a Dance by BMF MEDIA" width="100%"></a><br><b><a href="videos/yt-save-me-a-dance.md">Save Me a Dance</a></b><br><sub>BMF MEDIA<br>Freebeat</sub><br>Choose two faces<br><sub><a href="https://www.youtube.com/watch?v=DwE-7IkjP10">▶ YouTube</a> · <a href="videos/yt-save-me-a-dance.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-complicity-act-two/"><img src="https://amusehall.com/film-previews/yt-complicity-act-two/fe4428ad3cc303f7.webp" alt="Complicity, Act 2 by D i s t a s t e" width="100%"></a><br><b><a href="videos/yt-complicity-act-two.md">Complicity, Act 2</a></b><br><sub>D i s t a s t e<br>Higgsfield · Seedance · WAN · MAGI-2 · Suno Studio · Audacity · DaVinci Resolve</sub><br>Write and generate the scenes<br><sub><a href="https://www.youtube.com/watch?v=LYknfeg_3-A">▶ YouTube</a> · <a href="videos/yt-complicity-act-two.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-in-the-photo/"><img src="https://amusehall.com/film-previews/yt-in-the-photo/b26f03d2dbf41e0d.webp" alt="Be in the photo by Sanky" width="100%"></a><br><b><a href="videos/yt-in-the-photo.md">Be in the photo</a></b><br><sub>Sanky<br>Suno V6 · Freebeat · Seedance 2.6</sub><br>Write a song about a resolution<br><sub><a href="https://www.youtube.com/watch?v=cYr6Rh7XAVA">▶ YouTube</a> · <a href="videos/yt-in-the-photo.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-past-the-doormen/"><img src="https://amusehall.com/film-previews/yt-past-the-doormen/02dbc7d589189000.webp" alt="Past the doormen by Prompt Mastery" width="100%"></a><br><b><a href="videos/yt-past-the-doormen.md">Past the doormen</a></b><br><sub>Prompt Mastery<br>MiniMax H3 · ComfyUI · PM GOAT Director</sub><br>Choose the next take<br><sub><a href="https://www.youtube.com/watch?v=erB8o27W9tQ">▶ YouTube</a> · <a href="videos/yt-past-the-doormen.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-a-star-in-the-snow/"><img src="https://amusehall.com/film-previews/yt-a-star-in-the-snow/63cdbbd687bc77c6.webp" alt="A star in the snow by Click by Click" width="100%"></a><br><b><a href="videos/yt-a-star-in-the-snow.md">A star in the snow</a></b><br><sub>Click by Click<br>CapCut Web · Seedance 2.6 · Seedance 2.6 Flash · Kling 4.5 Preview</sub><br>Keep a character reference<br><sub><a href="https://www.youtube.com/watch?v=YKrdNldvMx0">▶ YouTube</a> · <a href="videos/yt-a-star-in-the-snow.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-hauler/"><img src="https://amusehall.com/film-previews/yt-hauler/899793b2c615b909.webp" alt="Hauler by D4 - Studios" width="100%"></a><br><b><a href="videos/yt-hauler.md">Hauler</a></b><br><sub>D4 - Studios<br>TapNow AI · Suno</sub><br>Build the world<br><sub><a href="https://www.youtube.com/watch?v=O9TYg7FUymE">▶ YouTube</a> · <a href="videos/yt-hauler.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-train-in-the-globe/"><img src="https://amusehall.com/film-previews/yt-train-in-the-globe/e2bf576a3d2fc00f.webp" alt="The train in the snow globe by Ai Source" width="100%"></a><br><b><a href="videos/yt-train-in-the-globe.md">The train in the snow globe</a></b><br><sub>Ai Source<br>RunningHub AI</sub><br>Start with three images<br><sub><a href="https://www.youtube.com/watch?v=39yCpXOoEcY">▶ YouTube</a> · <a href="videos/yt-train-in-the-globe.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 - **[O Holy Night: The Nativity Story](videos/yt-o-holy-night.md)** · Fantasy Allure AI · [▶ YouTube](https://www.youtube.com/watch?v=A6fX1Nm-G74) · [How it was made](videos/yt-o-holy-night.md#how-it-was-made)
 
@@ -434,6 +487,12 @@ These creators shared details of their process. Each entry links the steps to th
 
 ### Bilibili
 
+<table>
+<tr>
+<td width="100%" valign="top"><a href="https://amusehall.com/videos/bili-dawn-on-the-bian/"><img src="https://amusehall.com/film-previews/bili-dawn-on-the-bian/4ad4f36d7766ebf8.webp" alt="Dawn on the Bian River by 花海月明-" width="100%"></a><br><b><a href="videos/bili-dawn-on-the-bian.md">Dawn on the Bian River</a></b><br><sub>花海月明-<br>GPT-6.3 Astra · Blender</sub><br>Look up from the boat<br><sub><a href="https://www.bilibili.com/video/BV1HbywzTE9G/">▶ Bilibili</a> · <a href="videos/bili-dawn-on-the-bian.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
 - **[Seven faces Seven](videos/bili-two-sevens.md)** · 太士七 · GPT · Kling 4.5 · [▶ Bilibili](https://www.bilibili.com/video/BV1ofUDzCEjT/) · [How it was made](videos/bili-two-sevens.md#how-it-was-made)
 
 - **[Seven vs Nine](videos/bili-seven-nine.md)** · 太士七 · Kling 4.5 · GPT 6.3 Astra · [▶ Bilibili](https://www.bilibili.com/video/BV19PSczAEg8/) · [How it was made](videos/bili-seven-nine.md#how-it-was-made)
@@ -556,6 +615,13 @@ These creators shared details of their process. Each entry links the steps to th
 [Back to contents](#contents)
 
 ### X
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-out-of-line/"><img src="https://amusehall.com/film-previews/x-out-of-line/1eef12091fc166f4.webp" alt="Out of Line outtakes by ZIKZ (&#64;yvainenez)" width="100%"></a><br><b><a href="videos/x-out-of-line.md">Out of Line outtakes</a></b><br><sub>ZIKZ (&#64;yvainenez)<br>Jimeng</sub><br>Try the scene in two languages<br><sub><a href="https://x.com/yvainenez/status/2138410632663928854">▶ X</a> · <a href="videos/x-out-of-line.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-nurse-comparison/"><img src="https://amusehall.com/film-previews/x-nurse-comparison/79af66d0f2f50f0d.webp" alt="A visitor at the hospital by Ai Arainz (&#64;iam_mian7)" width="100%"></a><br><b><a href="videos/x-nurse-comparison.md">A visitor at the hospital</a></b><br><sub>Ai Arainz (&#64;iam_mian7)<br>Seedance 2.6 · MAGIXX · WaveSpeed</sub><br>Run the same scene twice<br><sub><a href="https://x.com/iam_mian7/status/2138507247894364363">▶ X</a> · <a href="videos/x-nurse-comparison.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
