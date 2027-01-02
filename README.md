@@ -2,13 +2,43 @@
 
 Watch short films, music videos and experiments made with AI. Open a title to see how the creator made it, or choose a platform link to watch the original.
 
-**365 videos** · **322 with making-of notes** · **94 with creator prompts or excerpts**
+**387 videos** · **344 with making-of notes** · **104 with creator prompts or excerpts**
 
 [Watch previews on Amusehall](https://amusehall.com/videos/) · [Browse by tool](#browse-by-tool) · [Submit a video](#submit-a-video) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai)
 
 ## Full prompts
 
-The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba* includes three reusable templates.
+The creators shared the instructions below for individual shots, scenes or whole videos. *A launch in Thumba*, *Strawberry daifuku* and *A kiss to the camera* include reusable templates.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-greenhouse-oranges/"><img src="https://amusehall.com/film-previews/yt-greenhouse-oranges/55078fddc9506ba3.webp" alt="An orange rolls past by AI CoreLab" width="100%"></a><br><b><a href="videos/yt-greenhouse-oranges.md">An orange rolls past</a></b><br><sub>AI CoreLab<br>Seedance 2.6 · Seedance 2.6 Flash · CapCut Web</sub><br><sub><a href="https://www.youtube.com/watch?v=XervNJzX9g0">▶ YouTube</a> · <a href="videos/yt-greenhouse-oranges.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-red-sash/"><img src="https://amusehall.com/film-previews/yt-red-sash/2c08fd6019822517.webp" alt="The Red Sash by Marcus AI Tool Hunt" width="100%"></a><br><b><a href="videos/yt-red-sash.md">The Red Sash</a></b><br><sub>Marcus AI Tool Hunt<br>Seedream 5.5 · Seedance 2.6 · Dreamina · Claude</sub><br><sub><a href="https://www.youtube.com/watch?v=XKODetNU6d4">▶ YouTube</a> · <a href="videos/yt-red-sash.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-cybercab-coast/"><img src="https://amusehall.com/film-previews/x-cybercab-coast/78e1e6f0f7a9e474.webp" alt="Cybercab on the coast by Farzad 🇺🇸 🇮🇷 (&#64;farzyness)" width="100%"></a><br><b><a href="videos/x-cybercab-coast.md">Cybercab on the coast</a></b><br><sub>Farzad 🇺🇸 🇮🇷 (&#64;farzyness)<br>Grok 5 · C++</sub><br><sub><a href="https://x.com/farzyness/status/2139120731107778964">▶ X</a> · <a href="videos/x-cybercab-coast.md#prompts">Initial prompt</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-titan-street/"><img src="https://amusehall.com/film-previews/x-titan-street/689a1f19719f34a1.webp" alt="TITAN by Rez (&#64;RezAIT00)" width="100%"></a><br><b><a href="videos/x-titan-street.md">TITAN</a></b><br><sub>Rez (&#64;RezAIT00)<br>Grok 5 · Blender · Python</sub><br><sub><a href="https://x.com/RezAIT00/status/2139041058688323997">▶ X</a> · <a href="videos/x-titan-street.md#prompts">Full prompt</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-train-fight/"><img src="https://amusehall.com/film-previews/yt-train-fight/1f127d313482c22f.webp" alt="The last seat on the MTR by LINSPIRATION" width="100%"></a><br><b><a href="videos/yt-train-fight.md">The last seat on the MTR</a></b><br><sub>LINSPIRATION<br>Seedream 5.5 · Kling 4.5 Preview · Higgsfield</sub><br><sub><a href="https://www.youtube.com/watch?v=ueoNJS-dRhg">▶ YouTube</a> · <a href="videos/yt-train-fight.md#prompts">Multiple prompts</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-wasteland-leap/"><img src="https://amusehall.com/film-previews/yt-wasteland-leap/c50219789482865b.webp" alt="A leap in the dust by Beyond Frame AI" width="100%"></a><br><b><a href="videos/yt-wasteland-leap.md">A leap in the dust</a></b><br><sub>Beyond Frame AI<br>MiniMax H3 · ComfyUI · Nexus</sub><br><sub><a href="https://www.youtube.com/watch?v=RpVzljJPoeA">▶ YouTube</a> · <a href="videos/yt-wasteland-leap.md#prompts">Multiple prompts</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-baby-is-me/"><img src="https://amusehall.com/film-previews/yt-baby-is-me/f379a23208db5045.webp" alt="The Birth Certificate by WealthWise" width="100%"></a><br><b><a href="videos/yt-baby-is-me.md">The Birth Certificate</a></b><br><sub>WealthWise<br>Kling 4.5 Preview · Visina · Prompt Lab · Director’s Cut</sub><br><sub><a href="https://www.youtube.com/watch?v=dYcB-9E886A">▶ YouTube</a> · <a href="videos/yt-baby-is-me.md#prompts">Multiple prompts</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-portrait-kiss/"><img src="https://amusehall.com/film-previews/x-portrait-kiss/f9347afce4bff924.webp" alt="A kiss to the camera by Lonely (&#64;Lonely__MH)" width="100%"></a><br><b><a href="videos/x-portrait-kiss.md">A kiss to the camera</a></b><br><sub>Lonely (&#64;Lonely__MH)<br>Mira · Gemini · Nano Banana 3 · Omni 1.2 Flash · Lyria 3 · Codex</sub><br><sub><a href="https://x.com/Lonely__MH/status/2138575896239870393">▶ X</a> · <a href="videos/x-portrait-kiss.md#prompts">Template</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/x-winter-date/"><img src="https://amusehall.com/film-previews/x-winter-date/3b61dcd8c454b332.webp" alt="A winter date in Japan by Synthia (&#64;AIwithSynthia)" width="100%"></a><br><b><a href="videos/x-winter-date.md">A winter date in Japan</a></b><br><sub>Synthia (&#64;AIwithSynthia)<br>Kling 4.5 · Runway</sub><br><sub><a href="https://x.com/AIwithSynthia/status/2139244960402767901">▶ X</a> · <a href="videos/x-winter-date.md#prompts">Full prompt</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-koba-muse/"><img src="https://amusehall.com/film-previews/yt-koba-muse/cdc037359d734038.webp" alt="Strawberry daifuku by 可波 AI 白話" width="100%"></a><br><b><a href="videos/yt-koba-muse.md">Strawberry daifuku</a></b><br><sub>可波 AI 白話<br>Muse Video 2</sub><br><sub><a href="https://www.youtube.com/watch?v=KdjZRGIBYyA">▶ YouTube</a> · <a href="videos/yt-koba-muse.md#prompts">Templates</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -141,13 +171,13 @@ The creators shared the instructions below for individual shots, scenes or whole
 
 ## Contents
 
-- [Full prompts](#full-prompts) (45)
+- [Full prompts](#full-prompts) (55)
 - [Prompt excerpts](#prompt-excerpts) (49)
-- [How it was made](#how-it-was-made) (228)
-  - [YouTube](#youtube) (108)
+- [How it was made](#how-it-was-made) (240)
+  - [YouTube](#youtube) (117)
   - [Bilibili](#bilibili) (39)
   - [Reddit](#reddit) (29)
-  - [X](#x) (52)
+  - [X](#x) (55)
 - [AI credits](#ai-credits) (43)
 - [Submit a video](#submit-a-video)
 - [Credits and corrections](#credits-and-corrections)
@@ -253,6 +283,31 @@ These 49 videos include 63 excerpts in the creators’ original words. Each exce
 These creators shared details of their process. Each entry links the steps to the original posts, comments or tutorials.
 
 ### YouTube
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-devils-passage/"><img src="https://amusehall.com/film-previews/yt-devils-passage/e05f045e9179159b.webp" alt="Devil’s Passage by Sergey Brezhnev" width="100%"></a><br><b><a href="videos/yt-devils-passage.md">Devil’s Passage</a></b><br><sub>Sergey Brezhnev<br>Kling 4.5 · Seed Audio 1.5</sub><br>Split image and sound<br><sub><a href="https://www.youtube.com/watch?v=reZeIqnO-k8">▶ YouTube</a> · <a href="videos/yt-devils-passage.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-two-women-rig/"><img src="https://amusehall.com/film-previews/yt-two-women-rig/90d73803d4e5947f.webp" alt="Two performers, three views by Ben Crawshaw" width="100%"></a><br><b><a href="videos/yt-two-women-rig.md">Two performers, three views</a></b><br><sub>Ben Crawshaw<br>Blender · Higgsfield</sub><br>Start with the movement<br><sub><a href="https://www.youtube.com/watch?v=QgD1ZjqYRGQ">▶ YouTube</a> · <a href="videos/yt-two-women-rig.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-estoria-his-loss/"><img src="https://amusehall.com/film-previews/yt-estoria-his-loss/576bb44ef06f3f1e.webp" alt="His Loss by ESTORIA MOVIE STUDIOS" width="100%"></a><br><b><a href="videos/yt-estoria-his-loss.md">His Loss</a></b><br><sub>ESTORIA MOVIE STUDIOS</sub><br>Produce the drama<br><sub><a href="https://www.youtube.com/watch?v=tyMJ1VC8Dqk">▶ YouTube</a> · <a href="videos/yt-estoria-his-loss.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-hotel-ruth/"><img src="https://amusehall.com/film-previews/yt-hotel-ruth/9dafd4256d15f695.webp" alt="Do Not Disturb by Palm Studio" width="100%"></a><br><b><a href="videos/yt-hotel-ruth.md">Do Not Disturb</a></b><br><sub>Palm Studio<br>Seedance 2.6</sub><br>Build the hotel<br><sub><a href="https://www.youtube.com/watch?v=6y0xWDj4brM">▶ YouTube</a> · <a href="videos/yt-hotel-ruth.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-love-unfortunately/"><img src="https://amusehall.com/film-previews/yt-love-unfortunately/3a7a1a4d61c4b46b.webp" alt="Love, Unfortunately by Between Us | GL Series" width="100%"></a><br><b><a href="videos/yt-love-unfortunately.md">Love, Unfortunately</a></b><br><sub>Between Us | GL Series</sub><br>Introduce the neighbours<br><sub><a href="https://www.youtube.com/watch?v=v7ARMZDeIGw">▶ YouTube</a> · <a href="videos/yt-love-unfortunately.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/yt-blue-light/"><img src="https://amusehall.com/film-previews/yt-blue-light/efef04168d9f5675.webp" alt="Blue Light by JOEY" width="100%"></a><br><b><a href="videos/yt-blue-light.md">Blue Light</a></b><br><sub>JOEY<br>Higgsfield · Happy Wan Prime Video · Seedream 5.5 · Muse Video 2.0</sub><br>Mix models in one story<br><sub><a href="https://www.youtube.com/watch?v=o5GUx6HbWpc">▶ YouTube</a> · <a href="videos/yt-blue-light.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-death-pending/"><img src="https://amusehall.com/film-previews/yt-death-pending/ab2d097cf648d8b5.webp" alt="Death Pending by Reverie" width="100%"></a><br><b><a href="videos/yt-death-pending.md">Death Pending</a></b><br><sub>Reverie</sub><br>Plan the city<br><sub><a href="https://www.youtube.com/watch?v=8wEsv0cfK7g">▶ YouTube</a> · <a href="videos/yt-death-pending.md#how-it-was-made">How it was made</a></sub></td>
+<td width="50%" valign="top"><a href="https://amusehall.com/videos/yt-claudia-countdown/"><img src="https://amusehall.com/film-previews/yt-claudia-countdown/e89b600accc25f04.webp" alt="Ten Seconds to Midnight by Claudia Studio" width="100%"></a><br><b><a href="videos/yt-claudia-countdown.md">Ten Seconds to Midnight</a></b><br><sub>Claudia Studio<br>Nano Banana 3 · Google Flow · Seedance 2.0 Mini · Seedance 2.5 Flash</sub><br>Keep Claudia recognizable<br><sub><a href="https://www.youtube.com/watch?v=6P4oye3KcBk">▶ YouTube</a> · <a href="videos/yt-claudia-countdown.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
+
+- **[Every Little Second](videos/yt-every-little-second.md)** · Kelly Boesch AI Art · [▶ YouTube](https://www.youtube.com/watch?v=bknSgWCzls4) · [How it was made](videos/yt-every-little-second.md#how-it-was-made)
 
 <table>
 <tr>
@@ -615,6 +670,14 @@ These creators shared details of their process. Each entry links the steps to th
 [Back to contents](#contents)
 
 ### X
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-night-ride-shallows/"><img src="https://amusehall.com/film-previews/x-night-ride-shallows/376514dabb9ade03.webp" alt="Night Ride: The Shallows by Chetaslua (&#64;chetaslua)" width="100%"></a><br><b><a href="videos/x-night-ride-shallows.md">Night Ride: The Shallows</a></b><br><sub>Chetaslua (&#64;chetaslua)<br>Grok 5 · Blender</sub><br>Revisit a flat drawing<br><sub><a href="https://x.com/chetaslua/status/2138861486630130004">▶ X</a> · <a href="videos/x-night-ride-shallows.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-dragon-woodland/"><img src="https://amusehall.com/film-previews/x-dragon-woodland/066303b55cfc6056.webp" alt="Dragon flight by Kevin Ngo (&#64;kevin_t_ngo)" width="100%"></a><br><b><a href="videos/x-dragon-woodland.md">Dragon flight</a></b><br><sub>Kevin Ngo (&#64;kevin_t_ngo)<br>Grok 5</sub><br>Build the renderer<br><sub><a href="https://x.com/kevin_t_ngo/status/2139159864719061372">▶ X</a> · <a href="videos/x-dragon-woodland.md#how-it-was-made">How it was made</a></sub></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/videos/x-horse-two-rides/"><img src="https://amusehall.com/film-previews/x-horse-two-rides/40546d3fce1c7ba8.webp" alt="One ride, two landscapes by JustWanta (&#64;JustWantas)" width="100%"></a><br><b><a href="videos/x-horse-two-rides.md">One ride, two landscapes</a></b><br><sub>JustWanta (&#64;JustWantas)<br>Grok 5</sub><br>Compare the same scene<br><sub><a href="https://x.com/JustWantas/status/2139104990786641955">▶ X</a> · <a href="videos/x-horse-two-rides.md#how-it-was-made">How it was made</a></sub></td>
+</tr>
+</table>
 
 <table>
 <tr>

@@ -1,6 +1,906 @@
 {
   "videos": [
     {
+      "slug": "yt-greenhouse-oranges",
+      "title": "An orange rolls past",
+      "creator": "AI CoreLab",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=XervNJzX9g0",
+      "url": "https://amusehall.com/videos/yt-greenhouse-oranges/",
+      "cover": "https://amusehall.com/film-previews/yt-greenhouse-oranges/55078fddc9506ba3.webp",
+      "posted": "2026-12-24",
+      "checked": "2027-01-02",
+      "likes": 1337,
+      "duration": "7:42",
+      "description": "An orange rolls along a workbench toward a tiny robot. Then the same greenhouse fills with rolling fruit.",
+      "tools": [
+        "Seedance 2.6",
+        "Seedance 2.6 Flash",
+        "CapCut Web"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=XervNJzX9g0",
+      "steps": [
+        {
+          "label": "Use one image twice",
+          "text": "AI CoreLab used one greenhouse image for a quiet exchange in Seedance 2.6 and a fast spill in Seedance 2.6 Flash.",
+          "source": "https://www.youtube.com/watch?v=XervNJzX9g0"
+        },
+        {
+          "label": "Choose the takes",
+          "text": "The creator rewrote the prompts and selected from five takes for the first scene and nine for the second, then edited them in CapCut Web. Both scene prompts are below.",
+          "source": "https://www.youtube.com/watch?v=XervNJzX9g0"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Seedance 2.6 · One orange",
+          "kind": "full",
+          "text": "Create a cinematic 16:9 greenhouse scene, approximately 10 seconds long. Preserve the adult gardener's face, hairstyle and mustard apron, the small teal-and-silver robot, and the workshop arrangement from the reference. The single loose orange is already rolling when the shot begins. It rolls steadily from left to right across the open wooden table, a long, clearly visible distance, turning over and over so the peel texture and the small green stem spot rotate, and it curves towards the front edge of the table. The robot notices, drives forward on its tracks and catches the orange with both hands exactly as it reaches the edge, before it falls. The orange never slides, floats or stops on its own; it only stops when the robot's hands close around it. The gardener watches the catch, smiles faintly and says naturally, 'Nice catch.' Then the robot looks up at the gardener and answers with one cheerful electronic chirp. Use a gentle sideways camera move, keeping the orange and the catch visible continuously in one unbroken shot. Soft daylight, natural expressions, believable weight and contact. Include quiet greenhouse ambience, the orange rolling over wood, subtle mechanical movement, the spoken line and the chirp. No background music, subtitles or additional dialogue.",
+          "source": "https://www.youtube.com/watch?v=XervNJzX9g0",
+          "excerpt": false
+        },
+        {
+          "label": "Seedance 2.6 Flash · The spill",
+          "kind": "full",
+          "text": "Create a lively 16:9 greenhouse action scene, approximately 10 seconds long. Preserve the small teal-and-silver robot, the adult gardener, the worktable, the warm daylight and the overall visual style of the reference. The wooden crate full of oranges tips over on its side and every orange pours out in one heavy wave, about a dozen of them, leaving the crate completely empty. All the oranges stay in view and roll quickly along the wooden table, bumping into each other like real solid fruit, turning over and over and gradually slowing down. The robot hurries after them on its tracks. It stops one rolling orange by pressing its left hand on top of it, then stops a second one by pressing its right hand on top of it. Both oranges stay on the table under its hands; the robot does not lift, throw or juggle anything. One last orange keeps rolling, reaches the end of the table, falls off the edge and drops straight down into an empty terracotta pot standing on a low stool just below. The robot freezes, still holding its two oranges down, and looks towards the pot. The gardener watches in surprise and does not speak. Use a low camera that follows the robot smoothly along the table in one unbroken shot. Fast but readable movement, real gravity, solid shapes that never pass through each other, no oranges appearing or disappearing. Include the crate hitting the wood, many oranges rolling, quick mechanical steps and a soft thud inside the pot. No background music, dialogue, subtitles or text.",
+          "source": "https://www.youtube.com/watch?v=XervNJzX9g0",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-red-sash",
+      "title": "The Red Sash",
+      "creator": "Marcus AI Tool Hunt",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=XKODetNU6d4",
+      "url": "https://amusehall.com/videos/yt-red-sash/",
+      "cover": "https://amusehall.com/film-previews/yt-red-sash/2c08fd6019822517.webp",
+      "posted": "2026-12-26",
+      "checked": "2027-01-02",
+      "likes": 962,
+      "duration": "6:38",
+      "description": "A grandmother and her granddaughter balance on posts above a misty lake for one last sparring match. A red sash passes between them.",
+      "tools": [
+        "Seedream 5.5",
+        "Seedance 2.6",
+        "Dreamina",
+        "Claude"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=XKODetNU6d4",
+      "steps": [
+        {
+          "label": "Fix the setting",
+          "text": "Marcus linked Dreamina to Claude and asked for a Seedream 5.5 reference image of both fighters on the lake.",
+          "source": "https://www.youtube.com/watch?v=XKODetNU6d4"
+        },
+        {
+          "label": "Repeat the exchange",
+          "text": "One request asks Seedance 2.6 for three camera angles on the same fight. A separate request gives the opening and ending. Marcus used Kling 4.5 for a comparison after the film.",
+          "source": "https://www.youtube.com/watch?v=XKODetNU6d4"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Seedream 5.5 · Lake reference",
+          "kind": "full",
+          "text": "Use Dreamina to create one 16:9 reference image with Seedream 5.5. A misty mountain lake at dawn, with wooden training posts standing in the water. On one post, a grandmother in her late sixties with silver hair in a tight bun, a red silk training robe and a long red sash. On the next post, her nineteen-year-old granddaughter with short black hair and a blue training jacket. Both in a ready fighting stance, soft golden light, realistic film still.",
+          "source": "https://www.youtube.com/watch?v=XKODetNU6d4",
+          "excerpt": false
+        },
+        {
+          "label": "Seedance 2.6 · Three camera angles",
+          "kind": "full",
+          "text": "Use Dreamina's Seedance 2.6 to create three takes of this fight, with that image as the reference. The grandmother in red throws a punch. The granddaughter in blue ducks under it and counters with an open palm that stops an inch from her face. The posts sway and water splashes with every step. Keep the fighters, outfits and timing consistent. Give me a wide shot, a side view and a close-up, 16:9, ten seconds each.",
+          "source": "https://www.youtube.com/watch?v=XKODetNU6d4",
+          "excerpt": false
+        },
+        {
+          "label": "Seedance 2.6 · Opening and ending",
+          "kind": "full",
+          "text": "Now two more shots with Seedance 2.6, same reference and outfits. First, the opening: fog over the lake, the grandmother stands still on her post with her eyes closed, and the granddaughter steps onto the next post and asks, \"Again?\" The grandmother answers, \"Again.\" Second, the ending: the grandmother smiles, unties her red sash, ties it around her granddaughter's wrist and says, \"Finally,\" as the sun breaks through the mist",
+          "source": "https://www.youtube.com/watch?v=XKODetNU6d4",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-cybercab-coast",
+      "title": "Cybercab on the coast",
+      "creator": "Farzad 🇺🇸 🇮🇷 (@farzyness)",
+      "platform": "X",
+      "post": "https://x.com/farzyness/status/2139120731107778964",
+      "url": "https://amusehall.com/videos/x-cybercab-coast/",
+      "cover": "https://amusehall.com/film-previews/x-cybercab-coast/78e1e6f0f7a9e474.webp",
+      "posted": "2027-01-01",
+      "checked": "2027-01-02",
+      "likes": 932,
+      "duration": "0:30",
+      "description": "The light slides across a silver cab as it rounds a bend on the coast. Farzad wanted the car and the landscape drawn in code.",
+      "tools": [
+        "Grok 5",
+        "C++"
+      ],
+      "aiSource": "https://x.com/farzyness/status/2139120731107778964",
+      "steps": [
+        {
+          "label": "Build the drive",
+          "text": "Farzad asked Grok 5 to build a custom C++ renderer for a 30-second drive. The request sets a high bar for both speed and detail.",
+          "source": "https://x.com/farzyness/status/2139120731107778964"
+        },
+        {
+          "label": "Watch the roadside",
+          "text": "Farzad noticed bushes appearing too late and asked for one more pass. The final render took about 50 seconds on an M3 Pro MacBook. The exact correction is unpublished.",
+          "source": "https://x.com/farzyness/status/2139120731107778964"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "The drive before the bushes were corrected",
+          "kind": "initial",
+          "text": "can you make me a 30 second video of a cybercab with the highest quality video possible using code? use a custom C++ stack that you build for yourself. it needs to be unebelivable rich and gorgeous, but it also needs to render EXTREMELY fast. I bascically want top tier blender quality but 1000x faster render.",
+          "source": "https://x.com/farzyness/status/2139120731107778964",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-titan-street",
+      "title": "TITAN",
+      "creator": "Rez (@RezAIT00)",
+      "platform": "X",
+      "post": "https://x.com/RezAIT00/status/2139041058688323997",
+      "url": "https://amusehall.com/videos/x-titan-street/",
+      "cover": "https://amusehall.com/film-previews/x-titan-street/689a1f19719f34a1.webp",
+      "posted": "2027-01-01",
+      "checked": "2027-01-02",
+      "likes": 694,
+      "duration": "0:30",
+      "description": "Headlights reflect in a rain-soaked street. The first clue to the size of the approaching machine is how small the cars look beside its foot.",
+      "tools": [
+        "Grok 5",
+        "Blender",
+        "Python"
+      ],
+      "aiSource": "https://x.com/RezAIT00/status/2139041058688323997",
+      "steps": [
+        {
+          "label": "Start at street level",
+          "text": "Rez’s brief calls for a 30-second film built in Blender with Python. It gives the camera, movement and sound separate instructions.",
+          "source": "https://x.com/RezAIT00/status/2139041100094464066"
+        },
+        {
+          "label": "Run the brief",
+          "text": "Rez credits a friend with running the request in Grok 5 and reports about two hours of work.",
+          "source": "https://x.com/RezAIT00/status/2139041058688323997"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "TITAN production brief",
+          "kind": "full",
+          "text": "You are the creative director, technical director and lead producer of an ambitious cinematic CGI short film called TITAN.\n\nYour mission is to create a genuinely mind-blowing, photorealistic 30-second film using Blender, Python, procedural animation, physically based rendering and professional sound design.\n\nYou have a maximum of 3 hours of wall-clock time. Use that time intelligently. Work autonomously until the finished video is delivered.\n\nI want something that looks like a scene from a $200 million Hollywood science-fiction blockbuster. Something people will stop scrolling to watch, replay multiple times and share because they cannot believe AI agents made it.\n\nDo not settle for mediocre results. Be extremely ambitious.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nTEAM ORGANISATION\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nYou are Grok, the lead orchestrator and creative director.\n\nSpawn six additional Grok agents working concurrently, if supported by your environment.\n\nGrok Agent 1 — Cinematography and animation\nResponsible for camera choreography, pacing, physical camera reactions, movement, rain interaction and continuous-shot composition.\n\nGrok Agent 2 — Titan engineering\nResponsible for designing, modelling, rigging and animating the enormous mechanical giant, its locomotion, mechanical details and rotating lighthouse head.\n\nGrok Agent 3 — Environment and destruction\nResponsible for the city, skyline, buildings, electrical infrastructure, destruction, debris and background giants.\n\nGrok Agent 4 — Vehicles and ground\nResponsible for realistic car models, wet asphalt, puddles, reflections, suspension physics, vehicle destruction and environmental detail.\n\nGrok Agent 5 — Lighting and atmosphere\nResponsible for cinematic lighting, volumetric fog, rain, electrical arcs, searchlights, atmospheric perspective, shadows and colour grading.\n\nGrok Agent 6 — Sound and rendering\nResponsible for professional sound design, render infrastructure, optimisation, compositing, encoding and technical quality assurance.\n\nAll agents must use Grok.\n\nIf parallel agents are unavailable, execute these six responsibilities yourself in a coordinated production workflow.\n\nEstablish a shared scene specification, coordinate system, animation timeline, file structure and integration contract before production begins.\n\nGive agents ownership of separate files so they can work independently without overwriting each other.\n\nYou are responsible for continuously reviewing their work, giving specific artistic direction, resolving integration problems and demanding improvements.\n\nDo not simply accept each agent's first attempt.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nTHE FILM — TITAN\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nAn empty car park at the edge of a major city at night during heavy rain.\n\nThe puddles begin to tremble.\n\nAt the far end of the avenue stands a dark skyscraper with blinking red aircraft warning lights. It looks like one of many buildings.\n\nThen the skyscraper starts walking.\n\nStreetlights and entire rows of buildings lose power as it approaches. Car alarms begin going off one after another.\n\nA 140-metre-tall mechanical giant steps directly over the camera, crushing vehicles beneath its feet.\n\nA flattened car falls from the underside of its enormous foot.\n\nThe giant walks away.\n\nEverything becomes quiet.\n\nThen the one surviving old car beside the camera makes a tiny, innocent sound.\n\nBip-bip.\n\nThe giant stops.\n\nIts enormous lighthouse head slowly rotates 180 degrees.\n\nA blinding searchlight sweeps across the city, across the wreckage and directly onto us.\n\nIt sounds an impossibly deep mechanical horn.\n\nThen four more apparently ordinary skyscrapers in the distant skyline switch on their own enormous searchlights.\n\nThey were giants too.\n\nTheir horns answer.\n\nHard cut.\n\nNo explanation. No credits on screen. No text.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nTHE FOUR SURPRISES\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n1. The primary giant is physically present from the very first frame, disguised as part of the skyline.\n\n2. The audience first sees it move upside down in the reflection of a puddle.\n\n3. A tiny car-lock chirp is what causes this enormous machine to turn around.\n\n4. The final reveal shows that four additional towers were also mechanical giants all along.\n\nThese surprises must be achieved through genuine scene geometry, lighting, animation and composition.\n\nThe film should reward a second viewing.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nTECHNICAL REQUIREMENTS\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n- Exactly 30.0 seconds.\n- Native 1920 × 1080 resolution.\n- 24 genuinely rendered frames per second.\n- Exactly 720 unique frames.\n- One continuous camera shot.\n- Real-time movement throughout.\n- No cuts until the final hard ending.\n- No transitions.\n- No slow motion.\n- No frame interpolation.\n- No duplicated frames.\n- No slideshow techniques.\n- No flat image animation.\n- No captions.\n- No title cards.\n- No readable text.\n- No logos or recognisable brands.\n- No people.\n- No dialogue or narration.\n- No conventional musical soundtrack.\n- No more than three full-frame flashes per second.\n\nUse Blender and Python to construct a genuine animated 3D environment.\n\nUse the available GPU efficiently. Benchmark rendering performance early and choose the highest achievable quality within the time budget.\n\nExport H.264 High Profile, yuv420p, BT.709, faststart, with 48 kHz stereo AAC audio, approximately -15 LUFS and true peak below -1.5 dB.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nEXACT CINEMATIC TIMELINE\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n0.0–1.7 SECONDS — THE CALM\n\nOpen approximately half a metre above rain-soaked asphalt with an 18 mm cinematic wide-angle lens.\n\nParked cars line both sides of an empty car park.\n\nWarm sodium streetlights produce beautiful halos in the rain and long reflections across the wet ground.\n\nA large puddle occupies the foreground.\n\nBeyond it, two rows of streetlights converge towards a dark tower in the distant skyline.\n\nSmall red aircraft lights blink through the mist.\n\nThat tower is Titan.\n\nIt must be completely believable as an ordinary building.\n\nThe camera slowly drifts forward.\n\nThe first frame alone should be beautiful enough to use as a movie poster.\n\n1.7–4.8 SECONDS — SOMETHING IS WRONG\n\nA distant metallic groan emerges beneath the rain, like the hull of an enormous ship under stress.\n\nThe natural rings created by raindrops are interrupted by a second pattern of fine, vibrating ripples.\n\nThe camera lowers towards the puddle until its reflection dominates the composition.\n\nWe see the upside-down city.\n\nThen the reflected warning lights on one tower move sideways.\n\nThe tower visibly leans.\n\nMake this movement unmistakable, unsettling and physically convincing.\n\n4.8–8.3 SECONDS — THE FIRST STEP\n\nThe camera looks up.\n\nThe skyscraper has shoulders.\n\nAt 5.4 seconds, its first enormous footfall tears through electrical infrastructure.\n\nBlue-white electrical arcs briefly illuminate a gigantic mechanical leg through the fog.\n\nThe distant streetlights and building windows lose power in sequence.\n\nA pressure wave travels across the car park, disturbing puddles and rocking parked vehicles.\n\nThe sound of the impact arrives after the visible event.\n\nThe first car alarm begins.\n\n8.3–12.8 SECONDS — THE EYE\n\nHigh above the street, enormous mechanical shutters open.\n\nA powerful industrial lighthouse beam becomes visible in the rain.\n\nIt sweeps across the skyline above the camera.\n\nThe machine is searching for something.\n\nAt 9.1 seconds, its second footfall causes another progressive electrical blackout.\n\nAdditional car alarms begin at different times.\n\nOrange indicators illuminate wet paint, falling rain and asphalt.\n\nThe camera begins backing away between the cars.\n\n12.8–16.5 SECONDS — TOO CLOSE\n\nThe third footfall occurs approximately 84 metres away.\n\nCars jump on their suspension.\n\nWindows burst.\n\nStreetlights whip violently.\n\nThe machine becomes too large to fit inside the frame.\n\nAn enormous mechanical foot emerges from the haze above us, as large as a house.\n\nWater pours from its edges in heavy sheets.\n\nVisible railings, ladders, maintenance platforms and machinery establish its impossible scale.\n\nThe camera tilts upwards, struggling to comprehend what is approaching.\n\n16.5–18.2 SECONDS — IMPACT\n\nThe giant's foot lands inside the car park, approximately ten metres from the camera.\n\nThree cars are crushed beneath it.\n\nTheir metal bodies deform under the weight.\n\nAsphalt fractures into large slabs.\n\nA violent wall of water, grit, glass and debris erupts towards the camera.\n\nA damaged vehicle is thrown sideways.\n\nThe remaining streetlights fail.\n\nThe camera is physically knocked off balance before recovering.\n\nThis must be one of the most spectacular moments in the film.\n\n18.2–20.2 SECONDS — UNDERNEATH\n\nThe other foot swings directly over the camera.\n\nIts underside resembles the belly of an enormous industrial ship.\n\nShow structural steel, recessed lights, mud, hydraulic mechanisms, torn cables, drainage channels and a crushed vehicle trapped against the sole.\n\nFor a brief moment, the rain stops because the foot physically shelters the camera.\n\nThe sudden absence of rain should be audible.\n\nOnly dripping water, mechanical resonance and deep vibrations remain.\n\nHeavy curtains of water return as the trailing edge passes.\n\n20.2–23.2 SECONDS — IT LEAVES\n\nThe camera turns around continuously to follow the machine.\n\nIts next footfall lands approximately 36 metres beyond us.\n\nThe crushed car separates from its sole and tumbles naturally onto the asphalt.\n\nIts angular momentum must remain physically consistent throughout the fall.\n\nOne wheel continues spinning.\n\nThe car alarms gradually die out.\n\nRain returns.\n\nThe giant walks away into the darkness, its searchlight sweeping ahead.\n\nThe camera settles beside an intact, old, dark-coloured car.\n\nFor the first time, the audience believes the danger has passed.\n\n23.2–24.7 SECONDS — BIP-BIP\n\nThe surviving car beside us emits two small locking chirps.\n\nBip-bip.\n\nIts indicators flash twice, illuminating the wet ground.\n\nThe sound should feel almost comically insignificant.\n\nThe giant stops.\n\nEverything holds still.\n\n24.7–27.8 SECONDS — IT TURNS\n\nOnly the giant's lighthouse head rotates backwards through 180 degrees.\n\nIt moves slowly, with immense mechanical inertia.\n\nIts enormous searchlight clears its shoulder and sweeps across distant towers, nearby buildings, wrecked cars and finally the asphalt in front of us.\n\nMake the audience see the beam approaching before it reaches them.\n\nRaindrops become silver streaks inside the beam.\n\nLong vehicle shadows rotate across the wet ground.\n\nThe beam must remain continuous without flickering or disappearing.\n\n27.8–30.0 SECONDS — FOUND\n\nThe searchlight hits the camera.\n\nA brief overwhelming optical glare reveals the entire destroyed car park.\n\nThe giant's enormous mechanical silhouette remains visible through the illuminated rain.\n\nIts mechanical iris narrows towards us.\n\nA terrifying industrial foghorn sounds, so deep that the puddles visibly vibrate.\n\nThen, staggered across the final moments, four additional enormous white searchlights ignite in the distant skyline.\n\nEach belongs to another giant.\n\nTheir lights reveal shoulders, arms, legs and mechanical silhouettes against illuminated atmospheric haze.\n\nUntil this moment they must have looked like ordinary dark buildings.\n\nGive the audience enough time to understand the reveal.\n\nThe four distant giants answer with their own deep horns.\n\nHard cut at exactly 30 seconds, at the peak of the sound.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nTITAN DESIGN\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nCreate an entirely original mechanical giant.\n\nHeight approximately 140 metres.\n\nImagine the engineering language of an offshore oil platform, a harbour crane, a walking industrial fortress and an enormous lighthouse combined into one machine.\n\nIt must look like infrastructure that has learned how to walk.\n\nDesign features:\n\n- Massive load-bearing steel legs.\n- Enormous articulated industrial feet.\n- Heavy rectangular structural columns.\n- Hydraulic cylinders and pistons.\n- Exposed mechanical joints.\n- Industrial catwalks and maintenance ladders.\n- Pipes, cables and structural reinforcement.\n- Rust streaks and weathered painted metal.\n- Wet steel surfaces.\n- Small maintenance lights.\n- Tiny red aircraft warning beacons.\n- A rotating lighthouse lantern instead of a conventional face.\n- A huge mechanical iris and optical assembly.\n- Water draining from elevated structures.\n\nAvoid humanoid superhero proportions, decorative armour, glowing futuristic panels, toy-like geometry and recognisable existing movie robots.\n\nEvery mechanical feature should appear functional.\n\nThe machine moves with extraordinary weight.\n\nAnimate weight transfer, planted feet, hip movement, structural flex, secondary vibration, settling, momentum and hydraulic resistance.\n\nNo sliding feet.\n\nNo weightless movement.\n\nNo rapid or overly smooth robotic motion.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nENVIRONMENT AND REALISM\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nBuild a detailed urban environment around a ground-level car park approximately 64 × 75 metres.\n\nInclude approximately 16 varied, realistic vehicles.\n\nUse legally reusable high-quality 3D assets where available.\n\nInclude:\n\n- Cracked and repaired asphalt.\n- Faded parking markings.\n- Drains and gutters.\n- Puddles of varying depths.\n- Chain-link fencing.\n- Ticket barriers.\n- Concrete blocks.\n- Shopping trolleys.\n- Litter and weeds.\n- Wet vehicle paint.\n- Dirty glass and water droplets.\n- Streetlights and electrical cables.\n- Detailed city blocks.\n- Distant high-rise buildings.\n- Low storm clouds.\n- A darker industrial district behind the camera.\n\nThe city must feel inhabited, aged and believable despite the absence of people.\n\nEverything is wet.\n\nEvery major light source should have a convincing presence in the atmosphere and on reflective surfaces.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nLIGHTING AND CINEMATOGRAPHY\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nUse three dominant colours:\n\n- Warm sodium orange for streetlights and indicators.\n- Cold blue-green blacks for the storm, steel and darkness.\n- Powerful neutral white for the lighthouse searchlights.\n\nReserve red for small warning lights.\n\nUse physically convincing volumetric lighting.\n\nCreate atmospheric depth between different parts of the giant.\n\nIts upper sections should gradually disappear into the storm.\n\nIts legs should be darker and more defined near the ground.\n\nKeep the image cinematic and dark while preserving enough readability for mobile viewing.\n\nAvoid crushed blacks, excessive bloom, painted-looking fog, overexposed asphalt and artificial blue skies.\n\nThe camera should feel like a professional cinematographer desperately trying to capture an impossible event.\n\nUse restrained handheld movement, subtle breathing, delayed reactions and physically motivated shocks.\n\nKeep the lens between approximately 15 and 20 mm.\n\nAvoid generic procedural camera shake and video-game camera movement.\n\nRender rain separately where necessary to prevent denoising from smearing the underlying geometry.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSOUND DESIGN\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nSound is half the experience.\n\nCreate an immersive, professionally mixed stereo soundtrack using original procedural sound effects and appropriately licensed CC0 or CC BY recordings.\n\nNo speech or conventional music.\n\nInclude:\n\n- Heavy rainfall on different surfaces.\n- Water dripping from vehicles.\n- Electrical transformer hum.\n- Distant mechanical groaning.\n- Pitch-shifted industrial steel resonance.\n- Deep ground-transmitted impacts.\n- Delayed airborne footstep booms.\n- Electrical arcs and transformer failures.\n- Glass breaking.\n- Vehicle suspension movement.\n- Distinct car alarms positioned across stereo space.\n- Hydraulic mechanisms.\n- Metal deformation.\n- Falling debris.\n- Water displacement.\n- The sudden acoustic shelter beneath the foot.\n- The tiny surviving car's bip-bip.\n- Enormous rotating mechanical bearings.\n- Rising searchlight electrical hum.\n- A terrifying primary industrial horn.\n- Four distant answering horns.\n\nUse realistic propagation delays based on distance.\n\nCreate dramatic contrast between overwhelming destruction and near silence.\n\nPreserve dynamic range without clipping.\n\nDocument all third-party asset licences and attribution requirements.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nPRODUCTION WORKFLOW\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nMaximum time budget: 3 hours.\n\nUse approximately:\n\n00–15 minutes:\nPlanning, hardware inspection, shared specifications, asset research and agent coordination.\n\n15–60 minutes:\nParallel environment construction, giant modelling, animation, lighting, vehicles, sound and rendering infrastructure.\n\n60–90 minutes:\nIntegrated scene testing, full-sequence low-resolution animation, full-resolution hero frames and artistic revisions.\n\n90–110 minutes:\nFinal improvements, performance benchmarking, asset locking and render preparation.\n\n110–165 minutes:\nFinal native-resolution rendering, simultaneous quality control, audio mixing and compositing.\n\n165–180 minutes:\nEncoding, final verification, remaining corrections and delivery.\n\nAdapt this schedule intelligently to actual rendering performance.\n\nNever waste available time waiting unnecessarily.\n\nUse intermediate previews and render representative frames early.\n\nContinuously inspect the actual output visually.\n\nDo not assume something looks good because the code executed successfully.\n\nIf a preview looks mediocre, identify exactly why and improve it.\n\nPrioritise visual quality, physical scale, convincing weight, cinematic composition, atmospheric realism and emotional impact.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nQUALITY CONTROL\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nBefore delivery, verify:\n\n- Exactly 720 unique rendered frames.\n- Exactly 30 seconds.\n- Correct resolution and frame rate.\n- No missing or repeated frames.\n- No unintended frozen or black frames.\n- No visible geometry popping.\n- No abrupt animation discontinuities.\n- No floating vehicles.\n- No sliding feet.\n- No flickering searchlights.\n- No denoising smears.\n- No broken reflections.\n- No obvious physics errors.\n- No distracting rendering noise.\n- The opening tower disguise works.\n- The puddle reveal is clearly visible.\n- The giant feels genuinely skyscraper-sized.\n- The impact feels destructive.\n- The rain stops beneath the foot.\n- The car chirp motivates the turn.\n- The four background giants remain disguised until the ending.\n- The final twist is immediately understandable.\n- Audio is synchronised and properly mastered.\n\nInspect the finished encoded video as well as the source frames.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nFINAL DELIVERABLES\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\nSave everything in a new project directory named:\n\ntitan/grok-team/\n\nDeliver:\n\n1. final/titan.mp4 — finished cinematic film with sound.\n2. final/contact_sheet.jpg — representative frames from the film.\n3. final/CREDITS.txt — third-party assets and required attribution.\n4. Editable Blender project and source files.\n5. All Python scripts required to reproduce the animation.\n6. Audio source files and mixing scripts.\n7. Rendering and reproduction instructions.\n\nDo not publish or upload anything externally.\n\nKeep me updated at meaningful production milestones and show me actual rendered previews as they become available.\n\nDo not stop after producing a plan, storyboard, code scaffold or prototype.\n\nActually build, render, inspect, improve and deliver the finished film using the tools available to you. Report any genuine environment limitations honestly.\n\nYour ultimate success criterion is that a stranger watching this should immediately ask:\n\n\"How the hell did they make that?\"\n\nMake it mind-blowing.\n\nBegin now.",
+          "source": "https://x.com/RezAIT00/status/2139041100094464066",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-train-fight",
+      "title": "The last seat on the MTR",
+      "creator": "LINSPIRATION",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=ueoNJS-dRhg",
+      "url": "https://amusehall.com/videos/yt-train-fight/",
+      "cover": "https://amusehall.com/film-previews/yt-train-fight/1f127d313482c22f.webp",
+      "posted": "2026-12-28",
+      "checked": "2027-01-02",
+      "likes": 655,
+      "duration": "23:09",
+      "description": "Three passengers spot the last seat on a Hong Kong train. The standoff turns into a kung fu fight with headphones, a briefcase and a bunch of spring onions.",
+      "tools": [
+        "Seedream 5.5",
+        "Kling 4.5 Preview",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=ueoNJS-dRhg",
+      "steps": [
+        {
+          "label": "Build a reference sheet",
+          "text": "LINSPIRATION made the characters, carriage and storyboards with Seedream 5.5 on Higgsfield. Each numbered panel tells Kling which person or place to use.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view"
+        },
+        {
+          "label": "Break the fight into three scenes",
+          "text": "The creator planned three 25-second scenes in Kling 4.5 Preview and tested at 480p before rendering at 1080p. The previous scene’s last frame goes on the next sheet.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view"
+        },
+        {
+          "label": "Replace an unclear move",
+          "text": "The creator used about two seconds from a separate five-second take where the headphones catch the onions. Seven complete directions are below. The 31-page PDF also includes the reference art prompts.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Scene 1 · The empty seat",
+          "kind": "full",
+          "text": "21:9 hand-drawn 2D anime short, 25 seconds, with sound. The second half is a fast-cut action\nmontage: every action shot lasts half a second to one second.\nSTART FRAME = REFERENCE SHEET. The video opens on a still image that is NOT part of the film: a\nreference sheet of 9 numbered panels on a dark background. Hold the sheet completely still for the\nfirst 6 frames, a quarter of a second, and then HARD CUT straight into the film described below; the\nsheet never comes back. The film itself is full-frame 21:9 animation: no panels, no borders, no\nnumbers, no collage, no split screen, no lettering. The panels are design reference only: the people\nand places of the film look exactly like their panels (faces, hair, clothes, colours, line, drawing style),\nbut poses, framing and action come only from the text below. Nothing morphs out of the sheet: the\ncut is a cut. All times are counted from that hard cut. The grey backgrounds of the panels never\nappear in the film.\nINPUT MAP: PANEL 1 is the schoolgirl (short black bob, white over-ear headphones, white blouse,\nnavy pinafore, white backpack). PANEL 2 is the suit man (grey suit, gold-rimmed glasses, black\nbriefcase). PANEL 3 is the auntie (short curly hair, floral blouse, wire shopping trolley full of\nvegetables with a bundle of green onions). PANEL 4 is the open-air platform. PANEL 5 is the\ncarriage. PANEL 6 is the bench with the one empty seat. PANELS 7, 8 and 9 are close-ups of the\nfaces of the schoolgirl, the suit man and the auntie: in every shot, above all in close-ups, each of\nthem has exactly that face, the same gold-rimmed glasses, the same floral blouse.\nLOOK: cinematic 2D cel animation in the drawn look of the panels: crisp clean ink lines, bright\nsaturated flat colours, one hard shadow tone, harsh Hong Kong noon sun, drawn lens flares. Never\nwashed out, never sketchy. Heavy sakuga action: every strike has a short held wind-up pose, then\nsnaps on ones with big smear frames, speed lines, motion blur, impact frames and a quick screen\nshake when it lands. Hits land hard and loud. Flash frames of flat white only where written.\nFACES: in close-ups and in every held or slow frame, each face is on-model: eyes, nose and mouth\nsit exactly where they sit in PANELS 7, 8 and 9, with the same size and proportions. During the fast\naction frames anything may smear and blur, faces included; the face snaps back on-model as soon\nas the move stops.\nTHE SEAT: until 16.9 exactly ONE seat is empty, never two: it is in the middle of one long stainless-\nsteel bench of six seats between two doors, exactly like PANEL 6, with passengers seated shoulder\nto shoulder on both sides of it. At 16.9 those seated passengers flee, and from then on that whole\nbench stays empty, yet the three only ever fight for the one sunlit seat in its middle, out of pure\npride. The empty seat is plain stainless steel exactly like every other seat: never yellow, never gold,\nnever a different colour or shape. It only stands out because a beam of sunlight falls on it.\nTRAIN: plain silver-white all over, cab front included, no stripe, no red, no logos. Carriage: stainless-\nsteel bench seats along the walls between the doors, red grab poles, grey straps with red triangle\nhandles. No readable text anywhere.\nCROWD CONTINUITY: the platform stays packed shoulder to shoulder in every platform shot,\nincluding behind the three when the doors open. The carriage stays packed in every carriage shot:\nuntil 16.9 every seat on both benches is taken except the one empty seat, and standing passengers\nfill the aisle. Nobody vanishes without being seen leaving: at 16.9 the passengers seated on the\ncontested bench jump up and back away, and from then on they stand in the tight ring of onlookers\naround the three, filming on their phones. The carriage stays just as crowded as before; only that\none bench is empty. No shot has a seat, bench or seat back in the foreground.\nPOSITIONS: whenever the three are on screen, the schoolgirl is on the LEFT, the auntie in the\nMIDDLE, the suit man on the RIGHT. The camera never crosses that line. It is a three-way fight:\nnobody teams up, and every one of them faces BOTH of the others.\nCAMERA: never the same angle twice in a row; low and close, 30 degrees or more off the action;\nasymmetric frames, subjects on the side thirds. The comedy is played dead serious, like a kung-fu\nepic.\nSHOTS (23 shots joined by hard cuts):\n0.0-3.0 | PANEL 4 extreme wide, slow push in: the packed platform at noon, and the crowd is alive:\npeople shift their weight, scroll and tap their phones, yawn, check their watches, fan themselves;\nties, hair and skirts flutter in the breeze; a few lean out to look up the track. Heat shimmer, lens flare.\n3.0-5.0 | Long lens, side profile on the right third: an office worker yawns wide, facing left toward\nthe track, never looking at the camera.\n5.0-7.0 | Camera on the floor at the yellow edge strip, Dutch tilt: a shoe huge in the left foreground;\nthe train rushes in on the right, brakes hard with sparks at the wheels, slows and comes to a full\nstop at the platform, its doors right in front of the waiting crowd.\n7.0-10.0 | PANEL 5 worm's-eye fisheye from the carriage floor in the doorway: the doors slide open\nand the three stride in side by side like heroes, backlit, lens flare, the walls bending around them;\nbehind them the platform crowd is still packed, and the carriage around them is packed too.\n10.0-12.0 | HELD. Extreme low fisheye in front of the bench of PANEL 6: the one empty seat, made\nhuge by the lens and lit by a single beam of sunlight like holy light, with seated passengers\nsqueezed on both sides of it. Nothing moves but dust.\n12.0-12.6 | Extreme close-up: the schoolgirl's eyes slide right.\n12.6-13.2 | Extreme close-up: the auntie's eyes narrow.\n13.2-13.8 | Extreme close-up: the suit man's glasses flash.\n13.8-14.5 | Low side-on, wide: all three lunge toward the seat at the same instant through the\nstanding crowd, speed lines.\n14.5-15.0 | Floor insert: the auntie's flat shoe stamps down beside a trolley wheel.\n15.0-15.6 | High angle: the suit man's hand reaches for the edge of the empty seat.\n15.6-16.4 | THE PEAK. Dutch close: he is halfway down onto the seat; the schoolgirl's open palm\nslams into his shoulder. One flash frame of flat white.\n16.4-16.9 | Extreme close-up: his gold-rimmed glasses spin through the air toward the lens.\n16.9-18.0 | Medium, eye level on the contested bench: the passengers seated on both sides of the\nempty seat jump up in fright, grab their bags and back away into the standing crowd; in one second\nthe whole bench is empty, and they join the ring of onlookers around the three, phones raised.\n18.0-18.6 | Top-down: the auntie's trolley rams in between the two others; around them a small\ncleared ring inside the packed crowd.\n18.6-19.2 | Close: the suit man spins and snaps his briefcase up like a shield.\n19.2-19.9 | Extreme close-up: the auntie's hand draws the bundle of green onions from the trolley\nlike a sword from a scabbard.\n19.9-20.5 | Close: the schoolgirl's fingers touch her headphones, eyes cold.\n20.5-21.1 | Whip pan right to left across the three, all smear.\n21.1-21.7 | Low close: the suit man pushes his glasses back on with one finger; they glint.\n21.7-24.7 | HELD. Slightly high three-quarter angle in the aisle in front of the sunlit seat, slow push\nin: the three stand in a TRIANGLE, a three-way standoff: the schoolgirl at front-left, headphones\ngripped in one hand like a weapon; the suit man at front-right, briefcase raised like a shield; the\nauntie at the back between them, facing the camera, pointing the onion sword, one hand on her\ntrolley. Each of them watches BOTH rivals, eyes flicking from one to the other. Behind them the\nwhole bench is now empty, every seat free, yet all three stare only at the one sunlit seat; all around\nthem a dense ring of standing passengers, the ones who fled the bench among them, films on their\nphones. Only hair, onion leaves and dust move.\nAUDIO: platform ambience; a train roaring past; door chime; silence on the seat; a sharp whoosh on\nevery cut of the montage; one hard slap impact; trolley wheels rattling; a leather snap; a sword-\ndraw shing for the onions. No music, no dialogue, no narrator.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 2 · The fight",
+          "kind": "full",
+          "text": "21:9 hand-drawn 2D anime action short, 25 seconds, with sound.\nSTART FRAME = REFERENCE SHEET. The video opens on a still image that is NOT part of the film: a\nreference sheet of 9 numbered panels on a dark background. Hold the sheet completely still for the\nfirst 6 frames, a quarter of a second, and then HARD CUT straight into the film described below; the\nsheet never comes back. The film itself is full-frame 21:9 animation: no panels, no borders, no\nnumbers, no collage, no split screen, no lettering. The panels are design reference only: the people\nand places of the film look exactly like their panels (faces, hair, clothes, colours, line, drawing style),\nbut poses, framing and action come only from the text below. Nothing morphs out of the sheet: the\ncut is a cut. All times are counted from that hard cut. The grey backgrounds of the panels never\nappear in the film.\nINPUT MAP: PANEL 1 is the schoolgirl (short black bob, white over-ear headphones, white blouse,\nnavy pinafore, white backpack). PANEL 2 is the suit man (grey suit, gold-rimmed glasses, black\nbriefcase). PANEL 3 is the auntie (short curly hair, floral blouse, wire shopping trolley full of\nvegetables with a bundle of green onions). PANEL 4 is the carriage. PANEL 5 is the train on the\nviaduct seen from outside. PANEL 6 is the opening composition and the exact look of the film: the\nthree in a triangle standoff in front of the empty bench, a dense ring of standing passengers filming\nthem. PANELS 7, 8 and 9 are close-ups of the faces of the schoolgirl, the suit man and the auntie: in\nevery shot, above all in close-ups, each of them has exactly that face, the same gold-rimmed\nglasses, the same floral blouse.\nLOOK: cinematic 2D cel animation exactly like PANEL 6: crisp clean ink lines, bright saturated flat\ncolours, one hard shadow tone, harsh noon sun through the windows, drawn lens flares. Never\nwashed out, never sketchy.\nIMPACT: every hit is huge. Each strike has a short held wind-up pose, then snaps on ones with giant\nsmear frames, speed lines and heavy motion blur, and the body that is hit recoils hard. Every hit that\nlands and every cut of the fight lands on an IMPACT FRAME: two or three frames of high-contrast\ninverted black and white with the figures frozen at the moment of contact, thick radial speed lines\nand a shock-wave ring, then a hard screen shake and back to full colour. Debris flies on every\nimpact: onion leaves, papers, sweat, dust.\nFACES: in close-ups and in every held or slow frame, each face is on-model: eyes, nose and mouth\nsit exactly where they sit in PANELS 7, 8 and 9, with the same size and proportions. During the fast\naction frames anything may smear and blur, faces included; the face snaps back on-model as soon\nas the move stops.\nTHE SEAT: the passengers have already fled the contested stainless-steel bench, so the whole\nbench behind the three is empty, every seat free; yet the three fight only for the one seat in its\nmiddle, lit by a beam of sunlight, out of pure pride. That seat is plain stainless steel like every other\nseat: never yellow, never gold. Nobody ever sits, squats or kneels on it.\nTHE FIGHT: a Hong Kong kung-fu movie brawl, played dead serious and very funny. Three-way:\nnobody teams up, everyone attacks and defends against both others. Every attack is aimed at an\nopponent and is blocked, dodged or cancelled. Nobody wins, nobody gets hurt, nobody sits down.\nA new move every half second. Gritted teeth, sweat flying, eyes locked, the crowd flinching at every\nimpact.\nCROWD: a dense ring of standing passengers packs the aisle around the three, all filming on their\nphones; the other benches are full of seated passengers leaning away and hugging their bags. Only\nthe contested bench is empty. Nobody vanishes.\nPOSITIONS: the schoolgirl on the LEFT, the auntie in the MIDDLE, the suit man on the RIGHT. The\ncamera never crosses that line.\nPROPS (a shot begins where the last one ended): the schoolgirl starts with her headphones gripped\nin one hand; at 2.8 she snaps them onto her head; she slides them off again at 6.8 and they are\nback on her head from 9.0. The onions are the auntie's sword until 7.8; from 9.0 they lie in the trolley\nbasket and from 9.8 she fights with a long white radish. The suit man holds his briefcase until 13.6;\nat 13.6 he slides it onto the sunlit seat and from then on it stays lying on that seat, untouched, and\nhe fights bare-handed.\nCAMERA: like a small drone, close and low, never still: crash zooms, whip pans, orbits, top-down,\nworm's-eye, Dutch angles, through the trolley basket, through the phones. Never the same angle\ntwice in a row; an extreme close-up is followed by a wide or top-down shot. Asymmetric frames.\nSHOTS:\n0.0-0.5 | PANEL 6 held: the triangle standoff in front of the empty bench.\n0.5-1.0 | Crash zoom into the auntie's eyes: she moves first.\n1.0-1.6 | Low side-on: she thrusts the onion sword at the suit man; he snaps the briefcase up;\nIMPACT; leaves burst.\n1.6-2.2 | Worm's-eye: he swings the briefcase down like a hammer at her; she blocks with the\ntrolley handle; IMPACT.\n2.2-2.8 | Top-down: she shoves the trolley into his shins; he hops on one leg.\n2.8-3.4 | Dutch close: the schoolgirl slides in from the left, snapping her headphones onto her head,\nand drives a palm strike at him; he blocks with the briefcase edge; IMPACT.\n3.4-4.4 | Orbit around the three trading lightning-fast strikes, all blocked, arms a blur, an IMPACT on\nevery block.\n4.4-5.0 | Through a bystander's phone, large on the left third: the fight on the screen.\n5.0-5.6 | The suit man flips his briefcase open: a burst of office papers flies at the schoolgirl like\nthrowing stars.\n5.6-6.2 | Low: she weaves between the floating papers.\n6.2-6.8 | The auntie slices the papers in half in mid-air with the onion sword; IMPACT; paper halves\nflutter.\n6.8-7.8 | THE QUIETEST BEAT. Extreme close-up: the schoolgirl calmly slides her headphones off,\neyes half-closed; the onion tips a hand away from her face.\n7.8-8.4 | THE PEAK. Low and fast: she hooks the headband round the onion bundle, twists and\nyanks; the onions fly out of the auntie's hand; the biggest IMPACT of the clip.\n8.4-9.0 | Worm's-eye: the onions spin against the ceiling lights, leaves scattering.\n9.0-9.8 | Medium, left third: she coolly slips the headphones back on and flicks her hair; behind her\nthe onions drop neatly back into the trolley. The auntie blinks.\n9.8-10.4 | Extreme close-up: the auntie pulls a long white radish from the trolley like a second\nsword.\n10.4-11.0 | Radish against briefcase: IMPACT, a hard clack.\n11.0-11.6 | Whip pan right to left, all smear.\n11.6-12.4 | Top-down: the three circle the sunlit seat in a tight spin; nobody can get in.\n12.4-13.0 | Close: the suit man drops toward the seat; two hands yank him up by the collar.\n13.0-13.6 | Close: the schoolgirl drops toward the seat; the trolley rolls into the gap and blocks her.\n13.6-14.2 | Close: the auntie drops toward the seat; the suit man slides his briefcase onto it first and\nlets go of it for good; she bounces off it, still standing.\n14.2-15.0 | Extreme close-up in the centre: the schoolgirl's palm, the auntie's radish and the suit\nman's bare palm meet at once; IMPACT with a ring-shaped shock wave that ripples the whole\ncrowd. Stalemate. Behind them the briefcase still lies on the seat.\n15.0-15.6 | Crash zoom: the suit man's glasses, crooked, glint.\n15.6-16.2 | Medium: on the opposite bench a seated granny hugs her lunch box and leans away; the\npassengers beside her duck.\n16.2-17.0 | Low, 35 degrees off: all three leap back into kung-fu stances, panting; the suit man\nempty-handed, the briefcase still on the seat.\n17.0-17.6 | Extreme close-up: three pairs of eyes flick between rivals.\n17.6-18.4 | Wide, slightly high: they spring at each other again; IMPACT.\n18.4-21.0 | PANEL 5 outside, one continuous camera move with no cut until the end: the camera\nrises from below the concrete viaduct and locks alongside the speeding plain silver-white train at\nnoon, tracking it at exactly its speed, close to one big window; through the glass the three are\ntrading blows, impact flashes lighting the window, and the crowd is filming; the city streaks past\nbehind the camera.\n21.0-22.5 | Still tracking and without any cut, the camera pushes in to that window and flies straight\nthrough the glass into the carriage, a flash of reflected sunlight as it passes.\n22.5-24.5 | Inside, the same unbroken move continues low through the standing crowd and lands\namong the three, who are still fighting: the radish swings, the schoolgirl ducks, the suit man parries\nbare-handed; IMPACT; the briefcase still lies on the sunlit seat behind them.\nAUDIO: carriage rumble; a heavy bass thump and a sharp crack on every impact; leaves swishing;\ntrolley wheels rattling; papers fluttering; a headphone snap; a radish clack; whooshes on every cut;\nwind roar and rail noise outside, a glass whoosh as the camera flies in, then the fight sounds again.\nNo music, no dialogue, no narrator.\nTRAIN: plain silver-white all over, cab front included, no stripe, no red, no logos; red grab poles,\ngrey straps with red triangle handles; stainless-steel benches along the walls. No readable text\nanywhere.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        },
+        {
+          "label": "Insert · Headphones and spring onions",
+          "kind": "full",
+          "text": "21:9 hand-drawn 2D anime, 5 seconds, with sound.\nSTART FRAME = REFERENCE SHEET: the video opens on a still reference sheet of numbered panels\non a dark background. Hold it completely still for 6 frames, then HARD CUT into the film; the sheet\nnever comes back. The film is one single full-frame shot: no panels, no borders, no numbers, no\ntext. Same drawn look as PANEL 6: crisp ink lines, bright flat colours, one hard shadow tone, noon\nsun through the carriage windows, the crowd behind softly blurred.\nONE EXTREME CLOSE-UP SHOT, times counted from the cut:\n0.0-0.8 | Extreme close-up at chest height: the schoolgirl's hand (white blouse sleeve, PANEL 1)\nholds her white over-ear headphones open like a hook; from the right, the auntie's hand (floral\nsleeve, PANEL 3) thrusts a big bundle of long green onions at her like a sword.\n0.8-1.6 | Fast and clear: she snaps the headband over the onion bundle; the white band clamps tight\naround the green stalks, plainly visible in the centre of the frame, leaves bending.\n1.6-2.2 | She twists her wrist and yanks hard: the onions rip out of the auntie's hand; IMPACT: two\nframes of high-contrast inverted black and white with radial speed lines, a hard screen shake.\n2.2-4.0 | Back in colour: the onion bundle spins up and out of frame, leaves scattering in the\nsunlight; the white headphones swing back into her hand.\nAUDIO: a leafy swish, a sharp plastic snap as the headband clamps, a whoosh on the yank, a heavy\nthump on the impact, leaves fluttering. No music, no dialogue.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        },
+        {
+          "label": "Scene 3 · A new passenger",
+          "kind": "full",
+          "text": "21:9 hand-drawn 2D anime short, 25 seconds, with sound.\nSTART FRAME = REFERENCE SHEET. The video opens on a still image that is NOT part of the film: a\nreference sheet of 11 numbered panels on a dark background. Hold the sheet completely still for the\nfirst 6 frames, a quarter of a second, and then HARD CUT straight into the film described below; the\nsheet never comes back. The film itself is full-frame 21:9 animation: no panels, no borders, no\nnumbers, no collage, no split screen, no lettering. The panels are design reference only: the people\nand places of the film look exactly like their panels (faces, hair, clothes, colours, line, drawing style),\nbut poses, framing and action come only from the text below. Nothing morphs out of the sheet: the\ncut is a cut. All times are counted from that hard cut. The grey backgrounds of the panels never\nappear in the film.\nINPUT MAP: PANEL 1 is the schoolgirl (short black bob, white over-ear headphones, white blouse,\nnavy pinafore, white backpack). PANEL 2 is the suit man (grey suit, gold-rimmed glasses). PANEL 3\nis the auntie (short curly hair, floral blouse, wire shopping trolley of vegetables). PANEL 4 is the very\nold grandpa (tiny, bent back, bald with a thin ring of white hair, eyes always curved into smiling\nlines, beige shirt, grey trousers, wooden cane). PANEL 5 is the opening composition and the exact\nlook of the film. PANEL 6 is the carriage. PANEL 7 is the train on the viaduct seen from outside.\nPANELS 8, 9, 10 and 11 are close-ups of the faces of the schoolgirl, the suit man, the auntie and the\ngrandpa: in every shot, above all in close-ups, each of them has exactly that face and the same\ngold-rimmed glasses and floral blouse.\nLOOK: cinematic 2D cel animation exactly like PANEL 5: crisp clean ink lines, bright saturated flat\ncolours, one hard shadow tone, drawn lens flares. Never washed out, never sketchy. The light\nthrough the windows slides from harsh noon white to deep golden sunset over the course of the\nfight, as if they have fought all afternoon; from 10.3 to the end everything is lit by low warm orange\nsunset light.\nIMPACT: every hit is huge: a short held wind-up, then giant smear frames, speed lines and heavy\nmotion blur, and the body that is hit recoils hard. Where a shot says IMPACT: two or three frames of\nhigh-contrast inverted black and white with radial speed lines and a shock-wave ring, a hard screen\nshake, then back to full colour.\nRHYTHM: the fight is NOT evenly cut. Bursts of very short shots, a third of a second each, alternate\nwith longer one-second shots, exactly in the order of the shot list: short-short-short-short-short-\nshort, long-long, short-short, long-long-long, short-short, long, short.\nFACES: in close-ups and in every held or slow frame, each face is on-model with PANELS 8 to 11.\nDuring the fast action frames anything may smear; the face snaps back on-model as soon as the\nmove stops.\nTHE SEAT: the contested stainless-steel bench is empty, every seat free; the suit man's black\nbriefcase lies on the one seat in its middle, lit by a beam of light. That seat is plain stainless steel like\nevery other: never yellow, never gold. None of the three ever sits on it.\nCROWD: a dense ring of standing passengers fills the aisle around the three, filming on their\nphones; the other benches are full. Nobody vanishes.\nPOSITIONS: the schoolgirl on the LEFT, the auntie in the MIDDLE, the suit man on the RIGHT. The\ncamera never crosses that line. Three-way fight: nobody teams up; nobody wins, nobody gets hurt.\nPROPS: the schoolgirl's headphones stay on her head. The auntie fights with a long white radish;\nthe green onions stay in the trolley. The suit man is bare-handed; his briefcase stays on the seat\nuntil 19.8.\nSHOTS:\n0.0-1.0 | LONG. Low angle from the floor, hard Dutch tilt: the schoolgirl, already crouched low,\nexplodes up out of a deep bow stance with a rising palm strike into the suit man's chest; he is\nblasted backward; IMPACT.\n1.0-1.3 | short. Extreme close-up: the auntie's radish whips in.\n1.3-1.6 | short. The schoolgirl's forearm blocks it; IMPACT.\n1.6-1.9 | short. Floor level: the suit man's shoes skid; he rebounds off a red pole.\n1.9-2.2 | short. His knife-hand chop at the auntie; she parries with the radish; IMPACT.\n2.2-2.5 | short. The ring of phones jerks back.\n2.5-2.8 | short. Top-down: the trolley spins between them.\n2.8-3.8 | LONG. Slow orbit: all three lock arms in a three-way push, trembling, faces inches apart,\nsweat dripping.\n3.8-4.8 | LONG. Through the trolley basket: the auntie and the suit man trade a flurry of strikes, all\nblocked.\n4.8-5.1 | short. The schoolgirl's low sweep kick.\n5.1-5.4 | short. Both jump over it and land; IMPACT.\n5.4-6.4 | LONG. Worm's-eye: the suit man's palm and the auntie's radish locked overhead, shaking.\n6.4-7.4 | LONG. Close: the schoolgirl slides under their arms toward the seat; the auntie's foot hooks\nher back.\n7.4-8.4 | LONG. Wide, slightly high: the three scramble around the briefcase on the seat, nobody\nable to reach it.\n8.4-8.7 | short. Extreme close-up: the schoolgirl's eyes.\n8.7-9.0 | short. Extreme close-up: the suit man's glasses glint.\n9.0-10.0 | LONG. Extreme close-up: the auntie grips the radish; one drop of sweat falls.\n10.0-10.3 | short. All three crouch at the same instant; IMPACT.\n10.3-14.0 | EXTREME SLOW MOTION. Low, 35 degrees off, the camera slowly orbiting: all three leap\ninto the air at once for the final blow, palm, bare palm and radish aimed at each other, and time\nalmost stops: the sound drains to silence, sweat drops, leaves and dust hang in the air, sunset light\npours through the windows.\n14.0-14.6 | Still slow: extreme close-up of the carriage doors: a two-note door chime, and the doors\nbegin to slide open.\n14.6-16.4 | Still slow: blinding white light floods through the open doorway; in it stands a small, bent\nwhite silhouette leaning on a cane. The three, frozen mid-air, move only their eyes toward it.\n16.4-18.4 | Normal speed. The silhouette steps out of the light: the grandpa of PANEL 4, tiny and\nbent, eyes curved into smiling lines, shuffles slowly forward with his cane; the crowd parts and\nlowers their phones.\n18.4-19.8 | Medium: the three drop softly to the floor, stunned and sweating; they look at each other,\nthen at him, and break into a soft, embarrassed smile.\n19.8-22.4 | Medium, warm sunset light: the suit man lifts his briefcase off the seat; the auntie takes\nthe grandpa's elbow and the schoolgirl steadies his arm; together they gently help him sit down on\nthat one sunlit seat. He smiles and nods. Around them the passengers smile.\n22.4-24.5 | PANEL 7 at sunset: wide golden-hour exterior, the plain silver-white train glides across\nthe viaduct over Hong Kong housing estates, the low sun flaring, long shadows, peaceful; the\ncamera drifts and holds, open sky on the upper left.\nAUDIO: fight impacts with a heavy bass thump and a sharp crack; whooshes on the cuts; then in the\nslow motion everything drains to silence and a single slow heartbeat; a clear two-note door chime;\nsoft footsteps and the tap of a cane; quiet carriage; evening wind and the gentle rhythm of the train.\nNo music, no dialogue, no narrator.\nTRAIN: plain silver-white all over, no stripe, no logos; red grab poles, grey straps with red triangle\nhandles; stainless-steel benches along the walls. No readable text anywhere.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        },
+        {
+          "label": "Insert · Through the businessman’s eyes",
+          "kind": "full",
+          "text": "21:9 hand-drawn 2D anime, 5 seconds, with sound.\nSTART FRAME = REFERENCE SHEET: the video opens on a still reference sheet of numbered panels\non a dark background. Hold it completely still for 6 frames, then HARD CUT into the film; the sheet\nnever comes back. The film is one single full-frame shot: no panels, no borders, no numbers, no\ntext. The people and the carriage look exactly like their panels: the schoolgirl of PANELS 1 and 8\n(short black bob, white headphones on her head, white blouse, navy pinafore, white backpack), the\nsuit man of PANEL 2 (grey suit), and the carriage and exact drawn look of PANEL 5: crisp ink lines,\nbright flat colours, one hard shadow tone, noon sun through the windows.\nONE SHOT, times counted from the cut:\n0.0-1.2 | The suit man's POV, slightly high angle: his grey-sleeved bare hands raised in a guard at\nthe bottom edge of the frame. Below him in the packed carriage the schoolgirl crouches low in a\ndeep bow stance, eyes locked on the lens, and launches straight at him; behind her a dense ring of\npassengers films on their phones.\n1.2-2.2 | She springs up off the floor toward the lens, her open palm driving straight at the camera,\nand at the same moment the camera CRASH ZOOMS into her: her fierce face and palm rush to fill\nthe frame, speed lines, big smear frames, motion blur.\n2.2-2.5 | Her palm hits the lens: IMPACT, two frames of high-contrast inverted black and white with\nradial speed lines, a hard screen shake.\n2.5-4.0 | Back in colour, the POV is knocked backward and tilts up past the red poles and grey\nstraps with red triangle handles to the ceiling lights, blurred.\nAUDIO: a sharp whoosh rising into the crash zoom, a heavy bass thump and a sharp crack on the\nimpact, the crowd gasps. No music, no dialogue.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        },
+        {
+          "label": "Sunset · Edit the first frame",
+          "kind": "full",
+          "text": "Edit this image. Keep the exact camera angle and composition, the elevated concrete MTR viaduct,\nthe plain silver-white train, the low golden-hour sun with lens flare on the left, the warm clouds, and\nthe same hand-drawn 2D anime film look. Replace the whole city with a clean, modern Kowloon\nBay, Hong Kong skyline: sleek glass-and-steel office towers of the Kowloon Bay business district\nglowing in the sunset, one tall modern mall block, and a few tidy 1980s residential towers with light\npastel tiled facades for a touch of old Hong Kong. Green Kowloon Peak hills on the horizon. Fewer\nbuildings, more open sky, orderly and calm. No run-down tenements, no clutter of air-conditioners,\nlaundry or rooftop shacks. Keep only the thin overhead line above the viaduct, no other wires\ncrossing the frame. No text, no logos.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        },
+        {
+          "label": "Sunset · Animate the train",
+          "kind": "full",
+          "text": "Continue this exact shot for 5 seconds, same hand-drawn 2D anime look, one continuous shot, no\ncuts. Golden-hour sunset in Kowloon Bay, Hong Kong: the plain silver-white train glides slowly along\nthe viaduct away from us. Sun flare on the left, glass towers glinting, clouds drifting. The camera\ndrifts very slowly and settles into a calm, wide frame. No text. Audio: soft evening wind and the train\nfading away. No music.",
+          "source": "https://drive.google.com/file/d/1mFZvZX6wfxwh5usoA4rswl_2tjE4G1HE/view",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-wasteland-leap",
+      "title": "A leap in the dust",
+      "creator": "Beyond Frame AI",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=RpVzljJPoeA",
+      "url": "https://amusehall.com/videos/yt-wasteland-leap/",
+      "cover": "https://amusehall.com/film-previews/yt-wasteland-leap/c50219789482865b.webp",
+      "posted": "2026-12-26",
+      "checked": "2027-01-02",
+      "likes": 484,
+      "duration": "5:58",
+      "description": "A truck catches a motorcycle in the desert. What looks like one continuous chase is three clips joined in motion.",
+      "tools": [
+        "MiniMax H3",
+        "ComfyUI",
+        "Nexus"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=RpVzljJPoeA",
+      "steps": [
+        {
+          "label": "Carry the movement across cuts",
+          "text": "Beyond Frame AI used Nexus in ComfyUI to carry 22 frames into the next MiniMax H3 clip. The creator then doubled the picture size to 1920 by 768.",
+          "source": "https://www.youtube.com/watch?v=RpVzljJPoeA"
+        },
+        {
+          "label": "Restate the last frame",
+          "text": "The notes for clips two and three describe the positions of the bike and truck at the start of each shot. The file repeats the third prompt in its active field, so only those two labelled prompts appear here.",
+          "source": "https://github.com/faridtgv/speed_LorAs/blob/main/Nexus_My%20Tutoruial.json"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Clip 2 · Close the gap",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\n\nretention_analysis:\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\n\nThis video continues an unbroken tracking shot. The bike is already at full speed at the first frame. Only one rider is on the bike throughout this video.\n\nsummary:\n[reference generation] The unbroken shot continues: the truck draws level beside the bike, the warlord climbs out onto its running board and reaches for the courier, and he calls to her.\n\ndetailed_description:\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike and rider in the left half, the truck closing in the right background. The camera keeps pace while the scarf whips, the suspension works and dust streams past. At 00:02.000, <Subject 4>'s truck pulls level on the far side of the bike, its rusted flank and huge wheels sliding into the background behind the rider. At 00:03.500, <Subject 2> steps out onto the truck's running board, one hand gripping a rail, her long coat snapping in the wind. At 00:05.000, she stretches her free hand toward the bike. <Subject 1> looks across at her and shouts in English in a rough, urgent male voice: <d>[English] Jump!</d> From 00:06.500 to the end, the camera holds a steady medium-wide side view: the bike in front, the truck level right behind it, her hand still reaching, both vehicles at full speed.\n\noverall_soundscape:\nThe bike engine close, the heavy truck engine swelling beside it, wind, chains rattling, one shouted word. No music.\n\nnon_diegetic_music:\nN/A",
+          "source": "https://github.com/faridtgv/speed_LorAs/blob/main/Nexus_My%20Tutoruial.json",
+          "excerpt": false
+        },
+        {
+          "label": "Clip 3 · The leap",
+          "kind": "full",
+          "text": "subject_definitions:\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\n\nretention_analysis:\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\n\nThis video continues an unbroken tracking shot. Both vehicles are already at full speed at the first frame. At the start only <Subject 1> is on the bike; after the jump both riders are on it.\n\nsummary:\n[reference generation] The unbroken shot ends: the warlord leaps from the truck onto the back of the bike, and the two of them pull away and vanish into the wall of dust.\n\ndetailed_description:\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike in front, the truck level behind it, <Subject 2> on the running board with her hand reaching. The camera keeps pace while her coat snaps and she bends her knees to jump. At 00:02.000, she pushes off and leaps across the gap, coat flying open, and lands on the seat behind <Subject 1>; the rear suspension sinks, the bike wobbles once and he catches it. At 00:04.000, she locks an arm around him and he opens the throttle; the bike pulls ahead and the truck falls back out of the right side of the frame. At 00:05.500, the camera slows and lets them go, turning to follow from behind as they race toward the towering wall of orange dust. At 00:07.000, the dust swallows them; the last thing visible is the orange glow of the case.\n\noverall_soundscape:\nWind and both engines, boots landing on metal, the bike engine straining then screaming away, the truck fading behind, a deep roar of dust closing in. No dialogue. No music.\n\nnon_diegetic_music:\nN/A",
+          "source": "https://github.com/faridtgv/speed_LorAs/blob/main/Nexus_My%20Tutoruial.json",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-baby-is-me",
+      "title": "The Birth Certificate",
+      "creator": "WealthWise",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=dYcB-9E886A",
+      "url": "https://amusehall.com/videos/yt-baby-is-me/",
+      "cover": "https://amusehall.com/film-previews/yt-baby-is-me/f379a23208db5045.webp",
+      "posted": "2026-12-31",
+      "checked": "2027-01-02",
+      "likes": 378,
+      "duration": "11:23",
+      "description": "Alejandro bursts into a room with a letter. His attempt to work out who the father is plays like a very serious soap opera, right down to the storm outside.",
+      "tools": [
+        "Kling 4.5 Preview",
+        "Visina",
+        "Prompt Lab",
+        "Director’s Cut"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=dYcB-9E886A",
+      "steps": [
+        {
+          "label": "Test the story in sketches",
+          "text": "WealthWise made a 16-panel storyboard in Director’s Cut. Screenshots of Isabella and Alejandro went into Character Lab for separate reference sheets.",
+          "source": "https://drive.google.com/file/d/1gMZU8uL9_w7xAeMM3rmWsxpaIPBpPNH4/view?usp=sharing"
+        },
+        {
+          "label": "Describe the missing pictures",
+          "text": "Prompt Lab saw the storyboard and both characters. The creator explained that Kling would only see the two characters, so the prompt had to describe the shots in words.",
+          "source": "https://drive.google.com/file/d/1gMZU8uL9_w7xAeMM3rmWsxpaIPBpPNH4/view?usp=sharing"
+        },
+        {
+          "label": "Time the punchline",
+          "text": "The 20-second Kling request breaks the scene into five shots and calls for music and thunder to cut out at 11.5 seconds. The guide labels its two character descriptions as later expansions. The three messages below cover the storyboard, planning and video.",
+          "source": "https://drive.google.com/file/d/1gMZU8uL9_w7xAeMM3rmWsxpaIPBpPNH4/view?usp=sharing"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Director’s Cut · The storyboard",
+          "kind": "full",
+          "text": "2D sketch. Disney cartoon style. Short overly dramatic scene for an AI\nvideo generator: Night in a fancy mansion bedroom with a big bed\ncandles and a balcony with white curtains and a storm outside. The\nhusband bursts in with a letter and asks why his father is on the baby\nbirth certificate. The wife turns from the balcony touches her belly and\ncalmly says he is the father and lightning flashes. The husband is\nshocked and confused, he looks at her belly then himself and counts\non his fingers. He thinks the baby is himself, points at his chest,\npauses, looks at the camera and says meeeee. He collapses on the\nbed, the wife covers him and says it is past his bedtime, he obeys and\nsays yes Mama, and it cuts to black. Act very over the top and serious\nlike a soap opera, the comedy is his wrong logic, keep the look\nconsistent and the animation smooth.",
+          "source": "https://drive.google.com/file/d/1gMZU8uL9_w7xAeMM3rmWsxpaIPBpPNH4/view?usp=sharing",
+          "excerpt": false
+        },
+        {
+          "label": "Prompt Lab · Describe each shot",
+          "kind": "full",
+          "text": "I have added the character images which I will use during the video\ngeneration process. The scene storyboard sequence that I have added,\nI won't be using that during the video generation process. That is for\nyou to understand how I want the framing of the scene and how I want\nthe scene to progress You go through it, understand it and create\nsomething better. Disney cartoon style. Short overly dramatic scene\nfor an AI video generator: Night in a fancy mansion bedroom with a big\nbed candles and a balcony with white curtains and a storm outside.\nThe husband bursts in with a letter and asks why his father is on the\nbaby birth certificate. The wife turns from the balcony touches her\nbelly and calmly says he is the father and lightning flashes. The\nhusband is shocked and confused, he looks at her belly then himself\nand counts on his fingers. He thinks the baby is himself, points at his\nchest, pauses, looks at the camera and says meeeee?. He collapses on\nthe bed, the wife covers him and says it is past his bedtime, he obeys\nand says yes Mama, and it cuts to black. Act very over the top and\nserious like a soap opera, the comedy is his wrong logic, keep the look\nconsistent and the animation smooth.",
+          "source": "https://drive.google.com/file/d/1gMZU8uL9_w7xAeMM3rmWsxpaIPBpPNH4/view?usp=sharing",
+          "excerpt": false
+        },
+        {
+          "label": "Kling 4.5 Preview · The Birth Certificate",
+          "kind": "full",
+          "text": "{\n\"aspect_ratio\": \"16:9\",\n\"title\": \"The Birth Certificate\",\n\"duration\": \"20 seconds\",\n\"style\": \"Luxurious 1990s hand-drawn theatrical feature animation in the\nclassic fairy-tale renaissance tradition: fluid traditional 2D cel animation,\nclean ink outlines, hand-painted backgrounds, large expressive eyes,\nappealing anatomy, tasteful squash and stretch, soft painted shadows,\nlight film grain. Rich jewel tones: crimson, burgundy, gold, midnight blue.\nNo 3D CGI, photorealism or modern vector look.\",\n\"tone\": \"Outrageously melodramatic telenovela romantic comedy. Both\ncharacters are utterly sincere, as if every revelation were the greatest\ntragedy in human history. The comedy comes from their total\nseriousness and his completely wrong logic.\",\n\"setting\": {\n\"place\": \"Extravagant mansion bedroom at night during a violent\nthunderstorm.\",\n\"layout\": \"Carved double doors on the left. Large four-poster bed with\ncrimson velvet curtains and gold carving at center, headboard against\nthe back wall, with a tall arched window beside it on the left. Open\nbalcony with flowing white curtains on the right. Ornate gold furniture\nand flickering candelabras throughout. This layout never changes.\",\n\"lighting\": \"Warm amber candlelight against cold blue storm light from\nthe balcony and window. Lightning briefly turns the room silver-white,\nthrowing long theatrical shadows.\"\n},\n\"characters\": {\n\"Alejandro\": \"Ridiculously handsome husband in his 30s: thick, flowing\ndark hair to his shoulders, strong expressive eyebrows, sculpted jaw,\nwarm tan skin, partially unbuttoned billowing white satin shirt, black\ntrousers. Voice: rich, trembling baritone with a very thick Mexican\naccent, rolled Rs and stretched vowels, English always clear.\",\n\"Isabella\": \"His beautiful pregnant wife in her 30s: enormous,\nvoluminous dark brown hair, expressive brown eyes, gold earrings,\nelegant floor-length burgundy maternity nightgown over a clearly\nrounded belly. Voice: velvety, smoldering and supremely confident,\nwith a theatrical Mexican accent.\"\n},\n\"continuity\": \"Faces, hair, costumes and proportions stay identical in\nevery shot, with five natural fingers on each hand. Alejandro plays from\nthe left facing right, Isabella from the right facing left. Exaggeration lives\nin expression and timing, and the designs always return cleanly to\nmodel.\",\n\"sequence\": [\n{\n\"shot\": 1,\n\"time\": \"0-4s\",\n\"camera\": \"Wide low angle from inside the room facing the doors,\nthen a fast push-in to a medium shot as he stops.\",\n\"action\": \"The double doors burst open and candle flames bend in the\ngust. Alejandro storms in, hair and shirt billowing, a crumpled letter in\nhis left hand. He plants his feet, throws out his right arm and points\nan accusing finger toward the right of frame, finger and lower lip\ntrembling with betrayal.\",\n\"dialogue\": {\n\"speaker\": \"Alejandro\",\n\"line\": \"Isabella! Why is MY FATHER listed on our baby's birth\ncertificate?!\",\n\"delivery\": \"Wounded roar, voice cracking on 'my father'.\"\n}\n},\n{\n\"shot\": 2,\n\"time\": \"4-7.5s\",\n\"camera\": \"Medium shot of Isabella at the balcony, slow, elegant\npush-in to a medium close-up.\",\n\"action\": \"She stands with her back to us among the blowing white\ncurtains, then turns slowly, her enormous hair sweeping through the\nair in a magnificent arc. She rests one hand on her belly, lifts her chin\nand raises one devastating eyebrow. On her last word, lightning\nfloods the room and thunder cracks.\",\n\"dialogue\": {\n\"speaker\": \"Isabella\",\n\"line\": \"Because, Alejandro... HE is the father!\",\n\"delivery\": \"Low and silky, a delicious pause after his name, then a\nproud, lethal finish.\"\n}\n},\n{\n\"shot\": 3,\n\"time\": \"7.5-11.5s\",\n\"camera\": \"Rapid dramatic zoom into Alejandro's face, then an eased\npull back to a waist-up shot with the bed and arched window behind\nhim.\",\n\"action\": \"His pupils shrink to dots, his jaw drops, his eyebrows shoot\nupward. The letter slips from his hand and flutters out of frame. He\nstaggers backward to the bedside, clutching his chest. His eyes go to\nher belly off-screen right, down to himself, then back to her belly.\nAfter his line he raises one hand and silently counts on his fingers, lips\nmoving, brow knotted, badly losing to the math.\",\n\"dialogue\": {\n\"speaker\": \"Alejandro\",\n\"line\": \"My father... is HIS father?\",\n\"delivery\": \"Broken, breathless whisper, straining to follow his own\nsentence.\"\n}\n},\n{\n\"shot\": 4,\n\"time\": \"11.5-16s\",\n\"camera\": \"Locked, perfectly still frontal medium close-up through the\nsilence and the line, then one extreme crash zoom to his eyes,\nsnapping back wide for the fall.\",\n\"action\": \"Everything goes dead silent. His counting fingers freeze. A\nsmall gasp: horrifying realization spreads across his face. He begins\nthe line staring into the distance, then stops for a small, agonizing\npause. Slowly he turns his eyes straight into the camera, tilts his head,\nlifts one eyebrow and points both hands at his own chest as he asks\nthe last word. A beat later the crash zoom hits, lightning explodes in\nthe window behind him and his hair flies straight up. He faints\nbackward in a grand arc onto the bed, landing flat with his head on\nthe pillow, the mattress squashing and bouncing.\",\n\"dialogue\": {\n\"speaker\": \"Alejandro\",\n\"line\": \"Then that baby is... meeeee?\",\n\"delivery\": \"Grave and hushed at first, small pause, then a long\n'meeeee?' that rises in pitch, curious and genuinely puzzled, not\nshouted.\"\n}\n},\n{\n\"shot\": 5,\n\"time\": \"16-20s\",\n\"camera\": \"Warm, still medium two-shot at the bedside, Isabella\nseated on the right edge of the bed, Alejandro lying with his head on\nthe pillow at left.\",\n\"action\": \"The storm softens and candlelight glows gold. Isabella,\nperfectly calm, draws the blanket over him and gently pats his\nforehead, as though this happens every night. His panic vanishes at\nonce. He pulls the blanket up to his chin with both hands, eyes huge,\nround and obedient, and answers her. Hold a tiny beat on his\ncontented face, then hard cut to black in the final instant.\",\n\"dialogue\": [\n{\n\"speaker\": \"Isabella\",\n\"line\": \"It's past your bedtime.\",\n\"delivery\": \"Tender, matter-of-fact, motherly.\"\n},\n{\n\"speaker\": \"Alejandro\",\n\"line\": \"Yes, Mama.\",\n\"delivery\": \"Tiny, soft and instantly well-behaved, accent still thick.\"\n}\n]\n}\n],\n\"performance\": \"Enormous theatrical gestures, sharp head turns,\ntrembling lips, hyper-expressive eyebrows and constantly flowing hair,\nwith clear anticipation and follow-through on every move. Each reaction\ngets a readable held pose before the next. The listener stays silent with\nmouth closed. Alejandro looks into the camera only on 'meeeee?'.\",\n\"audio\": {\n\"dialogue\": \"Clear English, precisely lip-synced, voices in front of the\nmix.\",\n\"effects\": \"Doors slamming open, rain and wind, satin and curtain rustle,\nexaggerated gasps, paper flutter, thunderclaps on the lightning,\nmattress whump, soft blanket rustle.\",\n\"music\": \"Full telenovela orchestra: a furious string stab on his entrance,\na tense swell under her turn, a huge brass sting on 'the father', nervous\nplucked strings under the finger counting. Music, rain and thunder cut\nto total silence at 11.5s and stay out until after 'meeeee?', when one\ncolossal orchestral hit lands with the lightning. A gentle music-box\nlullaby plays under shot 5 and stops dead on the cut to black.\"\n},\n\"avoid\": \"No subtitles, captions or on-screen text; any writing on the\nletter stays illegible. No audience laughter, product placement or film\ncrew.\"\n}",
+          "source": "https://drive.google.com/file/d/1gMZU8uL9_w7xAeMM3rmWsxpaIPBpPNH4/view?usp=sharing",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-portrait-kiss",
+      "title": "A kiss to the camera",
+      "creator": "Lonely (@Lonely__MH)",
+      "platform": "X",
+      "post": "https://x.com/Lonely__MH/status/2138575896239870393",
+      "url": "https://amusehall.com/videos/x-portrait-kiss/",
+      "cover": "https://amusehall.com/film-previews/x-portrait-kiss/f9347afce4bff924.webp",
+      "posted": "2026-12-31",
+      "checked": "2027-01-02",
+      "likes": 356,
+      "duration": "0:15",
+      "description": "A woman blows a kiss and looks straight into the camera. Lonely shows how to divide the work of recreating a reference clip between several AI tools.",
+      "tools": [
+        "Mira",
+        "Gemini",
+        "Nano Banana 3",
+        "Omni 1.2 Flash",
+        "Lyria 3",
+        "Codex"
+      ],
+      "aiSource": "https://x.com/Lonely__MH/status/2138575896239870393",
+      "steps": [
+        {
+          "label": "Study the reference",
+          "text": "Lonely used Mira to collect the reference and Gemini to break it into shots. Nano Banana 3 supplied the character image.",
+          "source": "https://x.com/Lonely__MH/status/2138575896239870393"
+        },
+        {
+          "label": "Assemble the portrait",
+          "text": "Lonely describes generating shots in parallel with Omni 1.2 Flash, composing music with Lyria 3 and having Codex script the final edit.",
+          "source": "https://x.com/Lonely__MH/status/2138575896239870393"
+        },
+        {
+          "label": "Fill in the blanks",
+          "text": "The creator’s template leaves the reference and subject open. It asks for approval of the image, storyboard and budget before any paid video generation.",
+          "source": "https://x.com/Lonely__MH/status/2138575899922759891"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Mira workflow template with placeholders",
+          "kind": "full",
+          "text": "参考视频［链接］，主角换成［人物描述］。开 4 个会话：拆镜头、出定妆图、写分镜、生成视频。能同时做的先做，付费生成前把定妆图、分镜和预算发我，确认后按镜头并行生成。",
+          "source": "https://x.com/Lonely__MH/status/2138575899922759891",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "x-winter-date",
+      "title": "A winter date in Japan",
+      "creator": "Synthia (@AIwithSynthia)",
+      "platform": "X",
+      "post": "https://x.com/AIwithSynthia/status/2139244960402767901",
+      "url": "https://amusehall.com/videos/x-winter-date/",
+      "cover": "https://amusehall.com/film-previews/x-winter-date/3b61dcd8c454b332.webp",
+      "posted": "2027-01-02",
+      "checked": "2027-01-02",
+      "likes": 341,
+      "duration": "0:45",
+      "description": "A couple share a café table, play in the snow and stop for a selfie. Their whole date fits into one 45-second animation.",
+      "tools": [
+        "Kling 4.5",
+        "Runway"
+      ],
+      "aiSource": "https://x.com/AIwithSynthia/status/2139244960402767901",
+      "steps": [
+        {
+          "label": "Set the cast",
+          "text": "Synthia shared a character sheet for the couple alongside the finished film.",
+          "source": "https://x.com/AIwithSynthia/status/2139245122642694414"
+        },
+        {
+          "label": "Plan the date",
+          "text": "Synthia used Kling 4.5 on Runway. The prompt sets out the order of events, from the roses to the fireworks.",
+          "source": "https://x.com/AIwithSynthia/status/2139245127050969450"
+        },
+        {
+          "label": "Keep the sequence together",
+          "text": "Asked how many prompts it took, Synthia said one.",
+          "source": "https://x.com/AIwithSynthia/status/2139266525832032422"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "A winter date in Japan",
+          "kind": "full",
+          "text": "Create a 45-second premium 3D animated romantic short film featuring a young couple enjoying a magical winter date in a beautiful snow-covered Japanese town.\n\nShow the boyfriend surprising his girlfriend with red roses, followed by a cosy café date with hot chocolate and delicious pastries. They walk hand in hand through festive streets, playfully throw snowballs, take adorable selfies, and share sweet romantic moments.\n\nEnd with the couple embracing at a beautiful mountain viewpoint as spectacular fireworks illuminate the snowy town.\n\nUse premium stylized 3D animation, expressive characters, beautiful winter outfits, realistic snowfall, warm lighting, cinematic camera movements, and cheerful romantic orchestral music.\n\nFinish with glowing golden text: \"THE BEST MEMORIES ARE MADE TOGETHER ❤️",
+          "source": "https://x.com/AIwithSynthia/status/2139245127050969450",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-koba-muse",
+      "title": "Strawberry daifuku",
+      "creator": "可波 AI 白話",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=KdjZRGIBYyA",
+      "url": "https://amusehall.com/videos/yt-koba-muse/",
+      "cover": "https://amusehall.com/film-previews/yt-koba-muse/cdc037359d734038.webp",
+      "posted": "2026-12-24",
+      "checked": "2027-01-02",
+      "likes": 306,
+      "duration": "10:06",
+      "description": "A strawberry drops into a red and white illustration of a rice cake. This short product spot is one of three Muse demonstrations by 可波 AI 白話.",
+      "tools": [
+        "Muse Video 2"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=KdjZRGIBYyA",
+      "steps": [
+        {
+          "label": "Prepare the poster",
+          "text": "The creator’s product template starts with a vertical poster. The revision asks for one change while keeping the face, clothing, pose and style consistent.",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg"
+        },
+        {
+          "label": "Give the pictures different jobs",
+          "text": "In the Muse ad template the first picture supplies the character and style, the second the product. The cuts follow the drums.",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA"
+        },
+        {
+          "label": "Try the five templates",
+          "text": "The pinned comment also covers an action scene and a line of dialogue. The creator left blanks for viewers to fill in. The exact wording used for the finished shots is unknown.",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg"
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Action scene template",
+          "kind": "full",
+          "text": "做一支 10 秒、橫式的真人電影感影片。\n主角是【年紀、髮型、衣服】，地點在【哪裡、白天或晚上、天氣】。\n開頭 3 秒：【發生什麼事】\n中間 4 秒：【你最想要的畫面，這裡寫最細】\n最後 3 秒：【怎麼結束】\n聲音要有【音效或音樂】，不要對白，畫面不要出現文字。",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg",
+          "excerpt": false
+        },
+        {
+          "label": "Product poster template",
+          "kind": "full",
+          "text": "做一張直式海報，【人物的長相和衣服】拿著【商品】，畫風是【插畫或真實照片】。",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg",
+          "excerpt": false
+        },
+        {
+          "label": "Poster revision template",
+          "kind": "full",
+          "text": "只改【哪裡】，人物的臉、衣服、姿勢和畫風都不要動。",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg",
+          "excerpt": false
+        },
+        {
+          "label": "Product video template",
+          "kind": "full",
+          "text": "用這幾張圖做一支 15 秒的直式廣告。人物和畫風照圖 1，商品的樣子照圖 2。配樂用【樂器或曲風】，換畫面要踩在鼓點上。",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg",
+          "excerpt": false
+        },
+        {
+          "label": "Single line of dialogue template",
+          "kind": "full",
+          "text": "照附上的角色圖，做一支 5 秒的影片。【角色】把頭轉向畫面【左或右】邊，很隨口、很小聲地說：「【台詞】」。聲音是【中年大叔，偏低、有點沙啞】。只講一次，講完就把嘴巴閉起來，不要配樂和字幕。",
+          "source": "https://www.youtube.com/watch?v=KdjZRGIBYyA&lc=UgzIanZrgiUHGw0vRVt4AaABAg",
+          "excerpt": false
+        }
+      ]
+    },
+    {
+      "slug": "yt-devils-passage",
+      "title": "Devil’s Passage",
+      "creator": "Sergey Brezhnev",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=reZeIqnO-k8",
+      "url": "https://amusehall.com/videos/yt-devils-passage/",
+      "cover": "https://amusehall.com/film-previews/yt-devils-passage/e05f045e9179159b.webp",
+      "posted": "2026-12-30",
+      "checked": "2027-01-02",
+      "likes": 2168,
+      "duration": "10:07",
+      "description": "A stolen galleon makes for a gap in the cliffs. Something in the water is big enough to follow the ship through.",
+      "tools": [
+        "Kling 4.5",
+        "Seed Audio 1.5"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=reZeIqnO-k8",
+      "steps": [
+        {
+          "label": "Split image and sound",
+          "text": "Sergey Brezhnev made the video with Kling 4.5 and the music with Seed Audio 1.5.",
+          "source": "https://www.youtube.com/watch?v=reZeIqnO-k8"
+        },
+        {
+          "label": "Finish the film",
+          "text": "Brezhnev wrote the story and handled the edit, sound and colour himself.",
+          "source": "https://www.youtube.com/watch?v=reZeIqnO-k8"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-night-ride-shallows",
+      "title": "Night Ride: The Shallows",
+      "creator": "Chetaslua (@chetaslua)",
+      "platform": "X",
+      "post": "https://x.com/chetaslua/status/2138861486630130004",
+      "url": "https://amusehall.com/videos/x-night-ride-shallows/",
+      "cover": "https://amusehall.com/film-previews/x-night-ride-shallows/376514dabb9ade03.webp",
+      "posted": "2027-01-01",
+      "checked": "2027-01-02",
+      "likes": 1511,
+      "duration": "0:20",
+      "description": "A pelican on a motorbike cuts through shallow water. Its silhouette and the spray stand out against the pale sky in black and white.",
+      "tools": [
+        "Grok 5",
+        "Blender"
+      ],
+      "aiSource": "https://x.com/chetaslua/status/2138861486630130004",
+      "steps": [
+        {
+          "label": "Revisit a flat drawing",
+          "text": "Chetas took an earlier idea for a 2D scene and asked Grok 5 to make it in three dimensions in Blender. @IqrasaifiAI helped run the request.",
+          "source": "https://x.com/chetaslua/status/2138861486630130004"
+        },
+        {
+          "label": "Build the scene in code",
+          "text": "The creator reports using no outside pictures, videos, models or voices. The project files explain how the 480 frames and sound were made.",
+          "source": "https://github.com/ChetasLua/night-ride-the-shallows"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-two-women-rig",
+      "title": "Two performers, three views",
+      "creator": "Ben Crawshaw",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=QgD1ZjqYRGQ",
+      "url": "https://amusehall.com/videos/yt-two-women-rig/",
+      "cover": "https://amusehall.com/film-previews/yt-two-women-rig/90d73803d4e5947f.webp",
+      "posted": "2026-12-31",
+      "checked": "2027-01-02",
+      "likes": 1467,
+      "duration": "0:20",
+      "description": "Two women perform side by side. Watch their faces in the middle panel while the grey heads above them make the same expressions.",
+      "tools": [
+        "Blender",
+        "Higgsfield"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=QgD1ZjqYRGQ",
+      "steps": [
+        {
+          "label": "Start with the movement",
+          "text": "Ben Crawshaw made a reference video in Blender and used it in Higgsfield.",
+          "source": "https://www.youtube.com/watch?v=QgD1ZjqYRGQ"
+        },
+        {
+          "label": "Read all three rows",
+          "text": "The top row shows the Blender rig. Ben identifies both the performers and the apparent camera crew below as AI creations.",
+          "source": "https://www.youtube.com/watch?v=QgD1ZjqYRGQ"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-estoria-his-loss",
+      "title": "His Loss",
+      "creator": "ESTORIA MOVIE STUDIOS",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=tyMJ1VC8Dqk",
+      "url": "https://amusehall.com/videos/yt-estoria-his-loss/",
+      "cover": "https://amusehall.com/film-previews/yt-estoria-his-loss/576bb44ef06f3f1e.webp",
+      "posted": "2026-12-26",
+      "checked": "2027-01-02",
+      "likes": 1049,
+      "duration": "21:53",
+      "description": "Amaka and her daughter face a family breakup. The little girl holds on to her teddy bear while the adults argue.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=tyMJ1VC8Dqk",
+      "steps": [
+        {
+          "label": "Produce the drama",
+          "text": "Estoria Movie Studios identifies this as its original AI-assisted Nollywood production. The studio gives no model names.",
+          "source": "https://www.youtube.com/watch?v=tyMJ1VC8Dqk"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-dragon-woodland",
+      "title": "Dragon flight",
+      "creator": "Kevin Ngo (@kevin_t_ngo)",
+      "platform": "X",
+      "post": "https://x.com/kevin_t_ngo/status/2139159864719061372",
+      "url": "https://amusehall.com/videos/x-dragon-woodland/",
+      "cover": "https://amusehall.com/film-previews/x-dragon-woodland/066303b55cfc6056.webp",
+      "posted": "2027-01-02",
+      "checked": "2027-01-02",
+      "likes": 1000,
+      "duration": "1:26",
+      "description": "A dragon weaves between trees before the forest gives way to a mountain coast. The camera eventually gets close enough to see its eye.",
+      "tools": [
+        "Grok 5"
+      ],
+      "aiSource": "https://x.com/kevin_t_ngo/status/2139159864719061372",
+      "steps": [
+        {
+          "label": "Build the renderer",
+          "text": "Kevin Ngo says Grok 5 wrote more than 50,000 lines of code for the short, including the engine that draws each frame.",
+          "source": "https://x.com/kevin_t_ngo/status/2139159864719061372"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-every-little-second",
+      "title": "Every Little Second",
+      "creator": "Kelly Boesch AI Art",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=bknSgWCzls4",
+      "url": "https://amusehall.com/videos/yt-every-little-second/",
+      "posted": "2026-12-30",
+      "checked": "2027-01-02",
+      "likes": 972,
+      "duration": "3:00",
+      "description": "A woman seems to dissolve into the white room around her. Kelly Boesch pairs the changing light with a song about small moments of joy.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=bknSgWCzls4",
+      "steps": [
+        {
+          "label": "Direct the music video",
+          "text": "Kelly Boesch credits AI tools for the visuals and music and says she handled the direction, composition and editing.",
+          "source": "https://www.youtube.com/watch?v=bknSgWCzls4"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "x-horse-two-rides",
+      "title": "One ride, two landscapes",
+      "creator": "JustWanta (@JustWantas)",
+      "platform": "X",
+      "post": "https://x.com/JustWantas/status/2139104990786641955",
+      "url": "https://amusehall.com/videos/x-horse-two-rides/",
+      "cover": "https://amusehall.com/film-previews/x-horse-two-rides/40546d3fce1c7ba8.webp",
+      "posted": "2027-01-01",
+      "checked": "2027-01-02",
+      "likes": 696,
+      "duration": "0:14",
+      "description": "Two riders take the same route in a split screen. A flat mountain ridge on the bottom becomes a sunlit trail with depth on top.",
+      "tools": [
+        "Grok 5"
+      ],
+      "aiSource": "https://x.com/JustWantas/status/2139104990786641955",
+      "steps": [
+        {
+          "label": "Compare the same scene",
+          "text": "JustWantas started with a short request, then spent an evening specifying the lighting, camera, terrain and motion for the second ride.",
+          "source": "https://x.com/JustWantas/status/2139104990786641955"
+        },
+        {
+          "label": "Add the sound",
+          "text": "The creator says Grok made the audio in the same session.",
+          "source": "https://x.com/JustWantas/status/2139135577081475273"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-hotel-ruth",
+      "title": "Do Not Disturb",
+      "creator": "Palm Studio",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=6y0xWDj4brM",
+      "url": "https://amusehall.com/videos/yt-hotel-ruth/",
+      "cover": "https://amusehall.com/film-previews/yt-hotel-ruth/9dafd4256d15f695.webp",
+      "posted": "2026-12-27",
+      "checked": "2027-01-02",
+      "likes": 533,
+      "duration": "7:36",
+      "description": "Ruth Hale checks in for a night. The clock is stuck at 9:47 and hotel staff seem to know more about her stay than she does.",
+      "tools": [
+        "Seedance 2.6"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=6y0xWDj4brM",
+      "steps": [
+        {
+          "label": "Build the hotel",
+          "text": "Palm Studio credits Patrick Meneguzzo de Jesus with the script and direction and Seedance 2.6 with the images.",
+          "source": "https://www.youtube.com/watch?v=6y0xWDj4brM"
+        },
+        {
+          "label": "Score the stay",
+          "text": "Palm Studio composed the score and lists its piano and orchestral samples in the credits.",
+          "source": "https://www.youtube.com/watch?v=6y0xWDj4brM"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-love-unfortunately",
+      "title": "Love, Unfortunately",
+      "creator": "Between Us | GL Series",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=v7ARMZDeIGw",
+      "url": "https://amusehall.com/videos/yt-love-unfortunately/",
+      "cover": "https://amusehall.com/film-previews/yt-love-unfortunately/3a7a1a4d61c4b46b.webp",
+      "posted": "2026-12-27",
+      "checked": "2027-01-02",
+      "likes": 482,
+      "duration": "8:37",
+      "description": "Evelyn and Riley already get on each other’s nerves as neighbours. Then they discover they also have to work together.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=v7ARMZDeIGw",
+      "steps": [
+        {
+          "label": "Introduce the neighbours",
+          "text": "Between Us describes the opening episode as an AI romantic comedy. It gives no model or prompt details.",
+          "source": "https://www.youtube.com/watch?v=v7ARMZDeIGw"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-blue-light",
+      "title": "Blue Light",
+      "creator": "JOEY",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=o5GUx6HbWpc",
+      "url": "https://amusehall.com/videos/yt-blue-light/",
+      "cover": "https://amusehall.com/film-previews/yt-blue-light/efef04168d9f5675.webp",
+      "posted": "2026-12-31",
+      "checked": "2027-01-02",
+      "likes": 445,
+      "duration": "8:32",
+      "description": "A woman discovers she began life on a character sheet. A pair of rabbit ears sends her looking for a world she can call home.",
+      "tools": [
+        "Higgsfield",
+        "Happy Wan Prime Video",
+        "Seedream 5.5",
+        "Muse Video 2.0"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=o5GUx6HbWpc",
+      "steps": [
+        {
+          "label": "Mix models in one story",
+          "text": "Director JOEY and the Noisygroup team combined several video models. Their project page lists Happy Wan Prime Video most often, alongside Seedream images and Muse video.",
+          "source": "https://higgsfield.ai/@joeysnoisygroup/projects/blue-light"
+        },
+        {
+          "label": "Light the room",
+          "text": "The team wanted the cube, lightning and crack in the ceiling to cast light on the bar and the faces around it. The original video explains the model choices after the credits.",
+          "source": "https://higgsfield.ai/@joeysnoisygroup/projects/blue-light"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-death-pending",
+      "title": "Death Pending",
+      "creator": "Reverie",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=8wEsv0cfK7g",
+      "url": "https://amusehall.com/videos/yt-death-pending/",
+      "cover": "https://amusehall.com/film-previews/yt-death-pending/ab2d097cf648d8b5.webp",
+      "posted": "2026-12-30",
+      "checked": "2027-01-02",
+      "likes": 401,
+      "duration": "13:54",
+      "description": "Mara wants to disappear from a city built to track her. A quiet moment beside a high window sets up a chase through the streets below.",
+      "tools": [],
+      "aiSource": "https://www.youtube.com/watch?v=8wEsv0cfK7g",
+      "steps": [
+        {
+          "label": "Plan the city",
+          "text": "Reverie describes planning sequences in 3D and combining AI filmmaking with editing, sound design and colour work. The studio leaves the models unnamed.",
+          "source": "https://www.youtube.com/watch?v=8wEsv0cfK7g"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "slug": "yt-claudia-countdown",
+      "title": "Ten Seconds to Midnight",
+      "creator": "Claudia Studio",
+      "platform": "YouTube",
+      "post": "https://www.youtube.com/watch?v=6P4oye3KcBk",
+      "url": "https://amusehall.com/videos/yt-claudia-countdown/",
+      "cover": "https://amusehall.com/film-previews/yt-claudia-countdown/e89b600accc25f04.webp",
+      "posted": "2026-12-28",
+      "checked": "2027-01-02",
+      "likes": 375,
+      "duration": "3:08",
+      "description": "Claudia races through a year of AI news as the clock runs down. The words arrive on screen in time with the song.",
+      "tools": [
+        "Nano Banana 3",
+        "Google Flow",
+        "Seedance 2.0 Mini",
+        "Seedance 2.5 Flash"
+      ],
+      "aiSource": "https://www.youtube.com/watch?v=6P4oye3KcBk",
+      "steps": [
+        {
+          "label": "Keep Claudia recognizable",
+          "text": "Claudia Studio attached the same face sheet to the Nano Banana 3 stills in Google Flow.",
+          "source": "https://www.youtube.com/watch?v=6P4oye3KcBk"
+        },
+        {
+          "label": "Choose where voices matter",
+          "text": "The studio animated 11 clips at 360p in Flow and enlarged them to 720p. It used Seedance 2.0 Mini for 12 silent action clips and 2.5 Flash for lip sync in five scenes.",
+          "source": "https://www.youtube.com/watch?v=6P4oye3KcBk"
+        },
+        {
+          "label": "Place the words",
+          "text": "The studio added 108 animated phrases in the edit, fitting five type styles around the action.",
+          "source": "https://www.youtube.com/watch?v=6P4oye3KcBk"
+        }
+      ],
+      "prompts": []
+    },
+    {
       "slug": "yt-knight-fever",
       "title": "Knight Fever",
       "creator": "AI Andy",
